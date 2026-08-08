@@ -1,4 +1,4 @@
-FROM ros:humble
+FROM ros:jazzy
 ARG USERNAME=USERNAME
 ARG USER_UID=1000
 ARG USER_GID=$USER_UID
@@ -28,21 +28,23 @@ RUN apt-get update && apt-get install -y \
     nano \
     python3-colcon-common-extensions \
     python3-rosdep \
-    ros-humble-ros-gz \
-    ros-humble-ros2-control \
-    ros-humble-controller-manager \
-    ros-humble-joint-state-broadcaster \
-    ros-humble-joint-trajectory-controller \
-    ros-humble-xacro \
-    ros-humble-rviz2
+    ros-jazzy-ros-gz \
+    ros-jazzy-gz-ros2-control \
+    ros-jazzy-ros2-control \
+    ros-jazzy-ros2-controllers \
+    ros-jazzy-controller-manager \
+    ros-jazzy-joint-state-broadcaster \
+    ros-jazzy-joint-trajectory-controller \
+    ros-jazzy-xacro \
+    ros-jazzy-rviz2
 
 RUN rosdep init || true
 RUN rosdep update
 
-RUN source /opt/ros/humble/setup.bash
-RUN echo "source /opt/ros/humble/setup.bash" >> /home/$USERNAME/.bashrc
+RUN source /opt/ros/jazzy/setup.bash
+RUN echo "source /opt/ros/jazzy/setup.bash" >> /home/$USERNAME/.bashrc
 
-RUN echo "source /opt/ros/humble/setup.bash" >> /root/.bashrc
+RUN echo "source /opt/ros/jazzy/setup.bash" >> /root/.bashrc
 ENV SHELL /bin/bash
 
 # ********************************************************

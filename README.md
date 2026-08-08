@@ -17,21 +17,23 @@ sudo apt install nvidia-driver-XXX
 ```
 
  
-2. Install docker
+2. Install [docker](https://docs.docker.com/engine/install/ubuntu/)
 
-Download [docker](https://docs.docker.com/engine/install/ubuntu/)
-
-Setup [Nvidia Container Toolkit](https://docs.nvidia.com/datacenter/cloud-native/container-toolkit/latest/install-guide.html)
+3. Setup [Nvidia Container Toolkit](https://docs.nvidia.com/datacenter/cloud-native/container-toolkit/latest/install-guide.html)
 
 ## Install
-1. Download [devpod](https://devpod.sh/)
+1. Install [devpod](https://devpod.sh/)
+3. Run
+```
+devpod provider add docker
+```
 2. Clone this repo
 3. Run in base dir of repo
 ```
 devpod up .
 ```
 5. Wait for build (takes a while) 
-6. ssh blendersdevpod.devpod (should autocomplete with tab key)
+6. ssh devpod_name that appears at the end of the logs when it finishes building the container (should auto complete with tab key)
 ## Tips and troubleshooting
 1. If terminal looks like this
 ```
@@ -64,15 +66,18 @@ colcon build --executor sequential
 ```
 4. Remember to:
 ```
-source /opt/ros/humble/setup.bash
+source /opt/ros/jazzy/setup.bash
 source install/setup.bash
 ```
-  or to make it permanent
-```
-echo "source /opt/ros/humble/setup.bash" >> ~/.bashrc
-echo "source /home/ws/install/setup.bash" >> ~/.bashrc
-```
+each time you open a terminal. 
+
 5. To test installation with gazebo, run this
 ```
 ros2 launch src/ROBOTIS-OP3-Simulations/op3_gazebo_ros2/launch/robot_sim.launch.py
 ```
+![alt text](image.png)
+And op3_manager to send the robot to the initial position
+```
+ros2 launch op3_manager op3_simulation.launch.py
+```
+![alt text](image-1.png)
