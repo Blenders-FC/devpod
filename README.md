@@ -66,8 +66,7 @@ colcon build --executor sequential
 ```
 4. Remember to:
 ```
-source /opt/ros/jazzy/setup.bash
-source install/setup.bash
+source /opt/ros/jazzy/setup.bash && source install/setup.bash
 ```
 each time you open a terminal. 
 
@@ -81,3 +80,16 @@ And op3_manager to send the robot to the initial position
 ros2 launch op3_manager op3_simulation.launch.py
 ```
 ![alt text](image-1.png)
+
+6. You must change one of the configuration files to use the correct robot mode with the gui demo. 
+
+In `src/ROBOTIS-OP3-Tools/op3_gui_demo/config/gui_config.yaml` 
+change `gui_config: "/home/ws/blenders_ws/src/ROBOTIS-OP3-Tools/op3_gui_demo/config/gui_config_raw.yaml"` 
+to `gui_config: "/home/ws/src/ROBOTIS-OP3-Tools/op3_gui_demo/config/gui_config_raw.yaml"` 
+and rebuild the workspace with `colcon build` and source the workspace again.
+
+7. To move the robot using the gui demo, launch this while gazebo and op3_manager are running
+```
+ros2 launch op3_gui_demo op3_demo.launch.py
+```
+![alt text](image-2.png)
