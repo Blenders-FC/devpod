@@ -52,7 +52,7 @@ repositories:
   
   ROBOTIS-OP3-Simulations:
     type: git
-    url: https://github.com/ROBOTIS-GIT/ROBOTIS-OP3-Simulations.git
+    url: https://github.com/Blenders-FC/ROBOTIS-OP3-Simulations.git
     version: jazzy-devel
 
   humanoid_msgs:

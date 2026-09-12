@@ -74,12 +74,12 @@ each time you open a terminal.
 ```
 ros2 launch src/ROBOTIS-OP3-Simulations/op3_gazebo_ros2/launch/robot_sim.launch.py
 ```
-![alt text](image.png)
+![alt text](image-4.png)
 And op3_manager to send the robot to the initial position
 ```
 ros2 launch op3_manager op3_simulation.launch.py
 ```
-![alt text](image-1.png)
+!![alt text](image-5.png)
 
 6. You must change one of the configuration files to use the correct robot mode with the gui demo. 
 
@@ -93,3 +93,7 @@ and rebuild the workspace with `colcon build` and source the workspace again.
 ros2 launch op3_gui_demo op3_demo.launch.py
 ```
 ![alt text](image-2.png)
+
+8. Select walking_module and then click in the Walking menu, inputs these parameters and click Apply, after that click Start. 
+
+![alt text](image-3.png)
