@@ -18,6 +18,12 @@ RUN groupadd --gid $USER_GID $USERNAME \
     && echo $USERNAME ALL=\(root\) NOPASSWD:ALL > /etc/sudoers.d/$USERNAME \
     && chmod 0440 /etc/sudoers.d/$USERNAME
 
+RUN apt-get update && apt-get install -y passwd \
+    && getent group 44 || groupadd --gid 44 video \
+    && getent group 992 || groupadd --gid 992 render \
+    && usermod -aG 44,992 "$USERNAME" \
+    && rm -rf /var/lib/apt/lists/*
+
 RUN apt-get update && apt-get upgrade -y
 RUN apt-get install -y python3-pip
 

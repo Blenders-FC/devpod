@@ -33,7 +33,9 @@
         "--pid=host",
         "--ipc=host",
         "--privileged",
-        "--name=blenders-no-gpu"
+        "--name=blenders-no-gpu",
+        "--group-add=44",
+        "--group-add=992"
     ],
     "mounts": [
         "source=/tmp/.X11-unix,target=/tmp/.X11-unix,type=bind,consistency=cached"
