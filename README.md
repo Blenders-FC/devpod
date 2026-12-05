@@ -175,10 +175,6 @@ export DISPLAY=:0
 export XAUTHORITY=/home/vicman/.Xauthority
 ```
 
-Inside the devcontainer in a different terminal from the gazebo, run this to launch rviz2 with the robot model
-```
-ros2 launch op3_gazebo_ros2 robot_rviz.launch.py
-```
 This in another terminal, while gazebo is running
 ```
 ros2 run soccer_field_viz field_visualizer
