@@ -6,5 +6,9 @@ log/
 .devpod/
 *.swp
 src/
+!src/
+src/*
+!src/rl_walking_policy/
+!src/rl_walking_policy/**
 scripts/
 stuff/

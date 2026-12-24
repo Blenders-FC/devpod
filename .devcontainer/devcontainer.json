@@ -34,7 +34,8 @@
         "--ipc=host",
         "--privileged",
         "--runtime=nvidia",
-	"--name=blenders"
+	    "--name=blenders", 
+        "--add-host=host.docker.internal:host-gateway"
     ],
     "mounts": [
        "source=/tmp/.X11-unix,target=/tmp/.X11-unix,type=bind,consistency=cached",
