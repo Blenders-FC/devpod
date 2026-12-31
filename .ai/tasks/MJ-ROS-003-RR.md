@@ -1,0 +1,9 @@
+# MJ-ROS-003-RR — Front ball spawn and rolling resistance
+
+In progress, 2026-12-31 UTC. Port the Gazebo rolling-resistance force law to the MuJoCo ball and move the default spawn in front of OP3. The user-supplied host path is unavailable inside the DevPod. Its source file is present in the simulation checkout at `op3_gazebo_ros2/src/soccer_ball_rolling_resistance.cc`. The source applies capped horizontal resistance and world-frame angular damping on every physics step, including in the air.
+
+Completed 2026-12-31 UTC. The default ball starts 0.50 m ahead of the initial robot pose, with yaw-relative placement and explicit world-position override. The adapter applies the ported Gazebo wrench before every MuJoCo physics substep. Defaults are 0.03 N horizontal resistance, capped by current ball mass and speed, and 0.0008 N·m·s angular damping. Both are configurable. The original contact-friction parameters are retained.
+
+Modified `soccer_scene.py`, `adapter.py`, the existing launch, MJ-ROS-003 fixtures and report, and the MuJoCo subsystem and handoff. Ran a targeted colcon build, the pinned `check_scene.py` and the isolated `check_ros.py` in `build/mj-ros-003-rr`. All passed. Ground speed after 0.5 s was 0.629 m/s with the wrench and 0.799 m/s with it disabled. An additional 75-cycle forward default-spawn test contacted the ball on cycle 53, reached X=0.6554 m with no fall, and confirmed reachable clearance. The live reset returned the ball to `[0.50,0,0.112]` m. The no-contact comparisons stayed within the prior bounds and the reference matched exactly. Soccer reached 55.04× unpaced and 1.000× paced. All 89 payload hashes and `git diff --check` passed.
+
+Ball parameters remain provisional. The port matches the Gazebo source force calculation. Cross-engine and hardware rolling calibration remain unmeasured. [Evidence](../../experiments/MJ-ROS-003/MJ-ROS-003.md#front-spawn-and-rolling-resistance-follow-up)

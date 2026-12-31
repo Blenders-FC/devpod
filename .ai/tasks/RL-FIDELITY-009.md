@@ -1,0 +1,15 @@
+# RL-FIDELITY-009 — Isolate actuator response
+
+In progress 2026-12-29 19:08 UTC. Preserve RL-FIDELITY-008 traces, compare identical supported actuator inputs, assess need for loaded follow-up. Production and weights frozen. Reviewed current state, existing report and test skill. DevPod Jazzy, Gazebo 8.16.0, dirty workspace retained. Next preserve data and verify simulation tooling.
+
+19:11 UTC. Preserved all four earlier run directories plus current source/config snapshot, revisions and checkpoint hash under experiments/RL-FIDELITY-009/evidence. Installed isolated MuJoCo 3.13.0 in /tmp. Built a standalone C++ Gazebo system loading the installed GazeboSimSystem via pluginlib, with direct position interfaces, 2 ms reads and 1 ms writes. CMake needed explicit gz-sim and Jazzy header paths. Exported command API gives a deprecation warning. Smoke trial passed SDF validation and native time, base and port checks. No ROS transport in either input path.
+
+19:15 UTC. Full supported test measured 0.515 amplitude ratio in Gazebo at 2 Hz against 1.056–1.114 in MuJoCo. A gravity subset was justified. Its first reset assertion compared the post-step pose to the initial pose. Corrected by reversing the first integration increment, then repeated successfully. The measured 132.33 ms Gazebo time constant fits the nominal first-order model. Replay on the old walk also agrees within 0.0015 rad RMS on four right joints. Supported repeat matched all arrays exactly. Running the end-to-end reproduction script for both conditions before closing.
+
+## Completed 2026-12-29 19:17 UTC
+
+[Results and conditional proposal](../../experiments/RL-FIDELITY-009/README.md) and [reproduction details](../../experiments/RL-FIDELITY-009/PROTOCOL.md). The 0.015/500 Hz velocity command explains attenuation on all four axes. Phase differs in both directions across the sweep. Gravity loading retained the effect. Seven undriven zero-gravity joint samples and the first gravity step had velocity transients. Retained these data. Wrench is not a motor saturation channel.
+
+Commands inspected with git status, dpkg-query, gz sim --versions and sha256sum. Archived via tar. Ran pip --target in /tmp, CMake configure/build, run.py smoke/supported/gravity, gz sdf -k and headless gz sim --iterations via the runner, analyze.py, check.py and ./reproduce.sh /tmp/op3-fidelity-009/reproduction. Final reproduction exited 0. All 80 metrics generated. Every native array matched, and regenerated plots and CSV files matched. No controller edit, colcon package change, walking trial or physical test. No blocker to the diagnostic scope.
+
+Files added under experiments/RL-FIDELITY-009 include CMakeLists.txt, COLCON_IGNORE, response.cpp, run.py, analyze.py, check.py, reproduce.sh, requirements.txt, README.md, PROTOCOL.md, SHA256SUMS and evidence/, raw/, results/. Updated this record and .ai/CURRENT_TASK.md, PROGRESS.md and NEXT_STEPS.md. No commit. Future work is conditional on a separate task. Keep the baseline for regression and assess physical loading, startup and safety independently.

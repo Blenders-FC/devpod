@@ -1,0 +1,65 @@
+[
+  {
+    "kind": "step",
+    "joint": "r_hip_pitch",
+    "hz": 0,
+    "start": 100,
+    "end": 175
+  },
+  {
+    "kind": "sine",
+    "joint": "r_hip_pitch",
+    "hz": 2,
+    "start": 225,
+    "end": 525
+  },
+  {
+    "kind": "step",
+    "joint": "r_knee",
+    "hz": 0,
+    "start": 575,
+    "end": 650
+  },
+  {
+    "kind": "sine",
+    "joint": "r_knee",
+    "hz": 2,
+    "start": 700,
+    "end": 1000
+  },
+  {
+    "kind": "step",
+    "joint": "r_ank_pitch",
+    "hz": 0,
+    "start": 1050,
+    "end": 1125
+  },
+  {
+    "kind": "sine",
+    "joint": "r_ank_pitch",
+    "hz": 2,
+    "start": 1175,
+    "end": 1475
+  },
+  {
+    "kind": "step",
+    "joint": "r_sho_pitch",
+    "hz": 0,
+    "start": 1525,
+    "end": 1600
+  },
+  {
+    "kind": "sine",
+    "joint": "r_sho_pitch",
+    "hz": 2,
+    "start": 1650,
+    "end": 1950
+  },
+  {
+    "kind": "replay",
+    "joint": "",
+    "hz": 0,
+    "start": 2000,
+    "end": 2277
+  }
+]

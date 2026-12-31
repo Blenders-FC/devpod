@@ -1,0 +1,16 @@
+[
+  {
+    "kind": "held",
+    "start": 100,
+    "end": 400,
+    "hz": 0,
+    "joint": ""
+  },
+  {
+    "kind": "saturation",
+    "start": 450,
+    "end": 550,
+    "hz": 0,
+    "joint": ""
+  }
+]

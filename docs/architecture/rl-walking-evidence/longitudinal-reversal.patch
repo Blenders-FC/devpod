@@ -1,0 +1,88 @@
+diff --git a/rl_walking_policy/node.py b/rl_walking_policy/node.py
+index 2911301..65bde86 100644
+--- a/rl_walking_policy/node.py
++++ b/rl_walking_policy/node.py
+@@ -92,6 +92,10 @@ class Op3PpoWalking(Node):
+             self.decel = self.declare_parameter("deceleration", 0.10).value
+             if not all(math.isfinite(v) and v > 0 for v in (self.accel, self.decel)):
+                 raise ValueError("acceleration and deceleration must be finite and positive")
++            self.reversal_rate = self.declare_parameter("longitudinal_reversal_rate", 0.0).value
++            if not math.isfinite(self.reversal_rate) or self.reversal_rate < 0:
++                raise ValueError("longitudinal_reversal_rate must be finite and nonnegative")
++            self.reversing_toward = 0.0
+             self.filtered_command = None
+             self.lease = self.declare_parameter("command_timeout", 0.35).value
+             if not 0.05 <= self.lease <= 2:
+@@ -157,6 +161,7 @@ class Op3PpoWalking(Node):
+         command = self.cmd
+         if self.external:
+             if self.filtered_command is None:
++                self.reversing_toward = 0.0
+                 self.filtered_command = self.cmd.copy()
+             else:
+                 dt = self.policy.spec.ctrl_dt
+@@ -164,8 +169,19 @@ class Op3PpoWalking(Node):
+                 target = np.where(self.cmd * self.filtered_command < 0, 0, self.cmd)
+                 growing = np.abs(target) > np.abs(self.filtered_command)
+                 limit = np.where(growing, self.accel, self.decel) * dt
++                vx = self.cmd[0]
++                if self.reversal_rate and vx * self.filtered_command[0] < 0 and not self.filtered_command[1:].any():
++                    self.reversing_toward = math.copysign(1.0, vx)
++                # A longitudinal reversal uses one rate on both sides of the
++                # neutral crossing, until the requested speed is reached.
++                if self.reversing_toward * vx > 0:
++                    limit[0] = max(limit[0], self.reversal_rate * dt)
++                else:
++                    self.reversing_toward = 0.0
+                 self.filtered_command = np.clip(target, self.filtered_command - limit,
+                                                 self.filtered_command + limit)
++                if self.filtered_command[0] == vx:
++                    self.reversing_toward = 0.0
+             command = self.filtered_command
+         if self.track_line:
+             if self.external and (self.cmd[0] <= 0 or command[0] <= 0 or np.any(command[1:] != 0)):
+diff --git a/test/test_velocity.py b/test/test_velocity.py
+index 61d5deb..219aa36 100644
+--- a/test/test_velocity.py
++++ b/test/test_velocity.py
+@@ -72,7 +72,7 @@ def test_actor_command_and_heading_recapture(request_vector):
+     node = SimpleNamespace(external=True, track_line=True, filtered_command=None,
+                            cmd=np.array(request_vector, dtype=float), imu_yaw=0.6,
+                            reference_yaw=0., policy=SimpleNamespace(spec=SimpleNamespace(ctrl_dt=0.02)),
+-                           accel=0.1, decel=0.2)
++                           accel=0.1, decel=0.2, reversal_rate=0.0)
+     np.testing.assert_allclose(Op3PpoWalking.command_for_frame(node), request_vector)
+     assert node.reference_yaw is None
+     node.cmd = np.array([0.2, 0., 0.])
+@@ -102,7 +102,7 @@ def test_reverse_to_forward_recaptures_heading_after_velocity_crosses_zero():
+     node = SimpleNamespace(external=True, track_line=True, filtered_command=None,
+                            cmd=np.array([-0.15, 0., 0.]), imu_yaw=0.6, reference_yaw=0.,
+                            policy=SimpleNamespace(spec=SimpleNamespace(ctrl_dt=0.02)),
+-                           accel=0.1, decel=0.2)
++                           accel=0.1, decel=0.2, reversal_rate=0.0)
+     np.testing.assert_allclose(Op3PpoWalking.command_for_frame(node), [-0.15, 0., 0.])
+     node.cmd[0] = 0.2
+     previous = -0.15
+@@ -116,3 +116,22 @@ def test_reverse_to_forward_recaptures_heading_after_velocity_crosses_zero():
+             assert node.reference_yaw == node.imu_yaw and command[2] == 0
+         previous = command[0]
+     assert command[0] == pytest.approx(0.2)
++
++@pytest.mark.parametrize("direction", [-1, 1])
++def test_reversal_rate_is_bounded_and_expires_at_target(direction):
++    node = SimpleNamespace(external=True, track_line=False, filtered_command=None,
++                           cmd=np.array([-direction * 0.2, 0., 0.]),
++                           policy=SimpleNamespace(spec=SimpleNamespace(ctrl_dt=0.02)),
++                           accel=0.1, decel=0.1, reversal_rate=0.3)
++    first = Op3PpoWalking.command_for_frame(node)[0]
++    node.cmd[0] = direction * 0.2
++    vx = np.array([first] + [Op3PpoWalking.command_for_frame(node)[0] for _ in range(68)])
++    assert vx[-1] == pytest.approx(direction * 0.2)
++    assert 0.0 in vx
++    assert np.all(np.diff(vx) * direction >= 0.0)
++    assert np.max(np.abs(np.diff(vx))) == pytest.approx(0.006)
++    assert node.reversing_toward == 0.0
++
++    node.cmd[0] = direction * 0.15
++    next_vx = Op3PpoWalking.command_for_frame(node)[0]
++    assert abs(next_vx - vx[-1]) == pytest.approx(0.002)

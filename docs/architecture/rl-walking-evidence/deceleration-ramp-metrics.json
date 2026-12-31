@@ -1,0 +1,1581 @@
+{
+  "stop_ramp_seconds": 0.5,
+  "accepted_baseline": "startup-command-ramp-metrics.json",
+  "prior_immediate_stop_guided_forward": {
+    "case": "forward",
+    "status": "completed",
+    "walk_start": 4.44,
+    "cooldown_start": 9.48,
+    "cooldown_complete": 10.48,
+    "last_t": 10.7,
+    "stop_observation_s": 1.2,
+    "requested_stop_support": null,
+    "stop_trigger": "time",
+    "stop_request_sim_time": 9.471,
+    "planned_walk_seconds": 5.0,
+    "pose_samples": 636,
+    "fault": null,
+    "overrides": [
+      "--ros-args",
+      "-p",
+      "track_line:=true"
+    ],
+    "last_joint_t": 10.7,
+    "last_imu_t": 10.7,
+    "ros_clock_s": 10.701,
+    "post_stop_action_count": 0,
+    "stop_knee_flexion_difference_rad": -0.025477886199951172,
+    "stop_knee_flexion_rate_difference_radps": -0.7683735330220883,
+    "stop_tilt_rad": 0.02363305982273886,
+    "first_target_step_rad": 0.09718388319015503,
+    "walk_s": 5.0200000000000005,
+    "max_action_gap_s": 0.02000000000000135,
+    "max_pair_skew_s": 0.002000000000000668,
+    "windows": {
+      "start": {
+        "max_target_step_rad": 0.09718388319015503,
+        "pose_n": 40,
+        "mean_body_twist": [
+          0.02293566746329782,
+          0.00044857038267300594,
+          0.013973837960834326
+        ],
+        "xy_rmse_mps": 0.1843872832767215,
+        "yaw_rmse_radps": 0.05514892819882012,
+        "direction_error_deg": 1.1204345188700617,
+        "accel_n": 40,
+        "joint_accel_peak_radps2": 5.380809791062091,
+        "joint_accel_rms_radps2": 0.8805649475445467,
+        "action_delta_rms": 0.037330179146837825,
+        "torso_xy_gyro_rms_radps": 0.13279159203300156,
+        "max_tilt_rad": 0.04229800621013256
+      },
+      "steady": {
+        "max_target_step_rad": 0.2473328709602356,
+        "pose_n": 150,
+        "mean_body_twist": [
+          0.04789907441520003,
+          -0.006228825166907503,
+          0.009195960573871186
+        ],
+        "xy_rmse_mps": 0.1853584337644876,
+        "yaw_rmse_radps": 0.13642251745713865,
+        "direction_error_deg": -7.409200595555768,
+        "accel_n": 150,
+        "joint_accel_peak_radps2": 16.143044615942685,
+        "joint_accel_rms_radps2": 4.140645488255744,
+        "action_delta_rms": 0.1043088940341424,
+        "torso_xy_gyro_rms_radps": 0.24320217601604796,
+        "max_tilt_rad": 0.0844871974189376
+      },
+      "stop": {
+        "max_target_step_rad": 0.002074718475341797,
+        "pose_n": 60,
+        "mean_body_twist": [
+          -0.00847666932084255,
+          0.01309186159683025,
+          -0.09359730738897991
+        ],
+        "xy_rmse_mps": 0.14997030447931337,
+        "yaw_rmse_radps": 0.14393434385006407,
+        "direction_error_deg": null,
+        "accel_n": 59,
+        "joint_accel_peak_radps2": 3.750411097501155,
+        "joint_accel_rms_radps2": 0.49897009077901733,
+        "action_delta_rms": null,
+        "torso_xy_gyro_rms_radps": 0.4254952570659231,
+        "max_tilt_rad": 0.16061663944321453
+      },
+      "stop_response": {
+        "max_target_step_rad": 0.002074718475341797,
+        "pose_n": 60,
+        "mean_body_twist": [
+          -0.00847666932084255,
+          0.01309186159683025,
+          -0.09359730738897991
+        ],
+        "xy_rmse_mps": 0.14997030447931337,
+        "yaw_rmse_radps": 0.14393434385006407,
+        "direction_error_deg": null,
+        "accel_n": 59,
+        "joint_accel_peak_radps2": 3.750411097501155,
+        "joint_accel_rms_radps2": 0.49897009077901733,
+        "action_delta_rms": null,
+        "torso_xy_gyro_rms_radps": 0.4254952570659231,
+        "max_tilt_rad": 0.16061663944321453
+      }
+    }
+  },
+  "trials": [
+    {
+      "case": "backward",
+      "status": "completed",
+      "walk_start": 4.32,
+      "cooldown_start": 9.84,
+      "cooldown_complete": 10.84,
+      "last_t": 11.06,
+      "stop_observation_s": 1.2,
+      "requested_stop_support": null,
+      "stop_trigger": "time",
+      "stop_request_sim_time": 9.327,
+      "planned_walk_seconds": 5.0,
+      "pose_samples": 658,
+      "fault": null,
+      "overrides": [],
+      "last_joint_t": 11.06,
+      "last_imu_t": 11.06,
+      "ros_clock_s": 11.06,
+      "post_stop_action_count": 0,
+      "stop_knee_flexion_difference_rad": -0.04669690132141113,
+      "stop_knee_flexion_rate_difference_radps": -0.11348395083261123,
+      "stop_tilt_rad": 0.08720942697351214,
+      "first_target_step_rad": 0.09718483686447144,
+      "walk_s": 5.52,
+      "max_action_gap_s": 0.02000000000000135,
+      "max_pair_skew_s": 0.0010000000000012221,
+      "windows": {
+        "start": {
+          "max_target_step_rad": 0.09718483686447144,
+          "pose_n": 40,
+          "mean_body_twist": [
+            -0.009589856163067323,
+            0.008947992475173878,
+            0.024193865098677915
+          ],
+          "xy_rmse_mps": 0.20222904666386166,
+          "yaw_rmse_radps": 0.042263239187355174,
+          "direction_error_deg": -43.01695465245939,
+          "accel_n": 40,
+          "joint_accel_peak_radps2": 6.19901126725103,
+          "joint_accel_rms_radps2": 0.969596237053493,
+          "action_delta_rms": 0.03890781814785017,
+          "torso_xy_gyro_rms_radps": 0.16431365087529243,
+          "max_tilt_rad": 0.05454801858472999
+        },
+        "steady": {
+          "max_target_step_rad": 0.37061136960983276,
+          "pose_n": 150,
+          "mean_body_twist": [
+            -0.04360046951404839,
+            0.0007667401175669287,
+            -0.021841194388668626
+          ],
+          "xy_rmse_mps": 0.1770275673967266,
+          "yaw_rmse_radps": 0.16149994078349336,
+          "direction_error_deg": -1.0074764206290052,
+          "accel_n": 150,
+          "joint_accel_peak_radps2": 15.03910502667326,
+          "joint_accel_rms_radps2": 3.0253191366177243,
+          "action_delta_rms": 0.16631247751626163,
+          "torso_xy_gyro_rms_radps": 0.32774305082524846,
+          "max_tilt_rad": 0.10915472398407104
+        },
+        "stop": {
+          "max_target_step_rad": 0.008557796478271484,
+          "pose_n": 60,
+          "mean_body_twist": [
+            -0.0035640805471169493,
+            -0.007448574971001259,
+            -0.018503104040938183
+          ],
+          "xy_rmse_mps": 0.042375795367278896,
+          "yaw_rmse_radps": 0.029980532594412853,
+          "direction_error_deg": null,
+          "accel_n": 59,
+          "joint_accel_peak_radps2": 1.5739972015940995,
+          "joint_accel_rms_radps2": 0.16258070631389615,
+          "action_delta_rms": null,
+          "torso_xy_gyro_rms_radps": 0.14375584023828922,
+          "max_tilt_rad": 0.08720942697351214
+        },
+        "stop_response": {
+          "max_target_step_rad": 0.008557796478271484,
+          "pose_n": 60,
+          "mean_body_twist": [
+            -0.0035640805471169493,
+            -0.007448574971001259,
+            -0.018503104040938183
+          ],
+          "xy_rmse_mps": 0.042375795367278896,
+          "yaw_rmse_radps": 0.029980532594412853,
+          "direction_error_deg": null,
+          "accel_n": 59,
+          "joint_accel_peak_radps2": 1.5739972015940995,
+          "joint_accel_rms_radps2": 0.16258070631389615,
+          "action_delta_rms": 0.013709033935936607,
+          "torso_xy_gyro_rms_radps": 0.14375584023828922,
+          "max_tilt_rad": 0.08720942697351214
+        }
+      },
+      "recording_dir": "/tmp/op3-stop6/backward-1",
+      "last_actor_command": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "inferred_deceleration_start": 9.34,
+      "deceleration_elapsed_s": 0.5,
+      "deceleration_first_command": [
+        -0.20000000298023224,
+        0.0,
+        0.0
+      ],
+      "deceleration_last_command": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "case": "ccw",
+      "status": "completed",
+      "walk_start": 4.62,
+      "cooldown_start": 10.16,
+      "cooldown_complete": 11.16,
+      "deceleration_start": 9.66,
+      "stop_mode": "controlled",
+      "last_t": 11.38,
+      "stop_observation_s": 1.2,
+      "requested_stop_support": null,
+      "stop_trigger": "time",
+      "stop_request_sim_time": 9.643,
+      "planned_walk_seconds": 5.0,
+      "pose_samples": 680,
+      "fault": null,
+      "overrides": [],
+      "last_joint_t": 11.38,
+      "last_imu_t": 11.38,
+      "ros_clock_s": 11.38,
+      "deceleration_first_command": [
+        0.0,
+        0.0,
+        0.4000000059604645
+      ],
+      "deceleration_last_command": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "deceleration_elapsed_s": 0.5,
+      "post_stop_action_count": 0,
+      "stop_knee_flexion_difference_rad": -0.03603661060333252,
+      "stop_knee_flexion_rate_difference_radps": 0.09836703800625347,
+      "stop_tilt_rad": 0.053961072350631925,
+      "first_target_step_rad": 0.09718602895736694,
+      "walk_s": 5.54,
+      "max_action_gap_s": 0.02000000000000135,
+      "max_pair_skew_s": 0.0019999999999988916,
+      "windows": {
+        "start": {
+          "max_target_step_rad": 0.2835787534713745,
+          "pose_n": 40,
+          "mean_body_twist": [
+            0.009460853639577587,
+            0.009169894075529397,
+            0.2550980940673574
+          ],
+          "xy_rmse_mps": 0.05339522717788885,
+          "yaw_rmse_radps": 0.18860769516883963,
+          "direction_error_deg": null,
+          "accel_n": 40,
+          "joint_accel_peak_radps2": 5.688761599695029,
+          "joint_accel_rms_radps2": 1.073725574906692,
+          "action_delta_rms": 0.07808627747190759,
+          "torso_xy_gyro_rms_radps": 0.21418265612753584,
+          "max_tilt_rad": 0.08975038791405134
+        },
+        "steady": {
+          "max_target_step_rad": 0.3291984796524048,
+          "pose_n": 150,
+          "mean_body_twist": [
+            -0.008231845757019251,
+            0.008212762294675194,
+            0.2931576442316347
+          ],
+          "xy_rmse_mps": 0.1260582611190719,
+          "yaw_rmse_radps": 0.18229152163862067,
+          "direction_error_deg": null,
+          "accel_n": 150,
+          "joint_accel_peak_radps2": 18.58358261853982,
+          "joint_accel_rms_radps2": 2.8077863709807533,
+          "action_delta_rms": 0.11167948289472733,
+          "torso_xy_gyro_rms_radps": 0.2720160250924033,
+          "max_tilt_rad": 0.09658767295557989
+        },
+        "deceleration": {
+          "max_target_step_rad": 0.09719221293926239,
+          "pose_n": 25,
+          "mean_body_twist": [
+            -0.023057365720333126,
+            0.02767833435266271,
+            0.2818200403307783
+          ],
+          "xy_rmse_mps": 0.09011258026535018,
+          "yaw_rmse_radps": 0.28799157834566785,
+          "direction_error_deg": null,
+          "accel_n": 25,
+          "joint_accel_peak_radps2": 11.211597282916804,
+          "joint_accel_rms_radps2": 2.2794932976310522,
+          "action_delta_rms": 0.06686489643639479,
+          "torso_xy_gyro_rms_radps": 0.21848009854244838,
+          "max_tilt_rad": 0.05511898568415211
+        },
+        "stop": {
+          "max_target_step_rad": 0.010681512765586376,
+          "pose_n": 60,
+          "mean_body_twist": [
+            -0.006083749996122359,
+            -0.005749135369208813,
+            0.06620742371370046
+          ],
+          "xy_rmse_mps": 0.0748366772491303,
+          "yaw_rmse_radps": 0.09236626855897308,
+          "direction_error_deg": null,
+          "accel_n": 59,
+          "joint_accel_peak_radps2": 1.185045051926651,
+          "joint_accel_rms_radps2": 0.15957591563493537,
+          "action_delta_rms": null,
+          "torso_xy_gyro_rms_radps": 0.23650546857128874,
+          "max_tilt_rad": 0.05650378810398542
+        },
+        "stop_response": {
+          "max_target_step_rad": 0.09719221293926239,
+          "pose_n": 60,
+          "mean_body_twist": [
+            -0.012821038298606657,
+            0.0051567704445060125,
+            0.18041055062403075
+          ],
+          "xy_rmse_mps": 0.0876346883126381,
+          "yaw_rmse_radps": 0.20704198799374104,
+          "direction_error_deg": null,
+          "accel_n": 60,
+          "joint_accel_peak_radps2": 11.211597282916804,
+          "joint_accel_rms_radps2": 1.4797119480358267,
+          "action_delta_rms": 0.06564848806394084,
+          "torso_xy_gyro_rms_radps": 0.24802859283314813,
+          "max_tilt_rad": 0.05650378810398542
+        }
+      },
+      "recording_dir": "/tmp/op3-stop6/ccw-1",
+      "last_actor_command": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "case": "combined",
+      "status": "completed",
+      "walk_start": 4.08,
+      "cooldown_start": 9.58,
+      "cooldown_complete": 10.58,
+      "deceleration_start": 9.08,
+      "stop_mode": "controlled",
+      "last_t": 10.8,
+      "stop_observation_s": 1.2,
+      "requested_stop_support": null,
+      "stop_trigger": null,
+      "stop_request_sim_time": null,
+      "planned_walk_seconds": 5.0,
+      "pose_samples": 644,
+      "fault": null,
+      "overrides": [],
+      "last_joint_t": 10.8,
+      "last_imu_t": 10.8,
+      "ros_clock_s": 10.8,
+      "deceleration_first_command": [
+        0.20000000298023224,
+        0.0,
+        0.4000000059604645
+      ],
+      "deceleration_last_command": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "deceleration_elapsed_s": 0.5,
+      "post_stop_action_count": 0,
+      "stop_knee_flexion_difference_rad": 0.08664524555206299,
+      "stop_knee_flexion_rate_difference_radps": -0.16122774603278528,
+      "stop_tilt_rad": 0.06383388503319504,
+      "first_target_step_rad": 0.09723585844039917,
+      "walk_s": 5.5,
+      "max_action_gap_s": 0.02000000000000135,
+      "max_pair_skew_s": 0.002000000000000224,
+      "windows": {
+        "start": {
+          "max_target_step_rad": 0.15232118964195251,
+          "pose_n": 40,
+          "mean_body_twist": [
+            0.0415374331835768,
+            0.010881642252555144,
+            0.29079273292752883
+          ],
+          "xy_rmse_mps": 0.1797561197345516,
+          "yaw_rmse_radps": 0.24721871363522943,
+          "direction_error_deg": 14.679995412747704,
+          "accel_n": 40,
+          "joint_accel_peak_radps2": 9.433410305326536,
+          "joint_accel_rms_radps2": 2.6177832716824163,
+          "action_delta_rms": 0.10031692536192184,
+          "torso_xy_gyro_rms_radps": 0.22483782242631914,
+          "max_tilt_rad": 0.05933939843248452
+        },
+        "steady": {
+          "max_target_step_rad": 0.2532479166984558,
+          "pose_n": 150,
+          "mean_body_twist": [
+            0.06113664543100474,
+            -0.013032989068758135,
+            0.33545784335054607
+          ],
+          "xy_rmse_mps": 0.17478292803497847,
+          "yaw_rmse_radps": 0.150443814462992,
+          "direction_error_deg": -12.034063481040006,
+          "accel_n": 150,
+          "joint_accel_peak_radps2": 17.90601647764694,
+          "joint_accel_rms_radps2": 4.436611858701834,
+          "action_delta_rms": 0.13043189607657762,
+          "torso_xy_gyro_rms_radps": 0.25914776559887776,
+          "max_tilt_rad": 0.07318034916953581
+        },
+        "deceleration": {
+          "max_target_step_rad": 0.13877254724502563,
+          "pose_n": 25,
+          "mean_body_twist": [
+            -0.027087300174147417,
+            -0.0015542285973569369,
+            0.5465503633925999
+          ],
+          "xy_rmse_mps": 0.24879162021791207,
+          "yaw_rmse_radps": 0.19286143764623592,
+          "direction_error_deg": -176.7160549764199,
+          "accel_n": 25,
+          "joint_accel_peak_radps2": 13.809394788815496,
+          "joint_accel_rms_radps2": 3.335062351909055,
+          "action_delta_rms": 0.11910186873257557,
+          "torso_xy_gyro_rms_radps": 0.28838421315574675,
+          "max_tilt_rad": 0.07545221404134823
+        },
+        "stop": {
+          "max_target_step_rad": 0.05292618274688721,
+          "pose_n": 60,
+          "mean_body_twist": [
+            -0.01503526852412438,
+            -0.006610242693096648,
+            0.2051507546840528
+          ],
+          "xy_rmse_mps": 0.12316280383952477,
+          "yaw_rmse_radps": 0.21477305635041716,
+          "direction_error_deg": null,
+          "accel_n": 59,
+          "joint_accel_peak_radps2": 9.464339208459647,
+          "joint_accel_rms_radps2": 0.7087335193821752,
+          "action_delta_rms": null,
+          "torso_xy_gyro_rms_radps": 0.33119019693130275,
+          "max_tilt_rad": 0.09090803654574621
+        },
+        "stop_response": {
+          "max_target_step_rad": 0.13877254724502563,
+          "pose_n": 60,
+          "mean_body_twist": [
+            -0.02916004289730134,
+            -0.0062630423053924075,
+            0.33649980536975277
+          ],
+          "xy_rmse_mps": 0.1281116631658251,
+          "yaw_rmse_radps": 0.39165782778577596,
+          "direction_error_deg": null,
+          "accel_n": 60,
+          "joint_accel_peak_radps2": 13.809394788815496,
+          "joint_accel_rms_radps2": 2.2627689673347815,
+          "action_delta_rms": 0.11737946705385693,
+          "torso_xy_gyro_rms_radps": 0.34161282085149,
+          "max_tilt_rad": 0.09090803654574621
+        }
+      },
+      "recording_dir": "/tmp/op3-stop6/combined-1",
+      "last_actor_command": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "case": "cw",
+      "status": "completed",
+      "walk_start": 4.44,
+      "cooldown_start": 9.98,
+      "cooldown_complete": 10.98,
+      "deceleration_start": 9.48,
+      "stop_mode": "controlled",
+      "last_t": 11.2,
+      "stop_observation_s": 1.2,
+      "requested_stop_support": null,
+      "stop_trigger": "time",
+      "stop_request_sim_time": 9.479000000000001,
+      "planned_walk_seconds": 5.0,
+      "pose_samples": 668,
+      "fault": null,
+      "overrides": [],
+      "last_joint_t": 11.2,
+      "last_imu_t": 11.2,
+      "ros_clock_s": 11.200000000000001,
+      "deceleration_first_command": [
+        0.0,
+        0.0,
+        -0.4000000059604645
+      ],
+      "deceleration_last_command": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "deceleration_elapsed_s": 0.5,
+      "post_stop_action_count": 0,
+      "stop_knee_flexion_difference_rad": 0.014528036117553711,
+      "stop_knee_flexion_rate_difference_radps": 0.4602611725680663,
+      "stop_tilt_rad": 0.028576899882181664,
+      "first_target_step_rad": 0.09718483686447144,
+      "walk_s": 5.54,
+      "max_action_gap_s": 0.05999999999999961,
+      "max_pair_skew_s": 0.0010000000000012221,
+      "windows": {
+        "start": {
+          "max_target_step_rad": 0.3321671485900879,
+          "pose_n": 40,
+          "mean_body_twist": [
+            -0.008202631236952121,
+            0.03508412571005451,
+            -0.396302886291955
+          ],
+          "xy_rmse_mps": 0.13640262793073907,
+          "yaw_rmse_radps": 0.31721933076368974,
+          "direction_error_deg": null,
+          "accel_n": 32,
+          "joint_accel_peak_radps2": 15.930707811675948,
+          "joint_accel_rms_radps2": 3.102313166201884,
+          "action_delta_rms": 0.23715408152507708,
+          "torso_xy_gyro_rms_radps": 0.4376776308255881,
+          "max_tilt_rad": 0.09240841029141852
+        },
+        "steady": {
+          "max_target_step_rad": 0.27728039026260376,
+          "pose_n": 150,
+          "mean_body_twist": [
+            -0.0028485678725407807,
+            -0.006860235515244386,
+            -0.3964547503032508
+          ],
+          "xy_rmse_mps": 0.078166822680151,
+          "yaw_rmse_radps": 0.13271152736073005,
+          "direction_error_deg": null,
+          "accel_n": 150,
+          "joint_accel_peak_radps2": 13.382951381670072,
+          "joint_accel_rms_radps2": 2.1770692075837945,
+          "action_delta_rms": 0.10212045072198607,
+          "torso_xy_gyro_rms_radps": 0.23131098335236602,
+          "max_tilt_rad": 0.07005503185358992
+        },
+        "deceleration": {
+          "max_target_step_rad": 0.11955064535140991,
+          "pose_n": 25,
+          "mean_body_twist": [
+            -0.012913273606833057,
+            -0.022585808316495693,
+            -0.17864513488840278
+          ],
+          "xy_rmse_mps": 0.08943441187346292,
+          "yaw_rmse_radps": 0.19774560589839776,
+          "direction_error_deg": null,
+          "accel_n": 25,
+          "joint_accel_peak_radps2": 9.752146596610421,
+          "joint_accel_rms_radps2": 2.15917069266766,
+          "action_delta_rms": 0.07226979300769754,
+          "torso_xy_gyro_rms_radps": 0.2406366504332197,
+          "max_tilt_rad": 0.07367190761956587
+        },
+        "stop": {
+          "max_target_step_rad": 0.03474479913711548,
+          "pose_n": 60,
+          "mean_body_twist": [
+            -0.005215472046302254,
+            -0.001472386608764124,
+            -0.050786959780447595
+          ],
+          "xy_rmse_mps": 0.11557222334687413,
+          "yaw_rmse_radps": 0.06315566087820822,
+          "direction_error_deg": null,
+          "accel_n": 59,
+          "joint_accel_peak_radps2": 4.155869427571298,
+          "joint_accel_rms_radps2": 0.3646174643562018,
+          "action_delta_rms": null,
+          "torso_xy_gyro_rms_radps": 0.35456248859356815,
+          "max_tilt_rad": 0.09733634704931536
+        },
+        "stop_response": {
+          "max_target_step_rad": 0.11955064535140991,
+          "pose_n": 60,
+          "mean_body_twist": [
+            -0.007222005044898911,
+            -0.009605440169658384,
+            -0.11177718469309914
+          ],
+          "xy_rmse_mps": 0.1139290438599098,
+          "yaw_rmse_radps": 0.13964569828098614,
+          "direction_error_deg": null,
+          "accel_n": 60,
+          "joint_accel_peak_radps2": 9.752146596610421,
+          "joint_accel_rms_radps2": 1.439297667804829,
+          "action_delta_rms": 0.07126207516453899,
+          "torso_xy_gyro_rms_radps": 0.33624254996945796,
+          "max_tilt_rad": 0.09733634704931536
+        }
+      },
+      "recording_dir": "/tmp/op3-stop6/cw-1",
+      "last_actor_command": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "case": "diagonal",
+      "status": "completed",
+      "walk_start": 3.98,
+      "cooldown_start": 9.48,
+      "cooldown_complete": 10.48,
+      "deceleration_start": 8.98,
+      "stop_mode": "controlled",
+      "last_t": 10.7,
+      "stop_observation_s": 1.2,
+      "requested_stop_support": null,
+      "stop_trigger": null,
+      "stop_request_sim_time": null,
+      "planned_walk_seconds": 5.0,
+      "pose_samples": 634,
+      "fault": null,
+      "overrides": [],
+      "last_joint_t": 10.7,
+      "last_imu_t": 10.7,
+      "ros_clock_s": 10.701,
+      "deceleration_first_command": [
+        0.20000000298023224,
+        0.15000000596046448,
+        0.0
+      ],
+      "deceleration_last_command": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "deceleration_elapsed_s": 0.5,
+      "post_stop_action_count": 0,
+      "stop_knee_flexion_difference_rad": 0.013414502143859863,
+      "stop_knee_flexion_rate_difference_radps": -0.4452598144105688,
+      "stop_tilt_rad": 0.02747509248963838,
+      "first_target_step_rad": 0.09723585844039917,
+      "walk_s": 5.5,
+      "max_action_gap_s": 0.02000000000000135,
+      "max_pair_skew_s": 0.002000000000000224,
+      "windows": {
+        "start": {
+          "max_target_step_rad": 0.09723585844039917,
+          "pose_n": 40,
+          "mean_body_twist": [
+            0.04556803807416851,
+            0.03387326618156124,
+            -0.06620231900928852
+          ],
+          "xy_rmse_mps": 0.21224938304596422,
+          "yaw_rmse_radps": 0.1622220012044418,
+          "direction_error_deg": -0.24441553842656655,
+          "accel_n": 40,
+          "joint_accel_peak_radps2": 11.831607711763736,
+          "joint_accel_rms_radps2": 2.765524096862095,
+          "action_delta_rms": 0.06414258957962152,
+          "torso_xy_gyro_rms_radps": 0.2275543905145953,
+          "max_tilt_rad": 0.04969477834825432
+        },
+        "steady": {
+          "max_target_step_rad": 0.3175213932991028,
+          "pose_n": 150,
+          "mean_body_twist": [
+            0.07462393518468695,
+            0.04912546465049091,
+            -0.06896910677021953
+          ],
+          "xy_rmse_mps": 0.19106914419182086,
+          "yaw_rmse_radps": 0.24396082308379832,
+          "direction_error_deg": -3.5127047734341015,
+          "accel_n": 150,
+          "joint_accel_peak_radps2": 19.152002931522503,
+          "joint_accel_rms_radps2": 5.411098657745679,
+          "action_delta_rms": 0.1288401235147391,
+          "torso_xy_gyro_rms_radps": 0.3194053771267544,
+          "max_tilt_rad": 0.07806314233189034
+        },
+        "deceleration": {
+          "max_target_step_rad": 0.09600746631622314,
+          "pose_n": 25,
+          "mean_body_twist": [
+            0.0003765454448722816,
+            -0.03934913770090565,
+            0.012928902750063087
+          ],
+          "xy_rmse_mps": 0.28527434914126826,
+          "yaw_rmse_radps": 0.05977289482549225,
+          "direction_error_deg": -126.32163134215155,
+          "accel_n": 25,
+          "joint_accel_peak_radps2": 8.624308595229493,
+          "joint_accel_rms_radps2": 1.8198294869922973,
+          "action_delta_rms": 0.058262450071061476,
+          "torso_xy_gyro_rms_radps": 0.2215894100823649,
+          "max_tilt_rad": 0.05070915605016054
+        },
+        "stop": {
+          "max_target_step_rad": 0.012625157833099365,
+          "pose_n": 60,
+          "mean_body_twist": [
+            -0.0014572189246020435,
+            0.007931673429047346,
+            -0.06366835954498232
+          ],
+          "xy_rmse_mps": 0.04490903045020997,
+          "yaw_rmse_radps": 0.07792851067264435,
+          "direction_error_deg": null,
+          "accel_n": 59,
+          "joint_accel_peak_radps2": 2.404450929689604,
+          "joint_accel_rms_radps2": 0.2940160492048157,
+          "action_delta_rms": null,
+          "torso_xy_gyro_rms_radps": 0.14992058875641218,
+          "max_tilt_rad": 0.05448566816140172
+        },
+        "stop_response": {
+          "max_target_step_rad": 0.09600746631622314,
+          "pose_n": 60,
+          "mean_body_twist": [
+            0.000841655691539883,
+            -0.010429370166321967,
+            -0.04738399046652235
+          ],
+          "xy_rmse_mps": 0.07003660751580625,
+          "yaw_rmse_radps": 0.08386517270610076,
+          "direction_error_deg": null,
+          "accel_n": 60,
+          "joint_accel_peak_radps2": 8.624308595229493,
+          "joint_accel_rms_radps2": 1.2100758367522797,
+          "action_delta_rms": 0.05724728191966127,
+          "torso_xy_gyro_rms_radps": 0.20192042828264264,
+          "max_tilt_rad": 0.05448566816140172
+        }
+      },
+      "recording_dir": "/tmp/op3-stop6/diagonal-1",
+      "last_actor_command": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "case": "forward",
+      "status": "completed",
+      "walk_start": 4.16,
+      "cooldown_start": 9.68,
+      "cooldown_complete": 10.68,
+      "last_t": 10.88,
+      "stop_observation_s": 1.2,
+      "requested_stop_support": null,
+      "stop_trigger": "time",
+      "stop_request_sim_time": 9.17,
+      "planned_walk_seconds": 5.0,
+      "pose_samples": 647,
+      "fault": null,
+      "overrides": [],
+      "last_joint_t": 10.88,
+      "last_imu_t": 10.88,
+      "ros_clock_s": 10.881,
+      "post_stop_action_count": 0,
+      "stop_knee_flexion_difference_rad": -0.03951418399810791,
+      "stop_knee_flexion_rate_difference_radps": -0.0987120528876707,
+      "stop_tilt_rad": 0.04355637875726418,
+      "first_target_step_rad": 0.09718388319015503,
+      "walk_s": 5.52,
+      "max_action_gap_s": 0.02000000000000135,
+      "max_pair_skew_s": 0.0020000000000000018,
+      "windows": {
+        "start": {
+          "max_target_step_rad": 0.09718388319015503,
+          "pose_n": 40,
+          "mean_body_twist": [
+            0.048197271579621004,
+            -0.013477100172811429,
+            0.05356494617472206
+          ],
+          "xy_rmse_mps": 0.16704195404661057,
+          "yaw_rmse_radps": 0.0854188927450358,
+          "direction_error_deg": -15.6222523923731,
+          "accel_n": 40,
+          "joint_accel_peak_radps2": 7.032693799409439,
+          "joint_accel_rms_radps2": 1.5419032962167243,
+          "action_delta_rms": 0.04531785441462847,
+          "torso_xy_gyro_rms_radps": 0.1720866127045611,
+          "max_tilt_rad": 0.04983138032032416
+        },
+        "steady": {
+          "max_target_step_rad": 0.32951366901397705,
+          "pose_n": 150,
+          "mean_body_twist": [
+            0.06057496757651953,
+            -0.002102621386291797,
+            -0.0337280573802663
+          ],
+          "xy_rmse_mps": 0.1707398995714225,
+          "yaw_rmse_radps": 0.12510385754856104,
+          "direction_error_deg": -1.987999127492706,
+          "accel_n": 150,
+          "joint_accel_peak_radps2": 15.49671295264397,
+          "joint_accel_rms_radps2": 4.175926770350143,
+          "action_delta_rms": 0.13493828807670172,
+          "torso_xy_gyro_rms_radps": 0.2658331001569461,
+          "max_tilt_rad": 0.07586856530571666
+        },
+        "stop": {
+          "max_target_step_rad": 0.009186267852783203,
+          "pose_n": 59,
+          "mean_body_twist": [
+            -0.008822570683151626,
+            -0.004442169340855593,
+            -0.02373762669692621
+          ],
+          "xy_rmse_mps": 0.04715862386759936,
+          "yaw_rmse_radps": 0.031199118182811517,
+          "direction_error_deg": null,
+          "accel_n": 58,
+          "joint_accel_peak_radps2": 1.329161272571594,
+          "joint_accel_rms_radps2": 0.17166693657124496,
+          "action_delta_rms": null,
+          "torso_xy_gyro_rms_radps": 0.14404470280038634,
+          "max_tilt_rad": 0.060989896631619134
+        },
+        "stop_response": {
+          "max_target_step_rad": 0.009186267852783203,
+          "pose_n": 59,
+          "mean_body_twist": [
+            -0.008822570683151626,
+            -0.004442169340855593,
+            -0.02373762669692621
+          ],
+          "xy_rmse_mps": 0.04715862386759936,
+          "yaw_rmse_radps": 0.031199118182811517,
+          "direction_error_deg": null,
+          "accel_n": 58,
+          "joint_accel_peak_radps2": 1.329161272571594,
+          "joint_accel_rms_radps2": 0.17166693657124496,
+          "action_delta_rms": 0.014690329453897337,
+          "torso_xy_gyro_rms_radps": 0.14404470280038634,
+          "max_tilt_rad": 0.060989896631619134
+        }
+      },
+      "recording_dir": "/tmp/op3-stop6/forward-1",
+      "last_actor_command": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "inferred_deceleration_start": 9.18,
+      "deceleration_elapsed_s": 0.5,
+      "deceleration_first_command": [
+        0.20000000298023224,
+        0.0,
+        0.0
+      ],
+      "deceleration_last_command": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "case": "left",
+      "status": "completed",
+      "walk_start": 5.0,
+      "cooldown_start": 10.56,
+      "cooldown_complete": 11.56,
+      "last_t": 11.78,
+      "stop_observation_s": 1.2,
+      "requested_stop_support": null,
+      "stop_trigger": "time",
+      "stop_request_sim_time": 10.040000000000001,
+      "planned_walk_seconds": 5.0,
+      "pose_samples": 703,
+      "fault": null,
+      "overrides": [],
+      "last_joint_t": 11.78,
+      "last_imu_t": 11.78,
+      "ros_clock_s": 11.780000000000001,
+      "post_stop_action_count": 0,
+      "stop_knee_flexion_difference_rad": 0.04850172996520996,
+      "stop_knee_flexion_rate_difference_radps": -0.4163844341704104,
+      "stop_tilt_rad": 0.03612652810194647,
+      "first_target_step_rad": 0.09718483686447144,
+      "walk_s": 5.5600000000000005,
+      "max_action_gap_s": 0.02000000000000135,
+      "max_pair_skew_s": 0.004999999999999893,
+      "windows": {
+        "start": {
+          "max_target_step_rad": 0.09718483686447144,
+          "pose_n": 40,
+          "mean_body_twist": [
+            0.0019459039825981956,
+            0.01595103143009155,
+            0.003949173143829698
+          ],
+          "xy_rmse_mps": 0.15228488574292273,
+          "yaw_rmse_radps": 0.053199577639110006,
+          "direction_error_deg": -6.955280140141329,
+          "accel_n": 40,
+          "joint_accel_peak_radps2": 5.6000437844159565,
+          "joint_accel_rms_radps2": 1.027630012526465,
+          "action_delta_rms": 0.03990637389424628,
+          "torso_xy_gyro_rms_radps": 0.16841533364707542,
+          "max_tilt_rad": 0.0288695346034618
+        },
+        "steady": {
+          "max_target_step_rad": 0.4336549639701843,
+          "pose_n": 150,
+          "mean_body_twist": [
+            0.006902964235469701,
+            0.04415128977137126,
+            -0.008408513458275212
+          ],
+          "xy_rmse_mps": 0.1465122267786729,
+          "yaw_rmse_radps": 0.18650166603782478,
+          "direction_error_deg": -8.886138188142889,
+          "accel_n": 150,
+          "joint_accel_peak_radps2": 13.899441760909939,
+          "joint_accel_rms_radps2": 2.855086298210884,
+          "action_delta_rms": 0.12960697281918823,
+          "torso_xy_gyro_rms_radps": 0.2942006776402219,
+          "max_tilt_rad": 0.07871013867778558
+        },
+        "stop": {
+          "max_target_step_rad": 0.04158222675323486,
+          "pose_n": 60,
+          "mean_body_twist": [
+            -0.008826758150052348,
+            0.0021390188460568152,
+            0.05185260819762924
+          ],
+          "xy_rmse_mps": 0.05124675717726622,
+          "yaw_rmse_radps": 0.05956536436861855,
+          "direction_error_deg": null,
+          "accel_n": 59,
+          "joint_accel_peak_radps2": 2.220468126740533,
+          "joint_accel_rms_radps2": 0.2355290882217652,
+          "action_delta_rms": null,
+          "torso_xy_gyro_rms_radps": 0.16666765214962342,
+          "max_tilt_rad": 0.03835652485523875
+        },
+        "stop_response": {
+          "max_target_step_rad": 0.04158222675323486,
+          "pose_n": 60,
+          "mean_body_twist": [
+            -0.008826758150052348,
+            0.0021390188460568152,
+            0.05185260819762924
+          ],
+          "xy_rmse_mps": 0.05124675717726622,
+          "yaw_rmse_radps": 0.05956536436861855,
+          "direction_error_deg": null,
+          "accel_n": 59,
+          "joint_accel_peak_radps2": 2.220468126740533,
+          "joint_accel_rms_radps2": 0.2355290882217652,
+          "action_delta_rms": 0.04356959160849348,
+          "torso_xy_gyro_rms_radps": 0.16666765214962342,
+          "max_tilt_rad": 0.03835652485523875
+        }
+      },
+      "recording_dir": "/tmp/op3-stop6/left-1",
+      "last_actor_command": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "inferred_deceleration_start": 10.06,
+      "deceleration_elapsed_s": 0.5,
+      "deceleration_first_command": [
+        0.0,
+        0.15000000596046448,
+        0.0
+      ],
+      "deceleration_last_command": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "case": "right",
+      "status": "completed",
+      "walk_start": 4.34,
+      "cooldown_start": 9.86,
+      "cooldown_complete": 10.86,
+      "deceleration_start": 9.36,
+      "stop_mode": "controlled",
+      "last_t": 11.06,
+      "stop_observation_s": 1.2,
+      "requested_stop_support": null,
+      "stop_trigger": "time",
+      "stop_request_sim_time": 9.352,
+      "planned_walk_seconds": 5.0,
+      "pose_samples": 660,
+      "fault": null,
+      "overrides": [],
+      "last_joint_t": 11.059,
+      "last_imu_t": 11.06,
+      "ros_clock_s": 11.061,
+      "deceleration_first_command": [
+        0.0,
+        -0.15000000596046448,
+        0.0
+      ],
+      "deceleration_last_command": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "deceleration_elapsed_s": 0.5,
+      "post_stop_action_count": 0,
+      "stop_knee_flexion_difference_rad": -0.04730343818664551,
+      "stop_knee_flexion_rate_difference_radps": 0.2646017624051161,
+      "stop_tilt_rad": 0.059129976897560665,
+      "first_target_step_rad": 0.09718304872512817,
+      "walk_s": 5.52,
+      "max_action_gap_s": 0.02000000000000135,
+      "max_pair_skew_s": 0.0010000000000012221,
+      "windows": {
+        "start": {
+          "max_target_step_rad": 0.09718304872512817,
+          "pose_n": 40,
+          "mean_body_twist": [
+            0.014452013262522092,
+            -0.05109860972546171,
+            -0.015005849085570719
+          ],
+          "xy_rmse_mps": 0.12985816699833544,
+          "yaw_rmse_radps": 0.05864203871456855,
+          "direction_error_deg": 15.792280206881726,
+          "accel_n": 40,
+          "joint_accel_peak_radps2": 13.207064382475018,
+          "joint_accel_rms_radps2": 2.338358975963531,
+          "action_delta_rms": 0.06618392015070938,
+          "torso_xy_gyro_rms_radps": 0.2056146655470521,
+          "max_tilt_rad": 0.0474632826177403
+        },
+        "steady": {
+          "max_target_step_rad": 0.3813011646270752,
+          "pose_n": 150,
+          "mean_body_twist": [
+            0.007211671492635966,
+            -0.04119056047091507,
+            -0.01391323139331037
+          ],
+          "xy_rmse_mps": 0.14489503035313328,
+          "yaw_rmse_radps": 0.100956546325652,
+          "direction_error_deg": 9.930730917810635,
+          "accel_n": 150,
+          "joint_accel_peak_radps2": 15.593720234807495,
+          "joint_accel_rms_radps2": 2.6620187281174337,
+          "action_delta_rms": 0.1493946929875349,
+          "torso_xy_gyro_rms_radps": 0.32476138848554637,
+          "max_tilt_rad": 0.11047685215635918
+        },
+        "deceleration": {
+          "max_target_step_rad": 0.09826253354549408,
+          "pose_n": 25,
+          "mean_body_twist": [
+            0.000901315132284151,
+            -0.0036763202592115128,
+            -0.08666945068738813
+          ],
+          "xy_rmse_mps": 0.12286322778817887,
+          "yaw_rmse_radps": 0.11360866686513617,
+          "direction_error_deg": null,
+          "accel_n": 25,
+          "joint_accel_peak_radps2": 14.774916275178729,
+          "joint_accel_rms_radps2": 2.6722763447918,
+          "action_delta_rms": 0.047492855646115176,
+          "torso_xy_gyro_rms_radps": 0.2747915577458433,
+          "max_tilt_rad": 0.0670806322866054
+        },
+        "stop": {
+          "max_target_step_rad": 0.014252185821533203,
+          "pose_n": 59,
+          "mean_body_twist": [
+            -0.00731289992688746,
+            0.00018456651221151191,
+            -0.04750613771391216
+          ],
+          "xy_rmse_mps": 0.07117959600213036,
+          "yaw_rmse_radps": 0.06212066405689651,
+          "direction_error_deg": null,
+          "accel_n": 57,
+          "joint_accel_peak_radps2": 1.6157084949190665,
+          "joint_accel_rms_radps2": 0.22394349135955724,
+          "action_delta_rms": null,
+          "torso_xy_gyro_rms_radps": 0.20503465623274586,
+          "max_tilt_rad": 0.059129976897560665
+        },
+        "stop_response": {
+          "max_target_step_rad": 0.09826253354549408,
+          "pose_n": 60,
+          "mean_body_twist": [
+            -0.0052212058601493645,
+            -0.00933699940210792,
+            -0.05999168562938454
+          ],
+          "xy_rmse_mps": 0.1044007674720085,
+          "yaw_rmse_radps": 0.08393510542791918,
+          "direction_error_deg": null,
+          "accel_n": 60,
+          "joint_accel_peak_radps2": 14.774916275178729,
+          "joint_accel_rms_radps2": 1.7383296720618115,
+          "action_delta_rms": 0.046683574983577406,
+          "torso_xy_gyro_rms_radps": 0.2663964996309945,
+          "max_tilt_rad": 0.0670806322866054
+        }
+      },
+      "recording_dir": "/tmp/op3-stop6/right-1",
+      "last_actor_command": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "case": "forward",
+      "status": "completed",
+      "walk_start": 5.58,
+      "cooldown_start": 11.1,
+      "cooldown_complete": 12.1,
+      "deceleration_start": 10.6,
+      "stop_mode": "controlled",
+      "last_t": 12.3,
+      "stop_observation_s": 1.2,
+      "requested_stop_support": null,
+      "stop_trigger": "time",
+      "stop_request_sim_time": 10.591000000000001,
+      "planned_walk_seconds": 5.0,
+      "pose_samples": 745,
+      "fault": null,
+      "overrides": [
+        "--ros-args",
+        "-p",
+        "track_line:=true"
+      ],
+      "last_joint_t": 12.3,
+      "last_imu_t": 12.3,
+      "ros_clock_s": 12.301,
+      "deceleration_first_command": [
+        0.20000000298023224,
+        0.0,
+        0.055353020498523586
+      ],
+      "deceleration_last_command": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "deceleration_elapsed_s": 0.5,
+      "post_stop_action_count": 0,
+      "stop_knee_flexion_difference_rad": -0.03954923152923584,
+      "stop_knee_flexion_rate_difference_radps": -0.036608806346233674,
+      "stop_tilt_rad": 0.04223311578670914,
+      "first_target_step_rad": 0.09718388319015503,
+      "walk_s": 5.52,
+      "max_action_gap_s": 0.02000000000000135,
+      "max_pair_skew_s": 0.0019999999999997797,
+      "windows": {
+        "start": {
+          "max_target_step_rad": 0.09718388319015503,
+          "pose_n": 40,
+          "mean_body_twist": [
+            0.03485911213202057,
+            0.010947013713913958,
+            0.0119089428076222
+          ],
+          "xy_rmse_mps": 0.18449885809190686,
+          "yaw_rmse_radps": 0.04609828668056055,
+          "direction_error_deg": 17.43416248637114,
+          "accel_n": 40,
+          "joint_accel_peak_radps2": 8.864345099067464,
+          "joint_accel_rms_radps2": 1.8261488298853576,
+          "action_delta_rms": 0.051631147813726304,
+          "torso_xy_gyro_rms_radps": 0.1968372954097906,
+          "max_tilt_rad": 0.04259578957435002
+        },
+        "steady": {
+          "max_target_step_rad": 0.3180432915687561,
+          "pose_n": 150,
+          "mean_body_twist": [
+            0.05564868090105705,
+            0.0014876477537579891,
+            0.005572367116449698
+          ],
+          "xy_rmse_mps": 0.17554424490081577,
+          "yaw_rmse_radps": 0.10087057018790628,
+          "direction_error_deg": 1.531314678628438,
+          "accel_n": 150,
+          "joint_accel_peak_radps2": 18.765084594610684,
+          "joint_accel_rms_radps2": 4.159319419113665,
+          "action_delta_rms": 0.13005834837252747,
+          "torso_xy_gyro_rms_radps": 0.24745175092104776,
+          "max_tilt_rad": 0.08248221429385551
+        },
+        "deceleration": {
+          "max_target_step_rad": 0.08898842334747314,
+          "pose_n": 25,
+          "mean_body_twist": [
+            -0.014355626799596144,
+            0.012506730692907957,
+            -0.0329621816824529
+          ],
+          "xy_rmse_mps": 0.07087762220479206,
+          "yaw_rmse_radps": 0.05432724538061985,
+          "direction_error_deg": null,
+          "accel_n": 25,
+          "joint_accel_peak_radps2": 11.566026944023005,
+          "joint_accel_rms_radps2": 1.9468645834215388,
+          "action_delta_rms": 0.0686309298205341,
+          "torso_xy_gyro_rms_radps": 0.17112804776050922,
+          "max_tilt_rad": 0.05311791380919038
+        },
+        "stop": {
+          "max_target_step_rad": 0.03092128038406372,
+          "pose_n": 59,
+          "mean_body_twist": [
+            -0.013270797087202753,
+            -0.004526875694057472,
+            -0.025950402323970265
+          ],
+          "xy_rmse_mps": 0.06740622171609352,
+          "yaw_rmse_radps": 0.037166664527799785,
+          "direction_error_deg": null,
+          "accel_n": 58,
+          "joint_accel_peak_radps2": 1.7868746047202184,
+          "joint_accel_rms_radps2": 0.16297061753675365,
+          "action_delta_rms": null,
+          "torso_xy_gyro_rms_radps": 0.1923290203061798,
+          "max_tilt_rad": 0.047745108862483496
+        },
+        "stop_response": {
+          "max_target_step_rad": 0.08898842334747314,
+          "pose_n": 60,
+          "mean_body_twist": [
+            -0.015567916966080713,
+            0.00439169887062541,
+            -0.035876972254978226
+          ],
+          "xy_rmse_mps": 0.07551925484797105,
+          "yaw_rmse_radps": 0.04921036581212608,
+          "direction_error_deg": null,
+          "accel_n": 60,
+          "joint_accel_peak_radps2": 11.566026944023005,
+          "joint_accel_rms_radps2": 1.2663048864735682,
+          "action_delta_rms": 0.06777266930627261,
+          "torso_xy_gyro_rms_radps": 0.2006113897460647,
+          "max_tilt_rad": 0.05311791380919038
+        }
+      },
+      "recording_dir": "/tmp/op3-stop6/safety-controlled-1",
+      "last_actor_command": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "case": "forward",
+      "status": "guard",
+      "walk_start": null,
+      "cooldown_start": null,
+      "cooldown_complete": null,
+      "deceleration_start": null,
+      "stop_mode": "interrupt",
+      "last_t": 3.36,
+      "stop_observation_s": 1.2,
+      "requested_stop_support": null,
+      "stop_trigger": null,
+      "stop_request_sim_time": null,
+      "planned_walk_seconds": 5.0,
+      "pose_samples": 213,
+      "fault": "no synchronized joint and IMU frame within the sensor age limit",
+      "overrides": [
+        "--ros-args",
+        "-p",
+        "track_line:=true"
+      ],
+      "last_joint_t": 3.487,
+      "last_imu_t": 3.46,
+      "ros_clock_s": 3.487,
+      "recording_dir": "/tmp/op3-stop6/safety-interrupt-1"
+    },
+    {
+      "case": "forward",
+      "status": "completed",
+      "walk_start": 4.18,
+      "cooldown_start": 9.58,
+      "cooldown_complete": 10.58,
+      "deceleration_start": 9.22,
+      "stop_mode": "interrupt",
+      "last_t": 10.8,
+      "stop_observation_s": 1.2,
+      "requested_stop_support": null,
+      "stop_trigger": "time",
+      "stop_request_sim_time": 9.215,
+      "planned_walk_seconds": 5.0,
+      "pose_samples": 641,
+      "fault": null,
+      "overrides": [
+        "--ros-args",
+        "-p",
+        "track_line:=true"
+      ],
+      "last_joint_t": 10.8,
+      "last_imu_t": 10.8,
+      "ros_clock_s": 10.8,
+      "deceleration_first_command": [
+        0.20000000298023224,
+        0.0,
+        0.01688313491827184
+      ],
+      "deceleration_last_command": [
+        0.06400000095367438,
+        0.0,
+        0.005402603173846994
+      ],
+      "deceleration_elapsed_s": 0.35999999999999943,
+      "post_stop_action_count": 0,
+      "stop_knee_flexion_difference_rad": -0.03639256954193115,
+      "stop_knee_flexion_rate_difference_radps": -0.18720734202933798,
+      "stop_tilt_rad": 0.047265635917599184,
+      "first_target_step_rad": 0.09718388319015503,
+      "walk_s": 5.380000000000001,
+      "max_action_gap_s": 0.02000000000000135,
+      "max_pair_skew_s": 0.0010000000000012221,
+      "windows": {
+        "start": {
+          "max_target_step_rad": 0.09718388319015503,
+          "pose_n": 40,
+          "mean_body_twist": [
+            0.02753709036160683,
+            0.009604340753792025,
+            0.0013233980621447893
+          ],
+          "xy_rmse_mps": 0.19012411634376522,
+          "yaw_rmse_radps": 0.03923988279616527,
+          "direction_error_deg": 19.227665442492057,
+          "accel_n": 40,
+          "joint_accel_peak_radps2": 7.426878609731091,
+          "joint_accel_rms_radps2": 1.5860628746531822,
+          "action_delta_rms": 0.04828275567132455,
+          "torso_xy_gyro_rms_radps": 0.18199706633595597,
+          "max_tilt_rad": 0.041105619494866796
+        },
+        "steady": {
+          "max_target_step_rad": 0.20806139707565308,
+          "pose_n": 150,
+          "mean_body_twist": [
+            0.05481967249066712,
+            0.013355180238919543,
+            0.00024075262978777356
+          ],
+          "xy_rmse_mps": 0.17525056802271802,
+          "yaw_rmse_radps": 0.12096297683992857,
+          "direction_error_deg": 13.691697540639119,
+          "accel_n": 150,
+          "joint_accel_peak_radps2": 16.841079827195042,
+          "joint_accel_rms_radps2": 3.9596507335697093,
+          "action_delta_rms": 0.11011455206941394,
+          "torso_xy_gyro_rms_radps": 0.242990849644888,
+          "max_tilt_rad": 0.06995959644951198
+        },
+        "deceleration": {
+          "max_target_step_rad": 0.04191988706588745,
+          "pose_n": 17,
+          "mean_body_twist": [
+            0.0007675141680182086,
+            0.01453396076898361,
+            -0.05063657378298233
+          ],
+          "xy_rmse_mps": 0.08170882161326697,
+          "yaw_rmse_radps": 0.05995547245488285,
+          "direction_error_deg": null,
+          "accel_n": 17,
+          "joint_accel_peak_radps2": 8.612237009807796,
+          "joint_accel_rms_radps2": 2.5264052138657482,
+          "action_delta_rms": 0.03729252727246958,
+          "torso_xy_gyro_rms_radps": 0.1583772062398189,
+          "max_tilt_rad": 0.05149563623900701
+        },
+        "stop": {
+          "max_target_step_rad": 0.0015795230865478516,
+          "pose_n": 60,
+          "mean_body_twist": [
+            -0.013348317384720861,
+            -0.008092427749794455,
+            -0.03008207722289065
+          ],
+          "xy_rmse_mps": 0.0925739998985447,
+          "yaw_rmse_radps": 0.0467572108862429,
+          "direction_error_deg": null,
+          "accel_n": 59,
+          "joint_accel_peak_radps2": 4.106828926926782,
+          "joint_accel_rms_radps2": 0.32154486441740154,
+          "action_delta_rms": null,
+          "torso_xy_gyro_rms_radps": 0.24895262386184347,
+          "max_tilt_rad": 0.07070091936331988
+        },
+        "stop_response": {
+          "max_target_step_rad": 0.04191988706588745,
+          "pose_n": 59,
+          "mean_body_twist": [
+            -0.00809870953301958,
+            0.0006244649684104017,
+            -0.03665676190658486
+          ],
+          "xy_rmse_mps": 0.09745513266959874,
+          "yaw_rmse_radps": 0.05468294560668555,
+          "direction_error_deg": null,
+          "accel_n": 59,
+          "joint_accel_peak_radps2": 8.612237009807796,
+          "joint_accel_rms_radps2": 1.3927654945018353,
+          "action_delta_rms": 0.03729252727246958,
+          "torso_xy_gyro_rms_radps": 0.2405410535174041,
+          "max_tilt_rad": 0.07070091936331988
+        }
+      },
+      "recording_dir": "/tmp/op3-stop6/safety-interrupt-2",
+      "last_actor_command": [
+        0.06400000095367438,
+        0.0,
+        0.005402603173846994
+      ]
+    },
+    {
+      "case": "forward",
+      "status": "completed",
+      "walk_start": 4.36,
+      "cooldown_start": 9.4,
+      "cooldown_complete": 10.4,
+      "deceleration_start": null,
+      "stop_mode": "invalid",
+      "last_t": 10.62,
+      "stop_observation_s": 1.2,
+      "requested_stop_support": null,
+      "stop_trigger": "time",
+      "stop_request_sim_time": 9.386000000000001,
+      "planned_walk_seconds": 5.0,
+      "pose_samples": 635,
+      "fault": null,
+      "overrides": [
+        "--ros-args",
+        "-p",
+        "track_line:=true"
+      ],
+      "last_joint_t": 10.62,
+      "last_imu_t": 10.62,
+      "ros_clock_s": 10.620000000000001,
+      "post_stop_action_count": 0,
+      "stop_knee_flexion_difference_rad": -0.0795133113861084,
+      "stop_knee_flexion_rate_difference_radps": 0.15542603815051612,
+      "stop_tilt_rad": 0.06069287258243336,
+      "first_target_step_rad": 0.09718483686447144,
+      "walk_s": 5.0200000000000005,
+      "max_action_gap_s": 0.02000000000000135,
+      "max_pair_skew_s": 0.004000000000001336,
+      "windows": {
+        "start": {
+          "max_target_step_rad": 0.09718483686447144,
+          "pose_n": 40,
+          "mean_body_twist": [
+            0.02269896387157351,
+            -0.00048325303681475876,
+            0.016171414914777565
+          ],
+          "xy_rmse_mps": 0.18427724123875733,
+          "yaw_rmse_radps": 0.05559736935854471,
+          "direction_error_deg": -1.21962295271836,
+          "accel_n": 40,
+          "joint_accel_peak_radps2": 5.366708899054936,
+          "joint_accel_rms_radps2": 0.8619245622609175,
+          "action_delta_rms": 0.037171469535743074,
+          "torso_xy_gyro_rms_radps": 0.13245126504657428,
+          "max_tilt_rad": 0.043258312371117
+        },
+        "steady": {
+          "max_target_step_rad": 0.4025695323944092,
+          "pose_n": 150,
+          "mean_body_twist": [
+            0.06587426965403022,
+            0.003346250859475004,
+            -0.03303686066910989
+          ],
+          "xy_rmse_mps": 0.17764328703485605,
+          "yaw_rmse_radps": 0.13994078947973823,
+          "direction_error_deg": 2.907985135324609,
+          "accel_n": 150,
+          "joint_accel_peak_radps2": 16.64014112643845,
+          "joint_accel_rms_radps2": 4.279839299748051,
+          "action_delta_rms": 0.1499789468193937,
+          "torso_xy_gyro_rms_radps": 0.3098883580278086,
+          "max_tilt_rad": 0.08139127827099252
+        },
+        "stop": {
+          "max_target_step_rad": 0.003157377243041992,
+          "pose_n": 60,
+          "mean_body_twist": [
+            -0.0202020235286895,
+            -0.004757206428511669,
+            -0.08356145204100406
+          ],
+          "xy_rmse_mps": 0.08374519212532254,
+          "yaw_rmse_radps": 0.11096418669285155,
+          "direction_error_deg": null,
+          "accel_n": 59,
+          "joint_accel_peak_radps2": 5.888404728431079,
+          "joint_accel_rms_radps2": 0.6070232589380443,
+          "action_delta_rms": null,
+          "torso_xy_gyro_rms_radps": 0.24608365724316136,
+          "max_tilt_rad": 0.06430401834681548
+        },
+        "stop_response": {
+          "max_target_step_rad": 0.003157377243041992,
+          "pose_n": 60,
+          "mean_body_twist": [
+            -0.0202020235286895,
+            -0.004757206428511669,
+            -0.08356145204100406
+          ],
+          "xy_rmse_mps": 0.08374519212532254,
+          "yaw_rmse_radps": 0.11096418669285155,
+          "direction_error_deg": null,
+          "accel_n": 59,
+          "joint_accel_peak_radps2": 5.888404728431079,
+          "joint_accel_rms_radps2": 0.6070232589380443,
+          "action_delta_rms": null,
+          "torso_xy_gyro_rms_radps": 0.24608365724316136,
+          "max_tilt_rad": 0.06430401834681548
+        }
+      },
+      "recording_dir": "/tmp/op3-stop6/safety-invalid-1",
+      "last_actor_command": [
+        0.20000000298023224,
+        0.0,
+        0.20400981187663172
+      ]
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+Tue Dec 29 19:07:37 UTC 2026
+blenders jazzy
+8.16.0
+ros-jazzy-gz-physics-vendor	0.0.10-1noble.20261212.045651
+ros-jazzy-gz-ros2-control	1.2.20-1noble.20261212.184405
+ros-jazzy-hardware-interface	4.50.0-1noble.20261212.180051
+.
+f905074c281bbdf732c84c36f6ddc33a4cc04742
+src/rl_walking_policy
+c37981d406d0d0887c2b89eb6ab6a3bad0f889db
+src/ROBOTIS-OP3-Common/op3_description
+0ed9a4185267695a850af7a0fa7ae39a7d983bdd
+src/ROBOTIS-OP3-Simulations/op3_gazebo_ros2
+0ef69ba70af32409fbf821feb64425cc1287387a
+9546d5a2a33210157ccb2c8538009794371b33c3fcc800bcb53e5266cd8c343d  /home/vicman/.local/share/blendersfc/rl-walking/baseline/policy.npz
+dc5e78027018084e7754887163d38861f01524d359dcf681c6663d9ba753af25  /tmp/op3-stop6/forward-1/frames.jsonl

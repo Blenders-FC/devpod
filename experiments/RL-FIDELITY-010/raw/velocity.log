@@ -1,0 +1,242 @@
+[1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="robotis_op3"]/link[@name="base"]/sensor[@name="imu"]/gz_frame_id:/tmp/tmp_9oqz5u9/op3.urdf:L0]: XML Element[gz_frame_id], child of element[sensor], not defined in SDF. Copying[gz_frame_id] as children of [sensor].
+[1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="robotis_op3"]/link[@name="base"]/sensor[@name="imu"]/imu/enable_metrics:/tmp/tmp_9oqz5u9/op3.urdf:L0]: XML Element[enable_metrics], child of element[imu], not defined in SDF. Copying[enable_metrics] as children of [imu].
+[1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="robotis_op3"]/link[@name="base"]/sensor[@name="imu"]/imu/frame_id:/tmp/tmp_9oqz5u9/op3.urdf:L0]: XML Element[frame_id], child of element[imu], not defined in SDF. Copying[frame_id] as children of [imu].
+[1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="robotis_op3"]/link[@name="head_tilt_link"]/sensor[@name="camera"]/gz_frame_id:/tmp/tmp_9oqz5u9/op3.urdf:L0]: XML Element[gz_frame_id], child of element[sensor], not defined in SDF. Copying[gz_frame_id] as children of [sensor].
+[1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="robotis_op3"]/link[@name="head_tilt_link"]/sensor[@name="camera"]/camera[@name="__default__"]/frame_id:/tmp/tmp_9oqz5u9/op3.urdf:L0]: XML Element[frame_id], child of element[camera], not defined in SDF. Copying[frame_id] as children of [camera].
+[1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="robotis_op3"]/link[@name="head_tilt_link"]/sensor[@name="camera"]/alwaysOn:/tmp/tmp_9oqz5u9/op3.urdf:L0]: XML Element[alwaysOn], child of element[sensor], not defined in SDF. Copying[alwaysOn] as children of [sensor].
+[1;33mWarning [Utils.cc:132][0m [/sdf/world[@name="check"]/model[@name="robotis_op3"]/link[@name="base"]/sensor[@name="imu"]/imu/enable_metrics:/tmp/tmp_9oqz5u9/stack.sdf:L22]: XML Element[enable_metrics], child of element[imu], not defined in SDF. Copying[enable_metrics] as children of [imu].
+[1;33mWarning [Utils.cc:132][0m [/sdf/world[@name="check"]/model[@name="robotis_op3"]/link[@name="base"]/sensor[@name="imu"]/imu/frame_id:/tmp/tmp_9oqz5u9/stack.sdf:L23]: XML Element[frame_id], child of element[imu], not defined in SDF. Copying[frame_id] as children of [imu].
+[1;33mWarning [Utils.cc:132][0m [/sdf/world[@name="check"]/model[@name="robotis_op3"]/link[@name="base"]/sensor[@name="imu"]/gz_frame_id:/tmp/tmp_9oqz5u9/stack.sdf:L30]: XML Element[gz_frame_id], child of element[sensor], not defined in SDF. Copying[gz_frame_id] as children of [sensor].
+[WARN] [1798573239.656105119] [robot_state_publisher]: No robot_description parameter, but command-line argument available.  Assuming argument is name of URDF file.  This backwards compatibility fallback will be removed in the future.
+[INFO] [1798573239.663900631] [robot_state_publisher]: Robot initialized
+[INFO] [1798573239.915974319] [gz_ros_control]: [gz_ros2_control] Fixed joint ['support'] (Entity='47') is skipped.
+[INFO] [1798573239.919780884] [gz_ros_control]: Loading controller_manager
+[INFO] [1798573239.944569174] [controller_manager]: Using ROS clock for triggering controller manager cycles.
+[WARN] [1798573239.944609227] [controller_manager]: The resource manager is not yet initialized, will wait for the robot description to initialize it..
+[INFO] [1798573239.950370634] [controller_manager]: Subscribing to '/robot_description' topic for robot description.
+[WARN] [1798573239.950415586] [gz_ros_control]: Waiting RM to load and initialize hardware...
+[INFO] [1798573240.208805946] [controller_manager]: Received robot description from topic.
+[INFO] [1798573240.208984242] [controller_manager]: Enforcing command limits is disabled. Command limits from URDF will be ignored.
+[INFO] [1798573240.218107985] [gz_ros_control]: The position_proportional_gain has been set to: 0.015
+[INFO] [1798573240.218161733] [gz_ros_control]: Loading joint: r_sho_pitch
+[INFO] [1798573240.218174186] [gz_ros_control]: 	State:
+[INFO] [1798573240.218183784] [gz_ros_control]: 		 position
+[INFO] [1798573240.218204031] [gz_ros_control]: 			 found initial value: 0.000000
+[INFO] [1798573240.218230439] [gz_ros_control]: 		 velocity
+[INFO] [1798573240.218252129] [gz_ros_control]: 		 effort
+[INFO] [1798573240.218260594] [gz_ros_control]: 	Command:
+[INFO] [1798573240.218267387] [gz_ros_control]: 		 position
+[INFO] [1798573240.218285269] [gz_ros_control]: Loading joint: l_sho_pitch
+[INFO] [1798573240.218292873] [gz_ros_control]: 	State:
+[INFO] [1798573240.218299635] [gz_ros_control]: 		 position
+[INFO] [1798573240.218306318] [gz_ros_control]: 			 found initial value: 0.000000
+[INFO] [1798573240.218314092] [gz_ros_control]: 		 velocity
+[INFO] [1798573240.218321646] [gz_ros_control]: 		 effort
+[INFO] [1798573240.218328508] [gz_ros_control]: 	Command:
+[INFO] [1798573240.218335010] [gz_ros_control]: 		 position
+[INFO] [1798573240.218347212] [gz_ros_control]: Loading joint: r_sho_roll
+[INFO] [1798573240.218354476] [gz_ros_control]: 	State:
+[INFO] [1798573240.218360998] [gz_ros_control]: 		 position
+[INFO] [1798573240.218367590] [gz_ros_control]: 			 found initial value: 0.000000
+[INFO] [1798573240.218374853] [gz_ros_control]: 		 velocity
+[INFO] [1798573240.218381736] [gz_ros_control]: 		 effort
+[INFO] [1798573240.218389570] [gz_ros_control]: 	Command:
+[INFO] [1798573240.218403225] [gz_ros_control]: 		 position
+[INFO] [1798573240.218423442] [gz_ros_control]: Loading joint: l_sho_roll
+[INFO] [1798573240.218435043] [gz_ros_control]: 	State:
+[INFO] [1798573240.218442066] [gz_ros_control]: 		 position
+[INFO] [1798573240.218448728] [gz_ros_control]: 			 found initial value: 0.000000
+[INFO] [1798573240.218456402] [gz_ros_control]: 		 velocity
+[INFO] [1798573240.218463385] [gz_ros_control]: 		 effort
+[INFO] [1798573240.218470458] [gz_ros_control]: 	Command:
+[INFO] [1798573240.218476869] [gz_ros_control]: 		 position
+[INFO] [1798573240.218488270] [gz_ros_control]: Loading joint: r_el
+[INFO] [1798573240.218495594] [gz_ros_control]: 	State:
+[INFO] [1798573240.218502396] [gz_ros_control]: 		 position
+[INFO] [1798573240.218508627] [gz_ros_control]: 			 found initial value: 0.000000
+[INFO] [1798573240.218515680] [gz_ros_control]: 		 velocity
+[INFO] [1798573240.218522252] [gz_ros_control]: 		 effort
+[INFO] [1798573240.218528824] [gz_ros_control]: 	Command:
+[INFO] [1798573240.218535386] [gz_ros_control]: 		 position
+[INFO] [1798573240.218546917] [gz_ros_control]: Loading joint: l_el
+[INFO] [1798573240.218554070] [gz_ros_control]: 	State:
+[INFO] [1798573240.218560612] [gz_ros_control]: 		 position
+[INFO] [1798573240.218566914] [gz_ros_control]: 			 found initial value: 0.000000
+[INFO] [1798573240.218573997] [gz_ros_control]: 		 velocity
+[INFO] [1798573240.218582242] [gz_ros_control]: 		 effort
+[INFO] [1798573240.218588804] [gz_ros_control]: 	Command:
+[INFO] [1798573240.218595326] [gz_ros_control]: 		 position
+[INFO] [1798573240.218606055] [gz_ros_control]: Loading joint: r_hip_yaw
+[INFO] [1798573240.218633926] [gz_ros_control]: 	State:
+[INFO] [1798573240.218641871] [gz_ros_control]: 		 position
+[INFO] [1798573240.218648693] [gz_ros_control]: 			 found initial value: 0.000000
+[INFO] [1798573240.218655977] [gz_ros_control]: 		 velocity
+[INFO] [1798573240.218662769] [gz_ros_control]: 		 effort
+[INFO] [1798573240.218669531] [gz_ros_control]: 	Command:
+[INFO] [1798573240.218675963] [gz_ros_control]: 		 position
+[INFO] [1798573240.218688616] [gz_ros_control]: Loading joint: l_hip_yaw
+[INFO] [1798573240.218695749] [gz_ros_control]: 	State:
+[INFO] [1798573240.218702311] [gz_ros_control]: 		 position
+[INFO] [1798573240.218708743] [gz_ros_control]: 			 found initial value: 0.000000
+[INFO] [1798573240.218720274] [gz_ros_control]: 		 velocity
+[INFO] [1798573240.218727127] [gz_ros_control]: 		 effort
+[INFO] [1798573240.218733849] [gz_ros_control]: 	Command:
+[INFO] [1798573240.218740221] [gz_ros_control]: 		 position
+[INFO] [1798573240.218751311] [gz_ros_control]: Loading joint: r_hip_roll
+[INFO] [1798573240.218763543] [gz_ros_control]: 	State:
+[INFO] [1798573240.218773642] [gz_ros_control]: 		 position
+[INFO] [1798573240.218780274] [gz_ros_control]: 			 found initial value: 0.000000
+[INFO] [1798573240.218787657] [gz_ros_control]: 		 velocity
+[INFO] [1798573240.218799239] [gz_ros_control]: 		 effort
+[INFO] [1798573240.218806001] [gz_ros_control]: 	Command:
+[INFO] [1798573240.218812573] [gz_ros_control]: 		 position
+[INFO] [1798573240.218826048] [gz_ros_control]: Loading joint: l_hip_roll
+[INFO] [1798573240.218833481] [gz_ros_control]: 	State:
+[INFO] [1798573240.218840193] [gz_ros_control]: 		 position
+[INFO] [1798573240.218846765] [gz_ros_control]: 			 found initial value: 0.000000
+[INFO] [1798573240.218853979] [gz_ros_control]: 		 velocity
+[INFO] [1798573240.218860621] [gz_ros_control]: 		 effort
+[INFO] [1798573240.218867273] [gz_ros_control]: 	Command:
+[INFO] [1798573240.218873785] [gz_ros_control]: 		 position
+[INFO] [1798573240.218884915] [gz_ros_control]: Loading joint: r_hip_pitch
+[INFO] [1798573240.218891948] [gz_ros_control]: 	State:
+[INFO] [1798573240.218898460] [gz_ros_control]: 		 position
+[INFO] [1798573240.218904771] [gz_ros_control]: 			 found initial value: 0.000000
+[INFO] [1798573240.218911884] [gz_ros_control]: 		 velocity
+[INFO] [1798573240.218918517] [gz_ros_control]: 		 effort
+[INFO] [1798573240.218927623] [gz_ros_control]: 	Command:
+[INFO] [1798573240.218934085] [gz_ros_control]: 		 position
+[INFO] [1798573240.218944935] [gz_ros_control]: Loading joint: l_hip_pitch
+[INFO] [1798573240.218951857] [gz_ros_control]: 	State:
+[INFO] [1798573240.218958419] [gz_ros_control]: 		 position
+[INFO] [1798573240.218964771] [gz_ros_control]: 			 found initial value: 0.000000
+[INFO] [1798573240.218971984] [gz_ros_control]: 		 velocity
+[INFO] [1798573240.218978476] [gz_ros_control]: 		 effort
+[INFO] [1798573240.218985779] [gz_ros_control]: 	Command:
+[INFO] [1798573240.218992201] [gz_ros_control]: 		 position
+[INFO] [1798573240.219002460] [gz_ros_control]: Loading joint: r_knee
+[INFO] [1798573240.219010525] [gz_ros_control]: 	State:
+[INFO] [1798573240.219019351] [gz_ros_control]: 		 position
+[INFO] [1798573240.219025883] [gz_ros_control]: 			 found initial value: 0.000000
+[INFO] [1798573240.219037274] [gz_ros_control]: 		 velocity
+[INFO] [1798573240.219043976] [gz_ros_control]: 		 effort
+[INFO] [1798573240.219050508] [gz_ros_control]: 	Command:
+[INFO] [1798573240.219056909] [gz_ros_control]: 		 position
+[INFO] [1798573240.219068220] [gz_ros_control]: Loading joint: l_knee
+[INFO] [1798573240.219075263] [gz_ros_control]: 	State:
+[INFO] [1798573240.219081815] [gz_ros_control]: 		 position
+[INFO] [1798573240.219087956] [gz_ros_control]: 			 found initial value: 0.000000
+[INFO] [1798573240.219094959] [gz_ros_control]: 		 velocity
+[INFO] [1798573240.219101381] [gz_ros_control]: 		 effort
+[INFO] [1798573240.219107702] [gz_ros_control]: 	Command:
+[INFO] [1798573240.219114054] [gz_ros_control]: 		 position
+[INFO] [1798573240.219124413] [gz_ros_control]: Loading joint: r_ank_pitch
+[INFO] [1798573240.219131496] [gz_ros_control]: 	State:
+[INFO] [1798573240.219145622] [gz_ros_control]: 		 position
+[INFO] [1798573240.219152214] [gz_ros_control]: 			 found initial value: 0.000000
+[INFO] [1798573240.219159387] [gz_ros_control]: 		 velocity
+[INFO] [1798573240.219166119] [gz_ros_control]: 		 effort
+[INFO] [1798573240.219172791] [gz_ros_control]: 	Command:
+[INFO] [1798573240.219180746] [gz_ros_control]: 		 position
+[INFO] [1798573240.219191385] [gz_ros_control]: Loading joint: l_ank_pitch
+[INFO] [1798573240.219198458] [gz_ros_control]: 	State:
+[INFO] [1798573240.219215930] [gz_ros_control]: 		 position
+[INFO] [1798573240.219228733] [gz_ros_control]: 			 found initial value: 0.000000
+[INFO] [1798573240.219236307] [gz_ros_control]: 		 velocity
+[INFO] [1798573240.219243000] [gz_ros_control]: 		 effort
+[INFO] [1798573240.219249662] [gz_ros_control]: 	Command:
+[INFO] [1798573240.219256123] [gz_ros_control]: 		 position
+[INFO] [1798573240.219268005] [gz_ros_control]: Loading joint: r_ank_roll
+[INFO] [1798573240.219275188] [gz_ros_control]: 	State:
+[INFO] [1798573240.219281720] [gz_ros_control]: 		 position
+[INFO] [1798573240.219288042] [gz_ros_control]: 			 found initial value: 0.000000
+[INFO] [1798573240.219295245] [gz_ros_control]: 		 velocity
+[INFO] [1798573240.219301797] [gz_ros_control]: 		 effort
+[INFO] [1798573240.219313488] [gz_ros_control]: 	Command:
+[INFO] [1798573240.219319920] [gz_ros_control]: 		 position
+[INFO] [1798573240.219332072] [gz_ros_control]: Loading joint: l_ank_roll
+[INFO] [1798573240.219339155] [gz_ros_control]: 	State:
+[INFO] [1798573240.219345687] [gz_ros_control]: 		 position
+[INFO] [1798573240.219351929] [gz_ros_control]: 			 found initial value: 0.000000
+[INFO] [1798573240.219363189] [gz_ros_control]: 		 velocity
+[INFO] [1798573240.219369811] [gz_ros_control]: 		 effort
+[INFO] [1798573240.219378447] [gz_ros_control]: 	Command:
+[INFO] [1798573240.219384809] [gz_ros_control]: 		 position
+[INFO] [1798573240.219395528] [gz_ros_control]: Loading joint: head_pan
+[INFO] [1798573240.219402551] [gz_ros_control]: 	State:
+[INFO] [1798573240.219409283] [gz_ros_control]: 		 position
+[INFO] [1798573240.219415515] [gz_ros_control]: 			 found initial value: 0.000000
+[INFO] [1798573240.219422568] [gz_ros_control]: 		 velocity
+[INFO] [1798573240.219429100] [gz_ros_control]: 		 effort
+[INFO] [1798573240.219435451] [gz_ros_control]: 	Command:
+[INFO] [1798573240.219441753] [gz_ros_control]: 		 position
+[INFO] [1798573240.219451420] [gz_ros_control]: Loading joint: head_tilt
+[INFO] [1798573240.219458293] [gz_ros_control]: 	State:
+[INFO] [1798573240.219464705] [gz_ros_control]: 		 position
+[INFO] [1798573240.219470896] [gz_ros_control]: 			 found initial value: 0.000000
+[INFO] [1798573240.219477869] [gz_ros_control]: 		 velocity
+[INFO] [1798573240.219484511] [gz_ros_control]: 		 effort
+[INFO] [1798573240.219491003] [gz_ros_control]: 	Command:
+[INFO] [1798573240.219497364] [gz_ros_control]: 		 position
+[INFO] [1798573240.219541545] [gz_ros_control]: Loading sensor: imu
+[INFO] [1798573240.219549710] [gz_ros_control]: 	State:
+[WARN] [1798573240.219557053] [gz_ros_control]: IMU sensor 'imu' not found in hardware_info, skipping.
+[INFO] [1798573240.219654341] [controller_manager]: Initialize hardware 'GazeboSimSystem' 
+[WARN] [1798573240.219678656] [controller_manager.hardware_component.system.GazeboSimSystem]: Executor is not available during hardware component initialization for 'GazeboSimSystem'. Skipping node creation!
+[INFO] [1798573240.219781474] [controller_manager]: Successful initialization of hardware 'GazeboSimSystem'
+[INFO] [1798573240.220036139] [controller_manager]: Activating component 'GazeboSimSystem'.
+[INFO] [1798573240.220052809] [resource_manager]: 'configure' hardware 'GazeboSimSystem' 
+[INFO] [1798573240.220060824] [gz_ros_control]: System Successfully configured!
+[INFO] [1798573240.220068498] [resource_manager]: Successful 'configure' of hardware 'GazeboSimSystem'
+[INFO] [1798573240.220088274] [resource_manager]: 'activate' hardware 'GazeboSimSystem' 
+[INFO] [1798573240.220107730] [resource_manager]: Successful 'activate' of hardware 'GazeboSimSystem'
+[WARN] [1798573240.220203615] [controller_manager]: Component 'GazeboSimSystem' does not have read or write statistics initialized, skipping registration.
+[INFO] [1798573240.220231736] [controller_manager]: Resource Manager has been successfully initialized. Starting Controller Manager services...
+[INFO] [1798573240.381085611] [controller_manager]: Loading controller : 'joint_state_broadcaster' of type 'joint_state_broadcaster/JointStateBroadcaster'
+[INFO] [1798573240.381136264] [controller_manager]: Loading controller 'joint_state_broadcaster'
+[INFO] [1798573240.386687999] [controller_manager]: Controller 'joint_state_broadcaster' node arguments: --ros-args --params-file /home/ws/install/op3_gazebo_ros2/share/op3_gazebo_ros2/config/robotis_op3_gazebo_config.yaml -p use_sim_time:=true --param use_sim_time:=true 
+Successfully loaded controller joint_state_broadcaster
+[INFO] [1798573240.395156956] [controller_manager]: Configuring controller: 'joint_state_broadcaster'
+[INFO] [1798573240.395296491] [joint_state_broadcaster]: 'joints' or 'interfaces' parameter is empty. All available state interfaces will be published
+[INFO] [1798573240.405487395] [controller_manager]: Activating controllers: [ joint_state_broadcaster ]
+[INFO] [1798573240.687225652] [ros_gz_bridge]: Creating GZ->ROS Bridge: [clock (gz.msgs.Clock) -> clock (rosgraph_msgs/msg/Clock)] (Lazy 0)
+[INFO] [1798573240.689452681] [ros_gz_bridge]: Creating GZ->ROS Bridge: [op3_gz_joint_states (gz.msgs.Model) -> robotis_op3/joint_states (sensor_msgs/msg/JointState)] (Lazy 0)
+[INFO] [1798573240.693196643] [ros_gz_bridge]: Creating GZ->ROS Bridge: [image_raw (gz.msgs.Image) -> robotis_op3/camera/image_raw (sensor_msgs/msg/Image)] (Lazy 0)
+[INFO] [1798573240.693902573] [ros_gz_bridge]: Creating GZ->ROS Bridge: [imu (gz.msgs.IMU) -> robotis_op3/imu (sensor_msgs/msg/Imu)] (Lazy 0)
+[WARN] [1798573241.957003316] [gz_ros_control]:  Desired controller update period (0.002 s) is slower than the gazebo simulation period (0.001 s).
+[WARN] [1798573241.966486690] [controller_manager]: No clock received, using time argument instead! Check your node's clock configuration (use_sim_time parameter) and if a valid clock source is available
+[INFO] [1798573241.966736106] [controller_manager]: Activated controllers: [ joint_state_broadcaster ]
+[INFO] [1798573241.966762885] [controller_manager]: Successfully switched controllers!
+Successfully loaded controller joint_state_broadcaster into state active
+[INFO] [1798573243.103478808] [_ros2cli_86028]: waiting for service /controller_manager/list_controllers to become available...
+[INFO] [1798573243.659859698] [controller_manager]: Loading controller : 'robotis_op3_position' of type 'forward_command_controller/ForwardCommandController'
+[INFO] [1798573243.659929135] [controller_manager]: Loading controller 'robotis_op3_position'
+[INFO] [1798573243.662960609] [controller_manager]: Controller 'robotis_op3_position' node arguments: --ros-args --params-file /home/ws/install/op3_gazebo_ros2/share/op3_gazebo_ros2/config/robotis_op3_gazebo_config.yaml -p use_sim_time:=true --param use_sim_time:=true 
+Successfully loaded controller robotis_op3_position
+[INFO] [1798573243.676003790] [controller_manager]: Configuring controller: 'robotis_op3_position'
+[INFO] [1798573243.676871266] [robotis_op3_position]: configure successful
+[INFO] [1798573243.679385684] [controller_manager]: Activating controllers: [ robotis_op3_position ]
+[INFO] [1798573243.680408765] [robotis_op3_position]: activate successful
+[INFO] [1798573243.680446885] [controller_manager]: Activated controllers: [ robotis_op3_position ]
+[INFO] [1798573243.680462653] [controller_manager]: Successfully switched controllers!
+Successfully loaded controller robotis_op3_position into state active
+velocity knee 0.06 [0.05739275718597204, 0.05741245927272183] IMU builtin_interfaces.msg.Time(sec=2, nanosec=300000000)
+velocity knee -0.04 [-0.03721192007778619, -0.037190851463766425] IMU builtin_interfaces.msg.Time(sec=2, nanosec=980000000)
+[INFO] [1798573246.537357995] [_ros2cli_86090]: waiting for service /controller_manager/switch_controller to become available...
+[INFO] [1798573246.787922018] [controller_manager]: Deactivating controllers: [ robotis_op3_position ]
+[INFO] [1798573246.789592565] [controller_manager]: Requested controller switch from non-realtime loop
+[INFO] [1798573246.789672471] [controller_manager]: Successfully switched controllers!
+Successfully switched controllers!
+[INFO] [1798573247.947863227] [_ros2cli_86105]: waiting for service /controller_manager/switch_controller to become available...
+[INFO] [1798573249.699032360] [controller_manager]: Activating controllers: [ robotis_op3_position ]
+[INFO] [1798573249.699590963] [controller_manager]: Requested controller switch from non-realtime loop
+[INFO] [1798573249.699677571] [robotis_op3_position]: activate successful
+[INFO] [1798573249.699715931] [controller_manager]: Successfully switched controllers!
+Successfully switched controllers!
+velocity knee 0.025 [0.022154146717635312, 0.022154146717635312] IMU builtin_interfaces.msg.Time(sec=7, nanosec=680000000)
+[INFO] [1798573250.272046280] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[INFO] [1798573250.272044346] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[INFO] [1798573250.286133818] [controller_manager.pal_statistics]: Async messages lost 0
+[INFO] [1798573250.286194319] [controller_manager.pal_statistics]: publish_async_failures_ 0
+[INFO] [1798573250.301571348] [controller_manager.pal_statistics]: Async messages lost 0
+[INFO] [1798573250.301608016] [controller_manager.pal_statistics]: publish_async_failures_ 0

@@ -1,0 +1,8 @@
+Collecting glfw==2.11.1
+  Using cached glfw-2.11.1-py2.py3-none-manylinux_2_28_x86_64.whl.metadata (5.5 kB)
+Collecting PyOpenGL==4.0.0
+  Using cached pyopengl-4.0.0-py3-none-any.whl.metadata (17 kB)
+Using cached glfw-2.11.1-py2.py3-none-manylinux_2_28_x86_64.whl (248 kB)
+Using cached pyopengl-4.0.0-py3-none-any.whl (3.1 MB)
+Installing collected packages: glfw, PyOpenGL
+Successfully installed PyOpenGL-4.0.0 glfw-2.11.1

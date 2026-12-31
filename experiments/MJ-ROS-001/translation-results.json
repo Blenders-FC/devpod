@@ -1,0 +1,241 @@
+{
+  "translation": {
+    "direct": {
+      "forward": {
+        "requested_mps": 0.2,
+        "applied_mps": 0.20000000298023224,
+        "displacement_m": 0.006922429566187866,
+        "active_sim_s": 3.02,
+        "fell": false
+      },
+      "backward": {
+        "requested_mps": -0.2,
+        "applied_mps": -0.20000000298023224,
+        "displacement_m": -0.004876597889319057,
+        "active_sim_s": 3.0,
+        "fell": false
+      },
+      "left": {
+        "requested_mps": 0.15,
+        "applied_mps": 0.15000000596046448,
+        "displacement_m": 0.00562376341174031,
+        "active_sim_s": 3.02,
+        "fell": false
+      },
+      "right": {
+        "requested_mps": -0.15,
+        "applied_mps": -0.15000000596046448,
+        "displacement_m": -0.007277530212048482,
+        "active_sim_s": 3.02,
+        "fell": false
+      }
+    },
+    "walk": {
+      "forward": {
+        "requested_mps": 0.2,
+        "applied_mps": 0.4000000059604645,
+        "displacement_m": 1.0690174860346136,
+        "active_sim_s": 3.02,
+        "fell": false
+      },
+      "backward": {
+        "requested_mps": -0.2,
+        "applied_mps": -0.4000000059604645,
+        "displacement_m": -0.8460539390482144,
+        "active_sim_s": 3.02,
+        "fell": false
+      },
+      "left": {
+        "requested_mps": 0.15,
+        "applied_mps": 0.25,
+        "displacement_m": 0.705563639051364,
+        "active_sim_s": 3.02,
+        "fell": false
+      },
+      "right": {
+        "requested_mps": -0.15,
+        "applied_mps": -0.25,
+        "displacement_m": -0.8034570062214274,
+        "active_sim_s": 3.02,
+        "fell": false
+      }
+    }
+  },
+  "revalidation": {
+    "regression": {
+      "forward": {
+        "summary": {
+          "reason": "timeline_complete",
+          "mode": "scripted",
+          "policy_steps": 500,
+          "physics_steps": 2500,
+          "time_s": 9.999999999999343,
+          "physics_dt_s": 0.004,
+          "policy_dt_s": 0.02,
+          "wall_s": 0.0859819140023319,
+          "rtf": 116.30352866683259,
+          "control": {
+            "mean_ms": 0.13195397006347775,
+            "p95_ms": 0.1584610501595307
+          },
+          "receipt_to_consumption": null,
+          "watchdog": null,
+          "max_lag_ms": 0.0,
+          "rejected": 0,
+          "fell": false
+        },
+        "max_abs_discrepancy": {
+          "action": 0.0,
+          "joints": 0.0,
+          "base": 0.0,
+          "torso_quat": 0.0
+        },
+        "final_base_m": [
+          3.995780680553585,
+          -0.8278407565580004,
+          0.24622329050876496
+        ]
+      },
+      "turn": {
+        "summary": {
+          "reason": "timeline_complete",
+          "mode": "scripted",
+          "policy_steps": 500,
+          "physics_steps": 2500,
+          "time_s": 9.999999999999343,
+          "physics_dt_s": 0.004,
+          "policy_dt_s": 0.02,
+          "wall_s": 0.08626313001150265,
+          "rtf": 115.92438158302284,
+          "control": {
+            "mean_ms": 0.13247315210173838,
+            "p95_ms": 0.16032645216910169
+          },
+          "receipt_to_consumption": null,
+          "watchdog": null,
+          "max_lag_ms": 0.0,
+          "rejected": 0,
+          "fell": false
+        },
+        "max_abs_discrepancy": {
+          "action": 0.0,
+          "joints": 0.0,
+          "base": 0.0,
+          "torso_quat": 0.0
+        },
+        "final_base_m": [
+          0.5826669264231907,
+          1.6785926586984397,
+          0.24538044734130982
+        ]
+      },
+      "zero": {
+        "summary": {
+          "reason": "timeline_complete",
+          "mode": "scripted",
+          "policy_steps": 500,
+          "physics_steps": 2500,
+          "time_s": 9.999999999999343,
+          "physics_dt_s": 0.004,
+          "policy_dt_s": 0.02,
+          "wall_s": 0.08992990599654149,
+          "rtf": 111.19771436638575,
+          "control": {
+            "mean_ms": 0.1402707337110769,
+            "p95_ms": 0.15041200604173355
+          },
+          "receipt_to_consumption": null,
+          "watchdog": null,
+          "max_lag_ms": 0.0,
+          "rejected": 0,
+          "fell": false
+        },
+        "max_abs_discrepancy": {
+          "action": 0.0,
+          "joints": 0.0,
+          "base": 0.0,
+          "torso_quat": 0.0
+        },
+        "final_base_m": [
+          -0.004954408251130297,
+          8.71547091366968e-05,
+          0.24190216687020083
+        ]
+      }
+    },
+    "interactive": {
+      "reason": "shutdown",
+      "mode": "interactive",
+      "policy_steps": 585,
+      "physics_steps": 2925,
+      "time_s": 11.699999999999156,
+      "physics_dt_s": 0.004,
+      "policy_dt_s": 0.02,
+      "wall_s": 11.701434443995822,
+      "rtf": 0.9998774129784231,
+      "control": {
+        "mean_ms": 0.5244000066364279,
+        "p95_ms": 0.7714884006418287
+      },
+      "receipt_to_consumption": {
+        "mean_ms": 9.861870427682463,
+        "p95_ms": 17.996547001530416
+      },
+      "watchdog": {
+        "mean_ms": 367.5345359952189,
+        "p95_ms": 367.5345359952189
+      },
+      "max_lag_ms": 2.146952989278361,
+      "rejected": 3,
+      "fell": false,
+      "watchdog_overrun_ms": 17.534535995218924,
+      "consumed_receipts": 21
+    },
+    "keyboard": {
+      "reason": "shutdown",
+      "mode": "interactive",
+      "policy_steps": 331,
+      "physics_steps": 1655,
+      "time_s": 6.619999999999714,
+      "physics_dt_s": 0.004,
+      "policy_dt_s": 0.02,
+      "wall_s": 6.620795809998526,
+      "rtf": 0.9998798014586691,
+      "control": {
+        "mean_ms": 0.5072487614998943,
+        "p95_ms": 0.742422002076637
+      },
+      "receipt_to_consumption": {
+        "mean_ms": 9.645096998872882,
+        "p95_ms": 18.747707600414287
+      },
+      "watchdog": null,
+      "max_lag_ms": 1.6557680064579472,
+      "rejected": 0,
+      "fell": false
+    },
+    "viewer": {
+      "reason": "shutdown",
+      "mode": "interactive",
+      "policy_steps": 26,
+      "physics_steps": 130,
+      "time_s": 0.5200000000000004,
+      "physics_dt_s": 0.004,
+      "policy_dt_s": 0.02,
+      "wall_s": 0.5228272899985313,
+      "rtf": 0.9945923060012056,
+      "control": {
+        "mean_ms": 0.7061221532729598,
+        "p95_ms": 1.1314474941173103
+      },
+      "receipt_to_consumption": {
+        "mean_ms": 10.970413890188665,
+        "p95_ms": 17.172797207604162
+      },
+      "watchdog": null,
+      "max_lag_ms": 7.444909992045723,
+      "rejected": 0,
+      "fell": false
+    }
+  }
+}

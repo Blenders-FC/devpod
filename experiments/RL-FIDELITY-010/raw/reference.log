@@ -1,0 +1,129 @@
+[1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="robotis_op3"]/link[@name="base"]/sensor[@name="imu"]/gz_frame_id:/tmp/tmpyejxy3id/op3.urdf:L0]: XML Element[gz_frame_id], child of element[sensor], not defined in SDF. Copying[gz_frame_id] as children of [sensor].
+[1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="robotis_op3"]/link[@name="base"]/sensor[@name="imu"]/imu/enable_metrics:/tmp/tmpyejxy3id/op3.urdf:L0]: XML Element[enable_metrics], child of element[imu], not defined in SDF. Copying[enable_metrics] as children of [imu].
+[1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="robotis_op3"]/link[@name="base"]/sensor[@name="imu"]/imu/frame_id:/tmp/tmpyejxy3id/op3.urdf:L0]: XML Element[frame_id], child of element[imu], not defined in SDF. Copying[frame_id] as children of [imu].
+[1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="robotis_op3"]/link[@name="head_tilt_link"]/sensor[@name="camera"]/gz_frame_id:/tmp/tmpyejxy3id/op3.urdf:L0]: XML Element[gz_frame_id], child of element[sensor], not defined in SDF. Copying[gz_frame_id] as children of [sensor].
+[1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="robotis_op3"]/link[@name="head_tilt_link"]/sensor[@name="camera"]/camera[@name="__default__"]/frame_id:/tmp/tmpyejxy3id/op3.urdf:L0]: XML Element[frame_id], child of element[camera], not defined in SDF. Copying[frame_id] as children of [camera].
+[1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="robotis_op3"]/link[@name="head_tilt_link"]/sensor[@name="camera"]/alwaysOn:/tmp/tmpyejxy3id/op3.urdf:L0]: XML Element[alwaysOn], child of element[sensor], not defined in SDF. Copying[alwaysOn] as children of [sensor].
+[1;33mWarning [Utils.cc:132][0m [/sdf/world[@name="check"]/model[@name="robotis_op3"]/link[@name="base"]/sensor[@name="imu"]/imu/enable_metrics:/tmp/tmpyejxy3id/stack.sdf:L22]: XML Element[enable_metrics], child of element[imu], not defined in SDF. Copying[enable_metrics] as children of [imu].
+[1;33mWarning [Utils.cc:132][0m [/sdf/world[@name="check"]/model[@name="robotis_op3"]/link[@name="base"]/sensor[@name="imu"]/imu/frame_id:/tmp/tmpyejxy3id/stack.sdf:L23]: XML Element[frame_id], child of element[imu], not defined in SDF. Copying[frame_id] as children of [imu].
+[1;33mWarning [Utils.cc:132][0m [/sdf/world[@name="check"]/model[@name="robotis_op3"]/link[@name="base"]/sensor[@name="imu"]/gz_frame_id:/tmp/tmpyejxy3id/stack.sdf:L30]: XML Element[gz_frame_id], child of element[sensor], not defined in SDF. Copying[gz_frame_id] as children of [sensor].
+[WARN] [1798573251.600261263] [robot_state_publisher]: No robot_description parameter, but command-line argument available.  Assuming argument is name of URDF file.  This backwards compatibility fallback will be removed in the future.
+[INFO] [1798573251.607715707] [robot_state_publisher]: Robot initialized
+[INFO] [1798573251.855083125] [gz_ros_control]: [gz_ros2_control] Fixed joint ['support'] (Entity='47') is skipped.
+[INFO] [1798573251.858822474] [gz_ros_control]: Loading controller_manager
+[INFO] [1798573251.883026247] [controller_manager]: Using ROS clock for triggering controller manager cycles.
+[WARN] [1798573251.883069767] [controller_manager]: The resource manager is not yet initialized, will wait for the robot description to initialize it..
+[INFO] [1798573251.888646461] [controller_manager]: Subscribing to '/robot_description' topic for robot description.
+[WARN] [1798573251.888692405] [gz_ros_control]: Waiting RM to load and initialize hardware...
+[INFO] [1798573252.126370493] [controller_manager]: Received robot description from topic.
+[INFO] [1798573252.126527370] [controller_manager]: Enforcing command limits is disabled. Command limits from URDF will be ignored.
+[INFO] [1798573252.137306057] [gz_ros_control]: OP3 reference servos initialized at 0.001000 s
+[INFO] [1798573252.137416119] [controller_manager]: Initialize hardware 'GazeboSimSystem' 
+[WARN] [1798573252.137445122] [controller_manager.hardware_component.system.GazeboSimSystem]: Executor is not available during hardware component initialization for 'GazeboSimSystem'. Skipping node creation!
+[INFO] [1798573252.137555594] [controller_manager]: Successful initialization of hardware 'GazeboSimSystem'
+[INFO] [1798573252.138117303] [controller_manager]: Activating component 'GazeboSimSystem'.
+[INFO] [1798573252.138136098] [resource_manager]: 'configure' hardware 'GazeboSimSystem' 
+[INFO] [1798573252.138143952] [resource_manager]: Successful 'configure' of hardware 'GazeboSimSystem'
+[INFO] [1798573252.138160863] [resource_manager]: 'activate' hardware 'GazeboSimSystem' 
+[INFO] [1798573252.138178405] [resource_manager]: Successful 'activate' of hardware 'GazeboSimSystem'
+[WARN] [1798573252.138264333] [controller_manager]: Component 'GazeboSimSystem' does not have read or write statistics initialized, skipping registration.
+[INFO] [1798573252.138281043] [controller_manager]: Resource Manager has been successfully initialized. Starting Controller Manager services...
+[INFO] [1798573252.323853785] [controller_manager]: Loading controller : 'joint_state_broadcaster' of type 'joint_state_broadcaster/JointStateBroadcaster'
+[INFO] [1798573252.323901232] [controller_manager]: Loading controller 'joint_state_broadcaster'
+[INFO] [1798573252.329544180] [controller_manager]: Controller 'joint_state_broadcaster' node arguments: --ros-args --params-file /home/ws/install/op3_gazebo_ros2/share/op3_gazebo_ros2/config/robotis_op3_gazebo_config.yaml -p use_sim_time:=true --param use_sim_time:=true 
+Successfully loaded controller joint_state_broadcaster
+[INFO] [1798573252.337418696] [controller_manager]: Configuring controller: 'joint_state_broadcaster'
+[INFO] [1798573252.337567398] [joint_state_broadcaster]: 'joints' or 'interfaces' parameter is empty. All available state interfaces will be published
+[INFO] [1798573252.347742550] [controller_manager]: Activating controllers: [ joint_state_broadcaster ]
+[INFO] [1798573252.631863813] [ros_gz_bridge]: Creating GZ->ROS Bridge: [clock (gz.msgs.Clock) -> clock (rosgraph_msgs/msg/Clock)] (Lazy 0)
+[INFO] [1798573252.634277696] [ros_gz_bridge]: Creating GZ->ROS Bridge: [op3_gz_joint_states (gz.msgs.Model) -> robotis_op3/joint_states (sensor_msgs/msg/JointState)] (Lazy 0)
+[INFO] [1798573252.638068170] [ros_gz_bridge]: Creating GZ->ROS Bridge: [image_raw (gz.msgs.Image) -> robotis_op3/camera/image_raw (sensor_msgs/msg/Image)] (Lazy 0)
+[INFO] [1798573252.638897669] [ros_gz_bridge]: Creating GZ->ROS Bridge: [imu (gz.msgs.IMU) -> robotis_op3/imu (sensor_msgs/msg/Imu)] (Lazy 0)
+[WARN] [1798573253.895388217] [gz_ros_control]:  Desired controller update period (0.002 s) is slower than the gazebo simulation period (0.001 s).
+[INFO] [1798573253.903864298] [controller_manager]: Activated controllers: [ joint_state_broadcaster ]
+[INFO] [1798573253.903900033] [controller_manager]: Successfully switched controllers!
+Successfully loaded controller joint_state_broadcaster into state active
+[INFO] [1798573255.055065366] [_ros2cli_86303]: waiting for service /controller_manager/list_controllers to become available...
+[INFO] [1798573255.806883847] [controller_manager]: Loading controller : 'robotis_op3_position' of type 'forward_command_controller/ForwardCommandController'
+[INFO] [1798573255.806932005] [controller_manager]: Loading controller 'robotis_op3_position'
+[INFO] [1798573255.809086144] [controller_manager]: Controller 'robotis_op3_position' node arguments: --ros-args --params-file /home/ws/install/op3_gazebo_ros2/share/op3_gazebo_ros2/config/robotis_op3_gazebo_config.yaml -p use_sim_time:=true --param use_sim_time:=true 
+Successfully loaded controller robotis_op3_position
+[INFO] [1798573255.818884486] [controller_manager]: Configuring controller: 'robotis_op3_position'
+[INFO] [1798573255.819736978] [robotis_op3_position]: configure successful
+[INFO] [1798573255.822532874] [controller_manager]: Activating controllers: [ robotis_op3_position ]
+[INFO] [1798573255.823639021] [robotis_op3_position]: activate successful
+[INFO] [1798573255.823680257] [controller_manager]: Activated controllers: [ robotis_op3_position ]
+[INFO] [1798573255.823699162] [controller_manager]: Successfully switched controllers!
+Successfully loaded controller robotis_op3_position into state active
+reference knee 0.06 [0.060074142183629935, 0.060074142183629935] IMU builtin_interfaces.msg.Time(sec=2, nanosec=220000000)
+reference knee -0.04 [-0.040183909811950705, -0.040183909811950705] IMU builtin_interfaces.msg.Time(sec=2, nanosec=560000000)
+[INFO] [1798573258.037870581] [_ros2cli_86375]: waiting for service /controller_manager/switch_controller to become available...
+[INFO] [1798573258.538472639] [controller_manager]: Deactivating controllers: [ robotis_op3_position ]
+[INFO] [1798573258.540294441] [controller_manager]: Requested controller switch from non-realtime loop
+[INFO] [1798573258.540378154] [controller_manager]: Successfully switched controllers!
+Successfully switched controllers!
+[INFO] [1798573259.767467488] [_ros2cli_86402]: waiting for service /controller_manager/switch_controller to become available...
+[INFO] [1798573261.768864209] [controller_manager]: Activating controllers: [ robotis_op3_position ]
+[INFO] [1798573261.770391161] [controller_manager]: Requested controller switch from non-realtime loop
+[INFO] [1798573261.770470977] [robotis_op3_position]: activate successful
+[INFO] [1798573261.770496224] [controller_manager]: Successfully switched controllers!
+Successfully switched controllers!
+reference knee 0.025 [0.024895870939743627, 0.0245885395750153] IMU builtin_interfaces.msg.Time(sec=7, nanosec=560000000)
+[INFO] [1798573262.403939688] [controller_manager.pal_statistics]: Async messages lost 0
+[INFO] [1798573262.403982506] [controller_manager.pal_statistics]: publish_async_failures_ 0
+[INFO] [1798573262.405336211] [controller_manager.pal_statistics]: Async messages lost 0
+[INFO] [1798573262.405361688] [controller_manager.pal_statistics]: publish_async_failures_ 0
+[INFO] [1798573262.431342810] [gz_ros_control]: [gz_ros2_control] Fixed joint ['support'] (Entity='47') is skipped.
+[INFO] [1798573262.434741769] [gz_ros_control]: Loading controller_manager
+[INFO] [1798573262.453238082] [controller_manager]: Using ROS clock for triggering controller manager cycles.
+[WARN] [1798573262.453269510] [controller_manager]: The resource manager is not yet initialized, will wait for the robot description to initialize it..
+[INFO] [1798573262.454356415] [controller_manager]: Subscribing to '/robot_description' topic for robot description.
+[WARN] [1798573262.454386430] [gz_ros_control]: Waiting RM to load and initialize hardware...
+[WARN] [1798573263.454543652] [controller_manager]: Waiting for data on 'robot_description' topic to finish initialization
+[INFO] [1798573264.354572909] [controller_manager]: Received robot description from topic.
+[INFO] [1798573264.354708068] [controller_manager]: Enforcing command limits is disabled. Command limits from URDF will be ignored.
+[INFO] [1798573264.360313030] [gz_ros_control]: OP3 reference servos initialized at 0.001000 s
+[INFO] [1798573264.360375004] [controller_manager]: Initialize hardware 'GazeboSimSystem' 
+[WARN] [1798573264.360398608] [controller_manager.hardware_component.system.GazeboSimSystem]: Executor is not available during hardware component initialization for 'GazeboSimSystem'. Skipping node creation!
+[INFO] [1798573264.360464939] [controller_manager]: Successful initialization of hardware 'GazeboSimSystem'
+[INFO] [1798573264.360750664] [controller_manager]: Activating component 'GazeboSimSystem'.
+[INFO] [1798573264.360765241] [resource_manager]: 'configure' hardware 'GazeboSimSystem' 
+[INFO] [1798573264.360771913] [resource_manager]: Successful 'configure' of hardware 'GazeboSimSystem'
+[INFO] [1798573264.360787071] [resource_manager]: 'activate' hardware 'GazeboSimSystem' 
+[INFO] [1798573264.360793763] [resource_manager]: Successful 'activate' of hardware 'GazeboSimSystem'
+[WARN] [1798573264.360820192] [controller_manager]: Component 'GazeboSimSystem' does not have read or write statistics initialized, skipping registration.
+[INFO] [1798573264.360833436] [controller_manager]: Resource Manager has been successfully initialized. Starting Controller Manager services...
+[WARN] [1798573264.455302955] [gz_ros_control]:  Desired controller update period (0.002 s) is slower than the gazebo simulation period (0.001 s).
+[INFO] [1798573267.377740662] [_ros2cli_86536]: waiting for service /controller_manager/list_controllers to become available...
+after rewind No controllers are currently loaded!
+
+[INFO] [1798573270.754967775] [_ros2cli_86593]: waiting for service /controller_manager/list_controllers to become available...
+[INFO] [1798573272.257333925] [controller_manager]: Loading controller : 'joint_state_broadcaster' of type 'joint_state_broadcaster/JointStateBroadcaster'
+[INFO] [1798573272.257411758] [controller_manager]: Loading controller 'joint_state_broadcaster'
+[INFO] [1798573272.259267110] [controller_manager]: Controller 'joint_state_broadcaster' node arguments: --ros-args --params-file /home/ws/install/op3_gazebo_ros2/share/op3_gazebo_ros2/config/robotis_op3_gazebo_config.yaml -p use_sim_time:=true --param use_sim_time:=true 
+Successfully loaded controller joint_state_broadcaster
+[INFO] [1798573272.268723702] [controller_manager]: Configuring controller: 'joint_state_broadcaster'
+[INFO] [1798573272.268785897] [joint_state_broadcaster]: 'joints' or 'interfaces' parameter is empty. All available state interfaces will be published
+[INFO] [1798573272.274838819] [controller_manager]: Activating controllers: [ joint_state_broadcaster ]
+[INFO] [1798573272.275630905] [controller_manager]: Activated controllers: [ joint_state_broadcaster ]
+[INFO] [1798573272.275669757] [controller_manager]: Successfully switched controllers!
+Successfully loaded controller joint_state_broadcaster into state active
+[INFO] [1798573273.435408910] [_ros2cli_86628]: waiting for service /controller_manager/list_controllers to become available...
+[INFO] [1798573275.687930043] [controller_manager]: Loading controller : 'robotis_op3_position' of type 'forward_command_controller/ForwardCommandController'
+[INFO] [1798573275.687990114] [controller_manager]: Loading controller 'robotis_op3_position'
+[INFO] [1798573275.688630472] [controller_manager]: Controller 'robotis_op3_position' node arguments: --ros-args --params-file /home/ws/install/op3_gazebo_ros2/share/op3_gazebo_ros2/config/robotis_op3_gazebo_config.yaml -p use_sim_time:=true --param use_sim_time:=true 
+Successfully loaded controller robotis_op3_position
+[INFO] [1798573275.698629722] [controller_manager]: Configuring controller: 'robotis_op3_position'
+[INFO] [1798573275.699065114] [robotis_op3_position]: configure successful
+[INFO] [1798573275.700523066] [controller_manager]: Activating controllers: [ robotis_op3_position ]
+[INFO] [1798573275.701528216] [robotis_op3_position]: activate successful
+[INFO] [1798573275.701560175] [controller_manager]: Activated controllers: [ robotis_op3_position ]
+[INFO] [1798573275.701577477] [controller_manager]: Successfully switched controllers!
+Successfully loaded controller robotis_op3_position into state active
+reference knee -0.055 [-0.05470071395541387, -0.054953655543163005] IMU builtin_interfaces.msg.Time(sec=11, nanosec=540000000)
+[INFO] [1798573276.001856667] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[INFO] [1798573276.001854243] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[INFO] [1798573276.016917446] [controller_manager.pal_statistics]: Async messages lost 0
+[INFO] [1798573276.016961447] [controller_manager.pal_statistics]: publish_async_failures_ 0
+[INFO] [1798573276.034406405] [controller_manager.pal_statistics]: Async messages lost 0
+[INFO] [1798573276.034444895] [controller_manager.pal_statistics]: publish_async_failures_ 0

@@ -35,3 +35,11 @@ Gain sensitivity persisted after the actuator ordering, observation layout and i
 [trajectories.csv](trajectories.csv) retains world pose at roughly 10 Hz for the five completed walks in the final two series. Time is relative to policy activation. The plot subtracts each trace's first recorded position and uses equal axis scales. Use the full-rate capture for endpoint measurements. The archived trajectory omits individual joint, IMU and foot poses.
 
 The [deployment guide](../rl-walking-policy.md) gives the capture command. The [trial summarizer](../../../src/rl_walking_policy/tools/summarize_trial.py) takes a launch log and Gazebo pose capture, matches the active interval, and checks endpoint coverage before estimating displacement. Raw captures originally lived under temporary directories named after the series. The CSVs preserve the measurements independently of the DevPod's temporary directory.
+
+## Straight-line tracking comparison
+
+In empty.sdf at command 0.20 m/s and gain 0.015, all six 12 s comparison trials completed cooldown. Peak perpendicular error was 7.2–20.1 cm with tracking disabled and 3.2–4.3 cm with tracking enabled. A separate 30 s guided walk advanced 1.623 m with 4.0 cm peak error, 1.4 cm RMS error and 0.4 cm endpoint error. One earlier 30 s launch timed out before inference while waiting for ROS simulation time. Ten package tests passed. See the [measurements](straight-line-trials.csv).
+
+![Independent pose traces with tracking off and on](straight-line-comparison.png)
+
+The odometry-based runs above are historical. The [onboard IMU heading trials](imu-heading-trials.csv) score the replacement controller using the same independent pose measurements.

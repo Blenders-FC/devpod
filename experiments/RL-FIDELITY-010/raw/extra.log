@@ -1,0 +1,239 @@
+[1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="robotis_op3"]/link[@name="base"]/sensor[@name="imu"]/gz_frame_id:/tmp/tmpwcnm2di_/fixture.urdf:L0]: XML Element[gz_frame_id], child of element[sensor], not defined in SDF. Copying[gz_frame_id] as children of [sensor].
+[1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="robotis_op3"]/link[@name="base"]/sensor[@name="imu"]/imu/enable_metrics:/tmp/tmpwcnm2di_/fixture.urdf:L0]: XML Element[enable_metrics], child of element[imu], not defined in SDF. Copying[enable_metrics] as children of [imu].
+[1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="robotis_op3"]/link[@name="base"]/sensor[@name="imu"]/imu/frame_id:/tmp/tmpwcnm2di_/fixture.urdf:L0]: XML Element[frame_id], child of element[imu], not defined in SDF. Copying[frame_id] as children of [imu].
+[1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="robotis_op3"]/link[@name="head_tilt_link"]/sensor[@name="camera"]/gz_frame_id:/tmp/tmpwcnm2di_/fixture.urdf:L0]: XML Element[gz_frame_id], child of element[sensor], not defined in SDF. Copying[gz_frame_id] as children of [sensor].
+[1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="robotis_op3"]/link[@name="head_tilt_link"]/sensor[@name="camera"]/camera[@name="__default__"]/frame_id:/tmp/tmpwcnm2di_/fixture.urdf:L0]: XML Element[frame_id], child of element[camera], not defined in SDF. Copying[frame_id] as children of [camera].
+[1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="robotis_op3"]/link[@name="head_tilt_link"]/sensor[@name="camera"]/alwaysOn:/tmp/tmpwcnm2di_/fixture.urdf:L0]: XML Element[alwaysOn], child of element[sensor], not defined in SDF. Copying[alwaysOn] as children of [sensor].
+Valid.
+[INFO] [1798573220.975882628] [isolated_actuator_test]: OP3 reference servos initialized at 0.001000 s
+[1;32m[Msg] [0m[1;32mGazebo Sim Server v[0m[1;32m8.16.0[0m[1;32m[0m
+[1;32m[Msg] [0m[1;32mLoading SDF world file[[0m[1;32m/tmp/tmpwcnm2di_/fixture.sdf[0m[1;32m].[0m
+[1;32m[Msg] [0m[1;32mServing entity system service on [[0m[1;32m/[0m[1;32mentity/system/add[0m[1;32m][0m[1;32m[0m
+[1;36m[Dbg] [Physics.cc:1048] [0m[1;36mLoaded [[0m[1;36mgz::physics::dartsim::Plugin[0m[1;36m] from library [[0m[1;36m/opt/ros/jazzy/opt/gz_physics_vendor/lib/gz-physics-7/engine-plugins/libgz-physics-dartsim-plugin.so[0m[1;36m][0m[1;36m[0m
+[1;36m[Dbg] [SystemManager.cc:80] [0m[1;36mLoaded system [[0m[1;36mgz::sim::systems::Physics[0m[1;36m] for entity [[0m[1;36m1[0m[1;36m][0m[1;36m[0m
+[1;36m[Dbg] [SystemManager.cc:80] [0m[1;36mLoaded system [[0m[1;36mResponse[0m[1;36m] for entity [[0m[1;36m4[0m[1;36m][0m[1;36m[0m
+[1;32m[Msg] [0m[1;32mLoaded level [[0m[1;32mdefault[0m[1;32m][0m[1;32m[0m
+[1;32m[Msg] [0m[1;32mServing world controls on [[0m[1;32m/world/bench[0m[1;32m/control], [[0m[1;32m/world/bench[0m[1;32m/control/state] and [[0m[1;32m/world/bench[0m[1;32m/playback/control][0m[1;32m[0m
+[1;32m[Msg] [0m[1;32mServing GUI information on [[0m[1;32m/world/bench[0m[1;32m/[0m[1;32mgui/info[0m[1;32m][0m[1;32m[0m
+[1;32m[Msg] [0m[1;32mWorld [[0m[1;32mbench[0m[1;32m] initialized with [[0m[1;32mnative[0m[1;32m] physics profile.[0m[1;32m[0m
+[1;32m[Msg] [0m[1;32mServing world SDF generation service on [[0m[1;32m/world/bench[0m[1;32m/[0m[1;32mgenerate_world_sdf[0m[1;32m][0m[1;32m[0m
+[1;32m[Msg] [0m[1;32mServing world names on [[0m[1;32m/gazebo/worlds[0m[1;32m][0m[1;32m[0m
+[1;32m[Msg] [0m[1;32mResource path add service on [[0m[1;32m/gazebo/resource_paths/add[0m[1;32m].[0m[1;32m[0m
+[1;32m[Msg] [0m[1;32mResource path get service on [[0m[1;32m/gazebo/resource_paths/get[0m[1;32m].[0m[1;32m[0m
+[1;32m[Msg] [0m[1;32mResource path resolve service on [[0m[1;32m/gazebo/resource_paths/resolve[0m[1;32m].[0m[1;32m[0m
+[1;32m[Msg] [0m[1;32mResource paths published on [[0m[1;32m/gazebo/resource_paths[0m[1;32m].[0m[1;32m[0m
+[1;32m[Msg] [0m[1;32mServer control service on [[0m[1;32m/server_control[0m[1;32m].[0m[1;32m[0m
+[1;32m[Msg] [0m[1;32mFound no publishers on /stats, adding root stats topic[0m[1;32m[0m
+[1;32m[Msg] [0m[1;32mFound no publishers on /clock, adding root clock topic[0m[1;32m[0m
+[1;36m[Dbg] [SimulationRunner.cc:634] [0m[1;36mCreating PostUpdate worker threads: [0m[1;36m2[0m[1;36m[0m
+[1;36m[Dbg] [SimulationRunner.cc:645] [0m[1;36mCreating postupdate worker thread ([0m[1;36m0[0m[1;36m)[0m[1;36m[0m
+[1;36m[Dbg] [gz.cc:434] [0m[1;36mShutting down gz-sim-server[0m[1;36m[0m
+[1;36m[Dbg] [SimulationRunner.cc:661] [0m[1;36mExiting postupdate worker thread ([0m[1;36m0[0m[1;36m)[0m[1;36m[0m
+12000 steps verified, peak motor, speed, composite 5.0 2.922358939309251 131.48632675477506
+Valid.
+[INFO] [1798573225.380364037] [isolated_actuator_test]: The position_proportional_gain has been set to: 0.015
+[INFO] [1798573225.380467657] [isolated_actuator_test]: Loading joint: r_sho_pitch
+[INFO] [1798573225.380476825] [isolated_actuator_test]: 	State:
+[INFO] [1798573225.380482986] [isolated_actuator_test]: 		 position
+[INFO] [1798573225.380497064] [isolated_actuator_test]: 			 found initial value: 0.534072
+[INFO] [1798573225.380503706] [isolated_actuator_test]: 		 velocity
+[INFO] [1798573225.380513235] [isolated_actuator_test]: 		 effort
+[INFO] [1798573225.380518254] [isolated_actuator_test]: 	Command:
+[INFO] [1798573225.380522833] [isolated_actuator_test]: 		 position
+[INFO] [1798573225.380533304] [isolated_actuator_test]: Loading joint: l_sho_pitch
+[INFO] [1798573225.380538473] [isolated_actuator_test]: 	State:
+[INFO] [1798573225.380542932] [isolated_actuator_test]: 		 position
+[INFO] [1798573225.380547421] [isolated_actuator_test]: 			 found initial value: -0.534072
+[INFO] [1798573225.380552491] [isolated_actuator_test]: 		 velocity
+[INFO] [1798573225.380557540] [isolated_actuator_test]: 		 effort
+[INFO] [1798573225.380562059] [isolated_actuator_test]: 	Command:
+[INFO] [1798573225.380566437] [isolated_actuator_test]: 		 position
+[INFO] [1798573225.380574373] [isolated_actuator_test]: Loading joint: r_sho_roll
+[INFO] [1798573225.380579142] [isolated_actuator_test]: 	State:
+[INFO] [1798573225.380583450] [isolated_actuator_test]: 		 position
+[INFO] [1798573225.380587809] [isolated_actuator_test]: 			 found initial value: -0.879648
+[INFO] [1798573225.380592818] [isolated_actuator_test]: 		 velocity
+[INFO] [1798573225.380597257] [isolated_actuator_test]: 		 effort
+[INFO] [1798573225.380602547] [isolated_actuator_test]: 	Command:
+[INFO] [1798573225.380607106] [isolated_actuator_test]: 		 position
+[INFO] [1798573225.380614480] [isolated_actuator_test]: Loading joint: l_sho_roll
+[INFO] [1798573225.380619239] [isolated_actuator_test]: 	State:
+[INFO] [1798573225.380623477] [isolated_actuator_test]: 		 position
+[INFO] [1798573225.380627836] [isolated_actuator_test]: 			 found initial value: 0.879648
+[INFO] [1798573225.380632775] [isolated_actuator_test]: 		 velocity
+[INFO] [1798573225.380637134] [isolated_actuator_test]: 		 effort
+[INFO] [1798573225.380641552] [isolated_actuator_test]: 	Command:
+[INFO] [1798573225.380645991] [isolated_actuator_test]: 		 position
+[INFO] [1798573225.380653445] [isolated_actuator_test]: Loading joint: r_el
+[INFO] [1798573225.380658104] [isolated_actuator_test]: 	State:
+[INFO] [1798573225.380662453] [isolated_actuator_test]: 		 position
+[INFO] [1798573225.380666641] [isolated_actuator_test]: 			 found initial value: 0.628320
+[INFO] [1798573225.380671410] [isolated_actuator_test]: 		 velocity
+[INFO] [1798573225.380675638] [isolated_actuator_test]: 		 effort
+[INFO] [1798573225.380679886] [isolated_actuator_test]: 	Command:
+[INFO] [1798573225.380684195] [isolated_actuator_test]: 		 position
+[INFO] [1798573225.380692100] [isolated_actuator_test]: Loading joint: l_el
+[INFO] [1798573225.380696839] [isolated_actuator_test]: 	State:
+[INFO] [1798573225.380701328] [isolated_actuator_test]: 		 position
+[INFO] [1798573225.380705586] [isolated_actuator_test]: 			 found initial value: -0.628320
+[INFO] [1798573225.380710385] [isolated_actuator_test]: 		 velocity
+[INFO] [1798573225.380715765] [isolated_actuator_test]: 		 effort
+[INFO] [1798573225.380727238] [isolated_actuator_test]: 	Command:
+[INFO] [1798573225.380731806] [isolated_actuator_test]: 		 position
+[INFO] [1798573225.380738970] [isolated_actuator_test]: Loading joint: r_hip_yaw
+[INFO] [1798573225.380743910] [isolated_actuator_test]: 	State:
+[INFO] [1798573225.380748248] [isolated_actuator_test]: 		 position
+[INFO] [1798573225.380752947] [isolated_actuator_test]: 			 found initial value: 0.000000
+[INFO] [1798573225.380757977] [isolated_actuator_test]: 		 velocity
+[INFO] [1798573225.380762275] [isolated_actuator_test]: 		 effort
+[INFO] [1798573225.380766664] [isolated_actuator_test]: 	Command:
+[INFO] [1798573225.380770892] [isolated_actuator_test]: 		 position
+[INFO] [1798573225.380792413] [isolated_actuator_test]: Loading joint: l_hip_yaw
+[INFO] [1798573225.380798285] [isolated_actuator_test]: 	State:
+[INFO] [1798573225.380802803] [isolated_actuator_test]: 		 position
+[INFO] [1798573225.380807162] [isolated_actuator_test]: 			 found initial value: 0.000000
+[INFO] [1798573225.380812121] [isolated_actuator_test]: 		 velocity
+[INFO] [1798573225.380816580] [isolated_actuator_test]: 		 effort
+[INFO] [1798573225.380820998] [isolated_actuator_test]: 	Command:
+[INFO] [1798573225.380825367] [isolated_actuator_test]: 		 position
+[INFO] [1798573225.380832561] [isolated_actuator_test]: Loading joint: r_hip_roll
+[INFO] [1798573225.380837410] [isolated_actuator_test]: 	State:
+[INFO] [1798573225.380841788] [isolated_actuator_test]: 		 position
+[INFO] [1798573225.380846067] [isolated_actuator_test]: 			 found initial value: 0.000000
+[INFO] [1798573225.380850806] [isolated_actuator_test]: 		 velocity
+[INFO] [1798573225.380855325] [isolated_actuator_test]: 		 effort
+[INFO] [1798573225.380859713] [isolated_actuator_test]: 	Command:
+[INFO] [1798573225.380864001] [isolated_actuator_test]: 		 position
+[INFO] [1798573225.380872538] [isolated_actuator_test]: Loading joint: l_hip_roll
+[INFO] [1798573225.380877267] [isolated_actuator_test]: 	State:
+[INFO] [1798573225.380881545] [isolated_actuator_test]: 		 position
+[INFO] [1798573225.380886024] [isolated_actuator_test]: 			 found initial value: 0.000000
+[INFO] [1798573225.380890883] [isolated_actuator_test]: 		 velocity
+[INFO] [1798573225.380895222] [isolated_actuator_test]: 		 effort
+[INFO] [1798573225.380899540] [isolated_actuator_test]: 	Command:
+[INFO] [1798573225.380903878] [isolated_actuator_test]: 		 position
+[INFO] [1798573225.380910952] [isolated_actuator_test]: Loading joint: r_hip_pitch
+[INFO] [1798573225.380915561] [isolated_actuator_test]: 	State:
+[INFO] [1798573225.380919869] [isolated_actuator_test]: 		 position
+[INFO] [1798573225.380924127] [isolated_actuator_test]: 			 found initial value: 0.596904
+[INFO] [1798573225.380929157] [isolated_actuator_test]: 		 velocity
+[INFO] [1798573225.380933726] [isolated_actuator_test]: 		 effort
+[INFO] [1798573225.380939878] [isolated_actuator_test]: 	Command:
+[INFO] [1798573225.380944286] [isolated_actuator_test]: 		 position
+[INFO] [1798573225.380951440] [isolated_actuator_test]: Loading joint: l_hip_pitch
+[INFO] [1798573225.380956319] [isolated_actuator_test]: 	State:
+[INFO] [1798573225.380960618] [isolated_actuator_test]: 		 position
+[INFO] [1798573225.380964866] [isolated_actuator_test]: 			 found initial value: -0.596904
+[INFO] [1798573225.380969635] [isolated_actuator_test]: 		 velocity
+[INFO] [1798573225.380973903] [isolated_actuator_test]: 		 effort
+[INFO] [1798573225.380978302] [isolated_actuator_test]: 	Command:
+[INFO] [1798573225.380982530] [isolated_actuator_test]: 		 position
+[INFO] [1798573225.380989724] [isolated_actuator_test]: Loading joint: r_knee
+[INFO] [1798573225.380994353] [isolated_actuator_test]: 	State:
+[INFO] [1798573225.380998611] [isolated_actuator_test]: 		 position
+[INFO] [1798573225.381002779] [isolated_actuator_test]: 			 found initial value: -1.130980
+[INFO] [1798573225.381008169] [isolated_actuator_test]: 		 velocity
+[INFO] [1798573225.381013971] [isolated_actuator_test]: 		 effort
+[INFO] [1798573225.381018289] [isolated_actuator_test]: 	Command:
+[INFO] [1798573225.381022427] [isolated_actuator_test]: 		 position
+[INFO] [1798573225.381033238] [isolated_actuator_test]: Loading joint: l_knee
+[INFO] [1798573225.381037847] [isolated_actuator_test]: 	State:
+[INFO] [1798573225.381041965] [isolated_actuator_test]: 		 position
+[INFO] [1798573225.381046072] [isolated_actuator_test]: 			 found initial value: 1.130980
+[INFO] [1798573225.381050872] [isolated_actuator_test]: 		 velocity
+[INFO] [1798573225.381055090] [isolated_actuator_test]: 		 effort
+[INFO] [1798573225.381059288] [isolated_actuator_test]: 	Command:
+[INFO] [1798573225.381063426] [isolated_actuator_test]: 		 position
+[INFO] [1798573225.381070640] [isolated_actuator_test]: Loading joint: r_ank_pitch
+[INFO] [1798573225.381075159] [isolated_actuator_test]: 	State:
+[INFO] [1798573225.381084737] [isolated_actuator_test]: 		 position
+[INFO] [1798573225.381089176] [isolated_actuator_test]: 			 found initial value: -0.534072
+[INFO] [1798573225.381094045] [isolated_actuator_test]: 		 velocity
+[INFO] [1798573225.381098243] [isolated_actuator_test]: 		 effort
+[INFO] [1798573225.381102451] [isolated_actuator_test]: 	Command:
+[INFO] [1798573225.381106549] [isolated_actuator_test]: 		 position
+[INFO] [1798573225.381113693] [isolated_actuator_test]: Loading joint: l_ank_pitch
+[INFO] [1798573225.381118292] [isolated_actuator_test]: 	State:
+[INFO] [1798573225.381123472] [isolated_actuator_test]: 		 position
+[INFO] [1798573225.381127630] [isolated_actuator_test]: 			 found initial value: 0.534072
+[INFO] [1798573225.381132349] [isolated_actuator_test]: 		 velocity
+[INFO] [1798573225.381136517] [isolated_actuator_test]: 		 effort
+[INFO] [1798573225.381140755] [isolated_actuator_test]: 	Command:
+[INFO] [1798573225.381144843] [isolated_actuator_test]: 		 position
+[INFO] [1798573225.381152307] [isolated_actuator_test]: Loading joint: r_ank_roll
+[INFO] [1798573225.381156896] [isolated_actuator_test]: 	State:
+[INFO] [1798573225.381161094] [isolated_actuator_test]: 		 position
+[INFO] [1798573225.381165242] [isolated_actuator_test]: 			 found initial value: 0.000000
+[INFO] [1798573225.381169791] [isolated_actuator_test]: 		 velocity
+[INFO] [1798573225.381173939] [isolated_actuator_test]: 		 effort
+[INFO] [1798573225.381178097] [isolated_actuator_test]: 	Command:
+[INFO] [1798573225.381182295] [isolated_actuator_test]: 		 position
+[INFO] [1798573225.381190401] [isolated_actuator_test]: Loading joint: l_ank_roll
+[INFO] [1798573225.381195010] [isolated_actuator_test]: 	State:
+[INFO] [1798573225.381199208] [isolated_actuator_test]: 		 position
+[INFO] [1798573225.381203396] [isolated_actuator_test]: 			 found initial value: 0.000000
+[INFO] [1798573225.381233774] [isolated_actuator_test]: 		 velocity
+[INFO] [1798573225.381238303] [isolated_actuator_test]: 		 effort
+[INFO] [1798573225.381242591] [isolated_actuator_test]: 	Command:
+[INFO] [1798573225.381246810] [isolated_actuator_test]: 		 position
+[INFO] [1798573225.381255015] [isolated_actuator_test]: Loading joint: head_pan
+[INFO] [1798573225.381261688] [isolated_actuator_test]: 	State:
+[INFO] [1798573225.381265916] [isolated_actuator_test]: 		 position
+[INFO] [1798573225.381270084] [isolated_actuator_test]: 			 found initial value: 0.000000
+[INFO] [1798573225.381274673] [isolated_actuator_test]: 		 velocity
+[INFO] [1798573225.381278841] [isolated_actuator_test]: 		 effort
+[INFO] [1798573225.381283060] [isolated_actuator_test]: 	Command:
+[INFO] [1798573225.381287218] [isolated_actuator_test]: 		 position
+[INFO] [1798573225.381294051] [isolated_actuator_test]: Loading joint: head_tilt
+[INFO] [1798573225.381298620] [isolated_actuator_test]: 	State:
+[INFO] [1798573225.381302758] [isolated_actuator_test]: 		 position
+[INFO] [1798573225.381306916] [isolated_actuator_test]: 			 found initial value: 0.000000
+[INFO] [1798573225.381311514] [isolated_actuator_test]: 		 velocity
+[INFO] [1798573225.381315713] [isolated_actuator_test]: 		 effort
+[INFO] [1798573225.381319921] [isolated_actuator_test]: 	Command:
+[INFO] [1798573225.381324029] [isolated_actuator_test]: 		 position
+[1;33m[Wrn] [Physics.cc:2588] [0m[1;33mFound both JointVelocityReset and [0m[1;33mJointVelocityCmd components for Joint [[0m[1;33mhead_pan[0m[1;33m(Entity=[0m[1;33m26[0m[1;33m]). Ignoring JointVelocityCmd component.[0m[1;33m[0m
+[1;33m[Wrn] [Physics.cc:2588] [0m[1;33mFound both JointVelocityReset and [0m[1;33mJointVelocityCmd components for Joint [[0m[1;33mhead_tilt[0m[1;33m(Entity=[0m[1;33m27[0m[1;33m]). Ignoring JointVelocityCmd component.[0m[1;33m[0m
+[1;33m[Wrn] [Physics.cc:2588] [0m[1;33mFound both JointVelocityReset and [0m[1;33mJointVelocityCmd components for Joint [[0m[1;33ml_hip_yaw[0m[1;33m(Entity=[0m[1;33m28[0m[1;33m]). Ignoring JointVelocityCmd component.[0m[1;33m[0m
+[1;33m[Wrn] [Physics.cc:2588] [0m[1;33mFound both JointVelocityReset and [0m[1;33mJointVelocityCmd components for Joint [[0m[1;33ml_hip_roll[0m[1;33m(Entity=[0m[1;33m29[0m[1;33m]). Ignoring JointVelocityCmd component.[0m[1;33m[0m
+[1;33m[Wrn] [Physics.cc:2588] [0m[1;33mFound both JointVelocityReset and [0m[1;33mJointVelocityCmd components for Joint [[0m[1;33ml_hip_pitch[0m[1;33m(Entity=[0m[1;33m30[0m[1;33m]). Ignoring JointVelocityCmd component.[0m[1;33m[0m
+[1;33m[Wrn] [Physics.cc:2588] [0m[1;33mFound both JointVelocityReset and [0m[1;33mJointVelocityCmd components for Joint [[0m[1;33ml_knee[0m[1;33m(Entity=[0m[1;33m31[0m[1;33m]). Ignoring JointVelocityCmd component.[0m[1;33m[0m
+[1;33m[Wrn] [Physics.cc:2588] [0m[1;33mFound both JointVelocityReset and [0m[1;33mJointVelocityCmd components for Joint [[0m[1;33ml_ank_pitch[0m[1;33m(Entity=[0m[1;33m32[0m[1;33m]). Ignoring JointVelocityCmd component.[0m[1;33m[0m
+[1;33m[Wrn] [Physics.cc:2588] [0m[1;33mFound both JointVelocityReset and [0m[1;33mJointVelocityCmd components for Joint [[0m[1;33ml_ank_roll[0m[1;33m(Entity=[0m[1;33m33[0m[1;33m]). Ignoring JointVelocityCmd component.[0m[1;33m[0m
+[1;33m[Wrn] [Physics.cc:2588] [0m[1;33mFound both JointVelocityReset and [0m[1;33mJointVelocityCmd components for Joint [[0m[1;33ml_sho_pitch[0m[1;33m(Entity=[0m[1;33m34[0m[1;33m]). Ignoring JointVelocityCmd component.[0m[1;33m[0m
+[1;33m[Wrn] [Physics.cc:2588] [0m[1;33mFound both JointVelocityReset and [0m[1;33mJointVelocityCmd components for Joint [[0m[1;33ml_sho_roll[0m[1;33m(Entity=[0m[1;33m35[0m[1;33m]). Ignoring JointVelocityCmd component.[0m[1;33m[0m
+[1;33m[Wrn] [Physics.cc:2588] [0m[1;33mFound both JointVelocityReset and [0m[1;33mJointVelocityCmd components for Joint [[0m[1;33ml_el[0m[1;33m(Entity=[0m[1;33m36[0m[1;33m]). Ignoring JointVelocityCmd component.[0m[1;33m[0m
+[1;33m[Wrn] [Physics.cc:2588] [0m[1;33mFound both JointVelocityReset and [0m[1;33mJointVelocityCmd components for Joint [[0m[1;33mr_hip_yaw[0m[1;33m(Entity=[0m[1;33m37[0m[1;33m]). Ignoring JointVelocityCmd component.[0m[1;33m[0m
+[1;33m[Wrn] [Physics.cc:2588] [0m[1;33mFound both JointVelocityReset and [0m[1;33mJointVelocityCmd components for Joint [[0m[1;33mr_hip_roll[0m[1;33m(Entity=[0m[1;33m38[0m[1;33m]). Ignoring JointVelocityCmd component.[0m[1;33m[0m
+[1;33m[Wrn] [Physics.cc:2588] [0m[1;33mFound both JointVelocityReset and [0m[1;33mJointVelocityCmd components for Joint [[0m[1;33mr_hip_pitch[0m[1;33m(Entity=[0m[1;33m39[0m[1;33m]). Ignoring JointVelocityCmd component.[0m[1;33m[0m
+[1;33m[Wrn] [Physics.cc:2588] [0m[1;33mFound both JointVelocityReset and [0m[1;33mJointVelocityCmd components for Joint [[0m[1;33mr_knee[0m[1;33m(Entity=[0m[1;33m40[0m[1;33m]). Ignoring JointVelocityCmd component.[0m[1;33m[0m
+[1;33m[Wrn] [Physics.cc:2588] [0m[1;33mFound both JointVelocityReset and [0m[1;33mJointVelocityCmd components for Joint [[0m[1;33mr_ank_pitch[0m[1;33m(Entity=[0m[1;33m41[0m[1;33m]). Ignoring JointVelocityCmd component.[0m[1;33m[0m
+[1;33m[Wrn] [Physics.cc:2588] [0m[1;33mFound both JointVelocityReset and [0m[1;33mJointVelocityCmd components for Joint [[0m[1;33mr_ank_roll[0m[1;33m(Entity=[0m[1;33m42[0m[1;33m]). Ignoring JointVelocityCmd component.[0m[1;33m[0m
+[1;33m[Wrn] [Physics.cc:2588] [0m[1;33mFound both JointVelocityReset and [0m[1;33mJointVelocityCmd components for Joint [[0m[1;33mr_sho_pitch[0m[1;33m(Entity=[0m[1;33m43[0m[1;33m]). Ignoring JointVelocityCmd component.[0m[1;33m[0m
+[1;33m[Wrn] [Physics.cc:2588] [0m[1;33mFound both JointVelocityReset and [0m[1;33mJointVelocityCmd components for Joint [[0m[1;33mr_sho_roll[0m[1;33m(Entity=[0m[1;33m44[0m[1;33m]). Ignoring JointVelocityCmd component.[0m[1;33m[0m
+[1;33m[Wrn] [Physics.cc:2588] [0m[1;33mFound both JointVelocityReset and [0m[1;33mJointVelocityCmd components for Joint [[0m[1;33mr_el[0m[1;33m(Entity=[0m[1;33m45[0m[1;33m]). Ignoring JointVelocityCmd component.[0m[1;33m[0m
+[1;32m[Msg] [0m[1;32mGazebo Sim Server v[0m[1;32m8.16.0[0m[1;32m[0m
+[1;32m[Msg] [0m[1;32mLoading SDF world file[[0m[1;32m/tmp/tmp45_nckm2/fixture.sdf[0m[1;32m].[0m
+[1;32m[Msg] [0m[1;32mServing entity system service on [[0m[1;32m/[0m[1;32mentity/system/add[0m[1;32m][0m[1;32m[0m
+[1;36m[Dbg] [Physics.cc:1048] [0m[1;36mLoaded [[0m[1;36mgz::physics::dartsim::Plugin[0m[1;36m] from library [[0m[1;36m/opt/ros/jazzy/opt/gz_physics_vendor/lib/gz-physics-7/engine-plugins/libgz-physics-dartsim-plugin.so[0m[1;36m][0m[1;36m[0m
+[1;36m[Dbg] [SystemManager.cc:80] [0m[1;36mLoaded system [[0m[1;36mgz::sim::systems::Physics[0m[1;36m] for entity [[0m[1;36m1[0m[1;36m][0m[1;36m[0m
+[1;36m[Dbg] [SystemManager.cc:80] [0m[1;36mLoaded system [[0m[1;36mResponse[0m[1;36m] for entity [[0m[1;36m4[0m[1;36m][0m[1;36m[0m
+[1;32m[Msg] [0m[1;32mLoaded level [[0m[1;32mdefault[0m[1;32m][0m[1;32m[0m
+[1;32m[Msg] [0m[1;32mServing world controls on [[0m[1;32m/world/bench[0m[1;32m/control], [[0m[1;32m/world/bench[0m[1;32m/control/state] and [[0m[1;32m/world/bench[0m[1;32m/playback/control][0m[1;32m[0m
+[1;32m[Msg] [0m[1;32mServing GUI information on [[0m[1;32m/world/bench[0m[1;32m/[0m[1;32mgui/info[0m[1;32m][0m[1;32m[0m
+[1;32m[Msg] [0m[1;32mWorld [[0m[1;32mbench[0m[1;32m] initialized with [[0m[1;32mnative[0m[1;32m] physics profile.[0m[1;32m[0m
+[1;32m[Msg] [0m[1;32mServing world SDF generation service on [[0m[1;32m/world/bench[0m[1;32m/[0m[1;32mgenerate_world_sdf[0m[1;32m][0m[1;32m[0m
+[1;32m[Msg] [0m[1;32mServing world names on [[0m[1;32m/gazebo/worlds[0m[1;32m][0m[1;32m[0m
+[1;32m[Msg] [0m[1;32mResource path add service on [[0m[1;32m/gazebo/resource_paths/add[0m[1;32m].[0m[1;32m[0m
+[1;32m[Msg] [0m[1;32mResource path get service on [[0m[1;32m/gazebo/resource_paths/get[0m[1;32m].[0m[1;32m[0m
+[1;32m[Msg] [0m[1;32mResource path resolve service on [[0m[1;32m/gazebo/resource_paths/resolve[0m[1;32m].[0m[1;32m[0m
+[1;32m[Msg] [0m[1;32mResource paths published on [[0m[1;32m/gazebo/resource_paths[0m[1;32m].[0m[1;32m[0m
+[1;32m[Msg] [0m[1;32mServer control service on [[0m[1;32m/server_control[0m[1;32m].[0m[1;32m[0m
+[1;32m[Msg] [0m[1;32mFound no publishers on /stats, adding root stats topic[0m[1;32m[0m
+[1;32m[Msg] [0m[1;32mFound no publishers on /clock, adding root clock topic[0m[1;32m[0m
+[1;36m[Dbg] [SimulationRunner.cc:634] [0m[1;36mCreating PostUpdate worker threads: [0m[1;36m2[0m[1;36m[0m
+[1;36m[Dbg] [SimulationRunner.cc:645] [0m[1;36mCreating postupdate worker thread ([0m[1;36m0[0m[1;36m)[0m[1;36m[0m
+[1;36m[Dbg] [gz.cc:434] [0m[1;36mShutting down gz-sim-server[0m[1;36m[0m
+[1;36m[Dbg] [SimulationRunner.cc:661] [0m[1;36mExiting postupdate worker thread ([0m[1;36m0[0m[1;36m)[0m[1;36m[0m
+GZ first ticks [0.001 0.002 0.003 0.004] base error [0. 0.]
+velocity command check 2.220446049250313e-16 first post-step q delta/dq 0.0 0.0

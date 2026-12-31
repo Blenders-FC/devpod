@@ -16,9 +16,9 @@ Both definitions share one Dockerfile, ROS Jazzy base, ROS domain 42, localhost 
 
 ## GPU path
 
-The GPU definition requests NVIDIA runtime, mounts `/dev/dri`, and forwards the host display. The README historically reports an RTX 3060 Laptop GPU and successful use of `runtime: nvidia`; this hardware/behavior was not verified for this task. The current host has `gz sim` 8.16.0, but that is not a DevPod version.
+The GPU definition requests NVIDIA runtime, mounts `/dev/dri`, and forwards the host display. The [legacy setup notes](../archive/README.md) historically reports an RTX 3060 Laptop GPU and successful use of `runtime: nvidia`; this hardware/behavior was not verified for this task. Earlier walking and field reports measured Gazebo 8.16.0 in GPU DevPod. That evidence covers the recorded environment and trials.
 
-The README's older claim that `docker --gpus all` failed is historical and is not a test of the current `runtime: nvidia` configuration. Confirm actual GPU access in the active container before relying on it.
+An earlier report's claim that `docker --gpus all` failed is historical and is not a test of the current `runtime: nvidia` configuration. Confirm actual GPU access in the active container before relying on it.
 
 ## No-GPU path
 
@@ -38,4 +38,4 @@ Run inside each actual DevPod workspace and record results separately:
 - For no-GPU: inspect device nodes, effective group membership, X authorization, OpenGL renderer, then test Gazebo with supported software/headless mode.
 - Verify ROS-Gazebo topics and TF only after a successful launch.
 
-No active DevPod sessions were listed during this task; these checks were not performed.
+See [research](../research/README.md) for scoped GPU DevPod evidence. No-GPU Gazebo rendering and clean provisioning have separate open checks.

@@ -1,0 +1,5 @@
+launch,parameters,requested_vx_mps,negative_validated_samples,actor_samples,sim_s,mean_body_vx_mps,mean_body_vy_mps,mean_yaw_rate_rad_s,result
+1,original code defaults,,,,,,,,keyboard startup validation failed
+2,corrected code defaults,-0.15,90,223,3.978,-0.00104,-0.00018,-0.00863,cooldown complete
+3,corrected code defaults,-0.15,90,225,3.98,-0.00128,-4e-05,-0.0098,cooldown complete
+yaml,installed YAML,-0.15,90,224,3.997,-0.00093,-0.00041,-0.0123,cooldown complete

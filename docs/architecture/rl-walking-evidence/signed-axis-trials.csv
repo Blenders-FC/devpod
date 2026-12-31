@@ -1,0 +1,10 @@
+run,key,requested_vy_mps,requested_yaw_rad_s,actor_samples_observed,sim_s,mean_body_vx_mps,mean_body_vy_mps,mean_yaw_rate_rad_s,result
+q,q,0.15,0.0,0,3.978,0.00789,0.03758,-0.01726,cooldown complete
+e,e,-0.15,0.0,0,3.978,0.007,-0.03907,-0.00024,cooldown complete
+a,a,0.0,0.15,225,3.996,-0.00066,-0.00161,0.02622,cooldown complete
+d,d,0.0,-0.15,0,,,,,stale IMU before READY
+repeat-d,d,0.0,-0.15,225,3.979,-0.00012,-0.00056,-0.05498,cooldown complete
+repeat-a,a,0.0,0.15,224,3.996,-0.00342,-0.00165,0.05077,cooldown complete
+repeat-e,e,-0.15,0.0,216,3.987,0.00273,-0.06547,-0.01236,cooldown complete
+repeat-q,q,0.15,0.0,224,3.979,0.00643,0.04952,-0.09623,cooldown complete
+confirm-d,d,0.0,-0.15,213,3.979,0.00027,-4e-05,-0.03825,cooldown complete

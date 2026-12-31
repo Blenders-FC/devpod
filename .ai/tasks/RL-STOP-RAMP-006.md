@@ -1,0 +1,15 @@
+# RL-STOP-RAMP-006 — Controlled deceleration
+
+2026-12-28 UTC. In progress. A normal zero Twist and scheduled duration end currently take the actor directly from its last velocity to the joint-target cooldown. Implement an adjustable linear ramp from the last velocity the actor actually received, default 0.50 simulated seconds. Retain the one-second joint cooldown. Invalid messages and expired wall-clock leases bypass the ramp, and sensor/tilt guards take precedence. A latched stop cannot resume gait until the standing/neutral handshake. Compare simulation traces against the accepted startup ramp and exercise both controlled and safety stops.
+
+## Final checkpoint — 2026-12-28 UTC
+
+Implemented the configurable `stop_ramp_seconds` default of 0.50 simulated seconds for valid zero commands and timed endings. The ramp is latched from the last applied velocity vector and respects the existing heading yaw limit. Valid zero heartbeats renew the existing lease. Invalid commands and heartbeat expiry enter immediate joint cooldown. Sensor and tilt guards precede stop handling. New movement waits for the existing neutral handshake after standing.
+
+Eight directional checks and the guided normal stop reached exactly zero command in 0.50 s and completed observation. The guided interrupted test ended braking after 0.36 simulated seconds with last actor x at 0.064 m/s, and the invalid test bypassed braking with cutoff 0.014 simulated seconds after publication. All eleven completed runs emitted zero policy outputs after cutoff. One extra interrupt attempt faulted before inference on sync. A single guided-forward comparison against RL-RAMP-005 measured 0.161 to 0.053 rad peak stop tilt over 1.2 s. Phase and single-trial variation limit that comparison.
+
+Modified policy paths: `rl_walking_policy/node.py`, `launch/policy_sim.launch.py`, `test/test_velocity.py`, and the existing `tools/{record_locomotion,measure_locomotion}.py` inside `src/rl_walking_policy`. Root changed `docs/architecture/op3-keyboard.md`, the previous support fixture runbook to pin its original immediate cutoff, and `docs/architecture/rl-walking-evidence/{deceleration-ramp.md,deceleration-ramp-metrics.json}`. Updated `.ai/{CURRENT_TASK,PROGRESS,NEXT_STEPS}.md`, this record, and `.ai/tasks/RL-RAMP-005.md`.
+
+Observed in GPU DevPod with Jazzy and Gazebo Sim 8.16.0. `colcon build --packages-select rl_walking_policy`, `colcon test --packages-select rl_walking_policy`, and `colcon test-result --test-result-base build/rl_walking_policy --verbose` succeeded with 41 tests and zero errors, failures or skips. `ros2 launch rl_walking_policy policy_sim.launch.py --show-args` listed the stop ramp argument. Both evaluator tools compiled. Git diff checks passed. Exact simulator commands and attempt paths are in the [runbook](../../docs/architecture/rl-walking-evidence/deceleration-ramp.md). All tests were simulated.
+
+Next: compare repeated stops at measured support states. The short trials verify command continuity and safety path selection. Fall-rate reduction and physical deployment remain unverified.

@@ -1,0 +1,9 @@
+joint,engine,static_load_Nm
+r_hip_pitch,MuJoCo,0.04606068450724514
+r_knee,MuJoCo,-0.18290991199461437
+r_ank_pitch,MuJoCo,0.03569359890271956
+r_sho_pitch,MuJoCo,0.07130224966424992
+r_hip_pitch,Gazebo,0.046060681584147826
+r_knee,Gazebo,-0.1829099028640871
+r_ank_pitch,Gazebo,0.03569359894279279
+r_sho_pitch,Gazebo,0.07130224798844753

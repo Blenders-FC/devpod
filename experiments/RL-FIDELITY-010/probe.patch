@@ -1,0 +1,63 @@
+--- response.cpp
++++ response.cpp
+@@ -1,5 +1,7 @@
+ // Synchronous fixture. All velocity commands come from the installed hardware plugin.
+ #include <fstream>
++#include <gz/sim/components/JointForceCmd.hh>
++#include <op3_reference_actuator/servo.hpp>
+ #include <sstream>
+ #include <gz/plugin/Register.hh>
+ #include <gz/sim/Model.hh>
+@@ -36,6 +38,9 @@
+   std::ofstream log;
+   std::vector<double> row;
+   int64_t tick = 0;
++  int repeat = 20;
++  op3_reference_actuator::Diagnostics *diag{};
++  std::vector<std::string> interfaces;
+   static void checked(hardware_interface::return_type result) {
+     require(result == hardware_interface::return_type::OK);
+   }
+@@ -66,7 +71,9 @@
+     trajectory.open("input.txt");
+     log.open("gazebo.bin", std::ios::binary);
+     require(log.good() && ports.size() == 20);
+-    std::vector<std::string> interfaces;
++    diag = dynamic_cast<op3_reference_actuator::Diagnostics *>(hardware.get());
++    require(diag && hardware->on_activate(rclcpp_lifecycle::State()) ==
++            hardware_interface::CallbackReturn::SUCCESS);
+     for (const auto &port : ports) {
+       std::string name;
+       trajectory >> name;
+@@ -79,8 +86,9 @@
+ 
+   void PreUpdate(const gs::UpdateInfo &info, gs::EntityComponentManager &ecm) override {
+     if (info.paused) return;
+-    require(info.dt == 1ms);
+-    if (tick % 20 == 0) {
++    require(info.dt == 1ms || info.dt == 500us);
++    repeat = 20ms / info.dt;
++    if (tick % repeat == 0) {
+       for (auto &port : ports) {
+         double value;
+         require(bool(trajectory >> value));
+@@ -93,14 +101,17 @@
+     row.push_back(std::chrono::duration<double>(info.simTime).count());
+     for (size_t i = 0; i < ports.size(); ++i) {
+       row.push_back(ports[i].get_optional().value());
+-      row.push_back(ecm.Component<comp::JointVelocityCmd>(joints[i])->Data().at(0));
++      require(!ecm.Component<comp::JointVelocityCmd>(joints[i]));
++      const auto f = diag->forces(i);
++      row.insert(row.end(), {f.motor, f.viscous, f.friction, f.rotor_bias,
++                 ecm.Component<comp::JointForceCmd>(joints[i])->Data().at(0)});
+     }
+   }
+ 
+   void PostUpdate(const gs::UpdateInfo &info, const gs::EntityComponentManager &ecm) override {
+     if (info.paused) return;
+     ++tick;
+-    if (tick % 2 == 0)
++    if (tick % (repeat / 10) == 0)
+       checked(hardware->read(rclcpp::Time(info.simTime.count(), RCL_ROS_TIME),
+                              rclcpp::Duration(2ms)));
+     for (auto id : joints) {

@@ -1,8 +1,6 @@
 ---
 name: agent-handoff
-description: Use when starting, pausing, transferring, or
-completing development tasks. Maintains shared project
-knowledge and enables another AI agent to continue work.
+description: Use when starting, pausing, transferring, or completing development tasks. Maintains shared project nowledge and enables another AI agent to continue work.
 ---
 
 # Agent Handoff Protocol

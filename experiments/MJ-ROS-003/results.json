@@ -1,0 +1,642 @@
+{
+  "model": {
+    "model_checked": true,
+    "offline_resets": true,
+    "visual_only_exact_500_cycles": true,
+    "bounds": {
+      "qpos": [
+        0,
+        7,
+        27,
+        34
+      ],
+      "qvel": [
+        0,
+        6,
+        26,
+        32
+      ]
+    },
+    "noninteraction_controls": {
+      "forward": {
+        "max": [
+          1.3440847396850586e-05,
+          2.4351353441823265e-06,
+          6.3934443280677655e-06,
+          1.4095008169894008e-06
+        ],
+        "first": {
+          "cycle": 1,
+          "difference": [
+            0.0,
+            2.168404344971009e-19,
+            5.421010862427522e-20,
+            0.0
+          ]
+        },
+        "settled_ball": [
+          2.8,
+          2.3,
+          0.10997269919432424
+        ]
+      },
+      "turn": {
+        "max": [
+          3.725290298461914e-07,
+          6.96377002729065e-08,
+          3.557770056339393e-08,
+          1.2526713518909438e-08
+        ],
+        "first": {
+          "cycle": 1,
+          "difference": [
+            0.0,
+            1.0842021724855044e-19,
+            0.0,
+            0.0
+          ]
+        },
+        "settled_ball": [
+          2.8,
+          2.3,
+          0.10997269919432424
+        ]
+      },
+      "zero": {
+        "max": [
+          0.00012067705392837524,
+          4.7517427402610224e-05,
+          3.5690353619426823e-06,
+          7.091271400729016e-06
+        ],
+        "first": {
+          "cycle": 2,
+          "difference": [
+            0.0,
+            8.673617379884035e-19,
+            0.0,
+            3.2526065174565133e-19
+          ]
+        },
+        "settled_ball": [
+          2.8,
+          2.3,
+          0.10997269919432424
+        ]
+      }
+    },
+    "foot_contact": {
+      "left": {
+        "initial_ball_m": [
+          0.27,
+          0.07,
+          null
+        ],
+        "command": [
+          0.4,
+          0,
+          0
+        ],
+        "cycles": 50,
+        "first_foot_contact_cycle": 31,
+        "contacts": [
+          "floor",
+          "l_foot1",
+          "l_foot2"
+        ],
+        "ball_xy_displacement_m": [
+          0.12207818705791951,
+          -0.02371131571718154
+        ],
+        "fell": false
+      },
+      "right": {
+        "initial_ball_m": [
+          0.27,
+          -0.07,
+          null
+        ],
+        "command": [
+          0.4,
+          0,
+          0
+        ],
+        "cycles": 50,
+        "first_foot_contact_cycle": 25,
+        "contacts": [
+          "floor",
+          "l_foot2",
+          "r_foot1",
+          "r_foot2"
+        ],
+        "ball_xy_displacement_m": [
+          0.25605839342601,
+          -0.006896334493038392
+        ],
+        "fell": false
+      }
+    }
+  },
+  "ros": {
+    "regression": {
+      "reference_against_standalone": {
+        "forward": {
+          "summary": {
+            "reason": "timeline_complete",
+            "mode": "scripted",
+            "policy_steps": 500,
+            "physics_steps": 2500,
+            "time_s": 9.999999999999343,
+            "physics_dt_s": 0.004,
+            "policy_dt_s": 0.02,
+            "wall_s": 0.16821478398924228,
+            "rtf": 59.44780692188664,
+            "control": {
+              "mean_ms": 0.14349963658605702,
+              "p95_ms": 0.16973950478131883
+            },
+            "receipt_to_consumption": null,
+            "watchdog": null,
+            "max_lag_ms": 0.0,
+            "rejected": 0,
+            "fell": false
+          },
+          "max_abs_discrepancy": {
+            "action": 0.0,
+            "joints": 0.0,
+            "base": 0.0,
+            "torso_quat": 0.0
+          },
+          "final_base_m": [
+            3.995780680553585,
+            -0.8278407565580004,
+            0.24622329050876496
+          ]
+        },
+        "turn": {
+          "summary": {
+            "reason": "timeline_complete",
+            "mode": "scripted",
+            "policy_steps": 500,
+            "physics_steps": 2500,
+            "time_s": 9.999999999999343,
+            "physics_dt_s": 0.004,
+            "policy_dt_s": 0.02,
+            "wall_s": 0.1683753059915034,
+            "rtf": 59.39113185934738,
+            "control": {
+              "mean_ms": 0.1452508937800303,
+              "p95_ms": 0.17384454258717597
+            },
+            "receipt_to_consumption": null,
+            "watchdog": null,
+            "max_lag_ms": 0.0,
+            "rejected": 0,
+            "fell": false
+          },
+          "max_abs_discrepancy": {
+            "action": 0.0,
+            "joints": 0.0,
+            "base": 0.0,
+            "torso_quat": 0.0
+          },
+          "final_base_m": [
+            0.5826669264231907,
+            1.6785926586984397,
+            0.24538044734130982
+          ]
+        },
+        "zero": {
+          "summary": {
+            "reason": "timeline_complete",
+            "mode": "scripted",
+            "policy_steps": 500,
+            "physics_steps": 2500,
+            "time_s": 9.999999999999343,
+            "physics_dt_s": 0.004,
+            "policy_dt_s": 0.02,
+            "wall_s": 0.1861801859922707,
+            "rtf": 53.711408368742816,
+            "control": {
+              "mean_ms": 0.16483698788215406,
+              "p95_ms": 0.17879194347187874
+            },
+            "receipt_to_consumption": null,
+            "watchdog": null,
+            "max_lag_ms": 0.0,
+            "rejected": 0,
+            "fell": false
+          },
+          "max_abs_discrepancy": {
+            "action": 0.0,
+            "joints": 0.0,
+            "base": 0.0,
+            "torso_quat": 0.0
+          },
+          "final_base_m": [
+            -0.004954408251130297,
+            8.71547091366968e-05,
+            0.24190216687020083
+          ]
+        }
+      },
+      "soccer_against_reference": {
+        "forward": {
+          "soccer": {
+            "reason": "timeline_complete",
+            "mode": "scripted",
+            "policy_steps": 500,
+            "physics_steps": 2500,
+            "time_s": 9.999999999999343,
+            "physics_dt_s": 0.004,
+            "policy_dt_s": 0.02,
+            "wall_s": 0.26580641500186175,
+            "rtf": 37.621364405103996,
+            "control": {
+              "mean_ms": 0.17200639602378942,
+              "p95_ms": 0.20375450476421975
+            },
+            "receipt_to_consumption": null,
+            "watchdog": null,
+            "max_lag_ms": 0.0,
+            "rejected": 0,
+            "fell": false
+          },
+          "reference": {
+            "reason": "timeline_complete",
+            "mode": "scripted",
+            "policy_steps": 500,
+            "physics_steps": 2500,
+            "time_s": 9.999999999999343,
+            "physics_dt_s": 0.004,
+            "policy_dt_s": 0.02,
+            "wall_s": 0.16821478398924228,
+            "rtf": 59.44780692188664,
+            "control": {
+              "mean_ms": 0.14349963658605702,
+              "p95_ms": 0.16973950478131883
+            },
+            "receipt_to_consumption": null,
+            "watchdog": null,
+            "max_lag_ms": 0.0,
+            "rejected": 0,
+            "fell": false
+          },
+          "max_abs": {
+            "action": 1.3440847396850586e-05,
+            "joints": 2.4351353441823265e-06,
+            "base": 6.3934443280677655e-06,
+            "torso_quat": 1.4095008169894008e-06
+          },
+          "final_base_m": [
+            3.9957809117790553,
+            -0.8278343631136723,
+            0.2462233223590642
+          ]
+        },
+        "turn": {
+          "soccer": {
+            "reason": "timeline_complete",
+            "mode": "scripted",
+            "policy_steps": 500,
+            "physics_steps": 2500,
+            "time_s": 9.999999999999343,
+            "physics_dt_s": 0.004,
+            "policy_dt_s": 0.02,
+            "wall_s": 0.2666944329976104,
+            "rtf": 37.496095766231996,
+            "control": {
+              "mean_ms": 0.17355923604918644,
+              "p95_ms": 0.2072975541523192
+            },
+            "receipt_to_consumption": null,
+            "watchdog": null,
+            "max_lag_ms": 0.0,
+            "rejected": 0,
+            "fell": false
+          },
+          "reference": {
+            "reason": "timeline_complete",
+            "mode": "scripted",
+            "policy_steps": 500,
+            "physics_steps": 2500,
+            "time_s": 9.999999999999343,
+            "physics_dt_s": 0.004,
+            "policy_dt_s": 0.02,
+            "wall_s": 0.1683753059915034,
+            "rtf": 59.39113185934738,
+            "control": {
+              "mean_ms": 0.1452508937800303,
+              "p95_ms": 0.17384454258717597
+            },
+            "receipt_to_consumption": null,
+            "watchdog": null,
+            "max_lag_ms": 0.0,
+            "rejected": 0,
+            "fell": false
+          },
+          "max_abs": {
+            "action": 3.725290298461914e-07,
+            "joints": 6.96377002729065e-08,
+            "base": 3.557770056339393e-08,
+            "torso_quat": 1.2526713518909438e-08
+          },
+          "final_base_m": [
+            0.5826669414014106,
+            1.6785926848586783,
+            0.2453804474406534
+          ]
+        },
+        "zero": {
+          "soccer": {
+            "reason": "timeline_complete",
+            "mode": "scripted",
+            "policy_steps": 500,
+            "physics_steps": 2500,
+            "time_s": 9.999999999999343,
+            "physics_dt_s": 0.004,
+            "policy_dt_s": 0.02,
+            "wall_s": 0.28264925500843674,
+            "rtf": 35.37953779393777,
+            "control": {
+              "mean_ms": 0.18847308788099326,
+              "p95_ms": 0.2123745573044289
+            },
+            "receipt_to_consumption": null,
+            "watchdog": null,
+            "max_lag_ms": 0.0,
+            "rejected": 0,
+            "fell": false
+          },
+          "reference": {
+            "reason": "timeline_complete",
+            "mode": "scripted",
+            "policy_steps": 500,
+            "physics_steps": 2500,
+            "time_s": 9.999999999999343,
+            "physics_dt_s": 0.004,
+            "policy_dt_s": 0.02,
+            "wall_s": 0.1861801859922707,
+            "rtf": 53.711408368742816,
+            "control": {
+              "mean_ms": 0.16483698788215406,
+              "p95_ms": 0.17879194347187874
+            },
+            "receipt_to_consumption": null,
+            "watchdog": null,
+            "max_lag_ms": 0.0,
+            "rejected": 0,
+            "fell": false
+          },
+          "max_abs": {
+            "action": 0.00012067705392837524,
+            "joints": 4.7517427402610224e-05,
+            "base": 3.5690353619426823e-06,
+            "torso_quat": 7.091271400729016e-06
+          },
+          "final_base_m": [
+            -0.004954406284684115,
+            8.721148463516367e-05,
+            0.24190215578940027
+          ]
+        }
+      },
+      "untraced_forward": {
+        "reason": "timeline_complete",
+        "mode": "scripted",
+        "policy_steps": 500,
+        "physics_steps": 2500,
+        "time_s": 9.999999999999343,
+        "physics_dt_s": 0.004,
+        "policy_dt_s": 0.02,
+        "wall_s": 0.15143843200348783,
+        "rtf": 66.03343594952851,
+        "control": {
+          "mean_ms": 0.1610973175847903,
+          "p95_ms": 0.19094265371677457
+        },
+        "receipt_to_consumption": null,
+        "watchdog": null,
+        "max_lag_ms": 0.0,
+        "rejected": 0,
+        "fell": false
+      }
+    },
+    "live": {
+      "first_robot_reset": {
+        "event": "reset_robot",
+        "episode_time_s": 0.0,
+        "fallen": false,
+        "robot_position": [
+          0.0,
+          0.0,
+          0.24358400702476501
+        ],
+        "robot_orientation_xyzw": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "ball_position": [
+          2.8,
+          2.3,
+          0.10997269919434034
+        ],
+        "ball_linear_velocity": [
+          0.0,
+          0.0,
+          -9.549292478471908e-13
+        ],
+        "ball_angular_velocity": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "ball_contacts": [
+          "floor"
+        ],
+        "stamp_ns": 3640000000
+      },
+      "custom_robot_reset": {
+        "event": "set_robot_pose",
+        "episode_time_s": 0.0,
+        "fallen": false,
+        "robot_position": [
+          0.35,
+          -0.4,
+          0.24358400702476501
+        ],
+        "robot_orientation_xyzw": [
+          0.0,
+          0.0,
+          0.34289780745545134,
+          0.9393727128473789
+        ],
+        "ball_position": [
+          2.8,
+          2.3,
+          0.1099726991943519
+        ],
+        "ball_linear_velocity": [
+          0.0,
+          0.0,
+          6.093083192279093e-13
+        ],
+        "ball_angular_velocity": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "ball_contacts": [
+          "floor"
+        ],
+        "stamp_ns": 3780000000
+      },
+      "reset_all": {
+        "event": "reset_all",
+        "episode_time_s": 0.0,
+        "fallen": false,
+        "robot_position": [
+          0.0,
+          0.0,
+          0.24358400702476501
+        ],
+        "robot_orientation_xyzw": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "ball_position": [
+          2.8,
+          2.3,
+          0.112
+        ],
+        "ball_linear_velocity": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "ball_angular_velocity": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "ball_contacts": [],
+        "stamp_ns": 4280000000
+      },
+      "invalid_requests": [
+        "requested reset overlaps the ball and robot",
+        "ball center z must be at least the ball radius above the floor",
+        "robot pose requires 3 finite numbers",
+        "ball pose is outside the playable surface"
+      ],
+      "summary": {
+        "reason": "shutdown",
+        "mode": "interactive",
+        "policy_steps": 275,
+        "physics_steps": 1375,
+        "time_s": 5.4999999999998375,
+        "physics_dt_s": 0.004,
+        "policy_dt_s": 0.02,
+        "wall_s": 5.502036027988652,
+        "rtf": 0.999629950080578,
+        "control": {
+          "mean_ms": 0.5422739021543583,
+          "p95_ms": 0.8078230996034113
+        },
+        "receipt_to_consumption": {
+          "mean_ms": 7.9300610640559395,
+          "p95_ms": 17.05656500416808
+        },
+        "watchdog": {
+          "mean_ms": 351.4995559962699,
+          "p95_ms": 351.4995559962699
+        },
+        "max_lag_ms": 3.1019659945741296,
+        "rejected": 0,
+        "fell": false
+      },
+      "tf_edges": 23,
+      "received": {
+        "clock": 144,
+        "joint": 144,
+        "imu": 144
+      }
+    }
+  },
+  "reference-state-recheck": {
+    "default": {
+      "rates": {
+        "clock": {
+          "messages": 156,
+          "simulated_hz": 50.0
+        },
+        "joint_states": {
+          "messages": 156,
+          "simulated_hz": 50.0
+        },
+        "imu": {
+          "messages": 156,
+          "simulated_hz": 50.0
+        }
+      },
+      "tf_edges": 23,
+      "tf_max_joint_angle_difference_rad": 4.440892098500626e-16,
+      "tf_joint_matches": 3120,
+      "rtf": 0.9998367970221278,
+      "watchdog": {
+        "mean_ms": 356.6669130086666,
+        "p95_ms": 356.6669130086666
+      },
+      "startup_clock_seen": false
+    },
+    "configured": {
+      "rates": {
+        "clock": {
+          "messages": 156,
+          "simulated_hz": 50.0
+        },
+        "joint_states": {
+          "messages": 93,
+          "simulated_hz": 30.065359477124183
+        },
+        "imu": {
+          "messages": 47,
+          "simulated_hz": 15.032679738562091
+        }
+      },
+      "tf_edges": 23,
+      "tf_max_joint_angle_difference_rad": 4.440892098500626e-16,
+      "tf_joint_matches": 1860,
+      "rtf": 0.999853775840085,
+      "watchdog": {
+        "mean_ms": 351.7413770023268,
+        "p95_ms": 351.7413770023268
+      },
+      "startup_clock_seen": false
+    },
+    "clock_tf_disabled": true
+  },
+  "viewer": {
+    "reason": "timeline_complete",
+    "mode": "scripted",
+    "policy_steps": 500,
+    "physics_steps": 2500,
+    "time_s": 9.999999999999343,
+    "physics_dt_s": 0.004,
+    "policy_dt_s": 0.02,
+    "wall_s": 0.39651793500524946,
+    "rtf": 25.21954019524225,
+    "control": {
+      "mean_ms": 0.28950019445619546,
+      "p95_ms": 0.40276855215779506
+    },
+    "receipt_to_consumption": null,
+    "watchdog": null,
+    "max_lag_ms": 0.0,
+    "rejected": 0,
+    "fell": false
+  }
+}

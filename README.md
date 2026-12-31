@@ -1,4 +1,15 @@
-# Developer container for BlendersFC
+# BlendersFC OP3 robot soccer simulation
+
+BlendersFC develops a simulation workspace for the ROBOTIS OP3, a small humanoid robot. Try walking and turning a virtual OP3, inspect its joint and sensor data, and study how controllers and simulators affect its motion.
+
+Gazebo provides the soccer-field environment, robot and ball placement tools, and a tested empty-world walking workflow. Native MuJoCo provides a single-robot, ball-free walking baseline with ROS 2 velocity commands, joint state, inertial measurements and simulation time. [Current capabilities and limits](docs/project/roadmap.md)
+
+- New to robotics? [Start Here](docs/getting-started/start-here.md)
+- Ready to run a simulation? [Set up DevPod](docs/development/environment-setup.md) and follow the [first simulation tutorial](docs/getting-started/first-simulation.md).
+- Looking for implementation, evidence or decisions? [Documentation index](docs/README.md)
+- Working on the project? [Contribution guide](CONTRIBUTING.md) · [Agent instructions](AGENTS.md)
+
+# Developer container for BlendersFC (Legacy)
 ## Setup (only if you have a Nvidia GPU)
 1. Install nvidia drivers
 ```

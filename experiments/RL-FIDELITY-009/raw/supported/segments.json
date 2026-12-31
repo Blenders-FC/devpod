@@ -1,0 +1,177 @@
+[
+  {
+    "kind": "step",
+    "joint": "r_hip_pitch",
+    "hz": 0,
+    "start": 100,
+    "end": 175
+  },
+  {
+    "kind": "sine",
+    "joint": "r_hip_pitch",
+    "hz": 0.5,
+    "start": 225,
+    "end": 525
+  },
+  {
+    "kind": "sine",
+    "joint": "r_hip_pitch",
+    "hz": 1,
+    "start": 575,
+    "end": 875
+  },
+  {
+    "kind": "sine",
+    "joint": "r_hip_pitch",
+    "hz": 2,
+    "start": 925,
+    "end": 1225
+  },
+  {
+    "kind": "sine",
+    "joint": "r_hip_pitch",
+    "hz": 3,
+    "start": 1275,
+    "end": 1575
+  },
+  {
+    "kind": "sine",
+    "joint": "r_hip_pitch",
+    "hz": 4,
+    "start": 1625,
+    "end": 1925
+  },
+  {
+    "kind": "step",
+    "joint": "r_knee",
+    "hz": 0,
+    "start": 1975,
+    "end": 2050
+  },
+  {
+    "kind": "sine",
+    "joint": "r_knee",
+    "hz": 0.5,
+    "start": 2100,
+    "end": 2400
+  },
+  {
+    "kind": "sine",
+    "joint": "r_knee",
+    "hz": 1,
+    "start": 2450,
+    "end": 2750
+  },
+  {
+    "kind": "sine",
+    "joint": "r_knee",
+    "hz": 2,
+    "start": 2800,
+    "end": 3100
+  },
+  {
+    "kind": "sine",
+    "joint": "r_knee",
+    "hz": 3,
+    "start": 3150,
+    "end": 3450
+  },
+  {
+    "kind": "sine",
+    "joint": "r_knee",
+    "hz": 4,
+    "start": 3500,
+    "end": 3800
+  },
+  {
+    "kind": "step",
+    "joint": "r_ank_pitch",
+    "hz": 0,
+    "start": 3850,
+    "end": 3925
+  },
+  {
+    "kind": "sine",
+    "joint": "r_ank_pitch",
+    "hz": 0.5,
+    "start": 3975,
+    "end": 4275
+  },
+  {
+    "kind": "sine",
+    "joint": "r_ank_pitch",
+    "hz": 1,
+    "start": 4325,
+    "end": 4625
+  },
+  {
+    "kind": "sine",
+    "joint": "r_ank_pitch",
+    "hz": 2,
+    "start": 4675,
+    "end": 4975
+  },
+  {
+    "kind": "sine",
+    "joint": "r_ank_pitch",
+    "hz": 3,
+    "start": 5025,
+    "end": 5325
+  },
+  {
+    "kind": "sine",
+    "joint": "r_ank_pitch",
+    "hz": 4,
+    "start": 5375,
+    "end": 5675
+  },
+  {
+    "kind": "step",
+    "joint": "r_sho_pitch",
+    "hz": 0,
+    "start": 5725,
+    "end": 5800
+  },
+  {
+    "kind": "sine",
+    "joint": "r_sho_pitch",
+    "hz": 0.5,
+    "start": 5850,
+    "end": 6150
+  },
+  {
+    "kind": "sine",
+    "joint": "r_sho_pitch",
+    "hz": 1,
+    "start": 6200,
+    "end": 6500
+  },
+  {
+    "kind": "sine",
+    "joint": "r_sho_pitch",
+    "hz": 2,
+    "start": 6550,
+    "end": 6850
+  },
+  {
+    "kind": "sine",
+    "joint": "r_sho_pitch",
+    "hz": 3,
+    "start": 6900,
+    "end": 7200
+  },
+  {
+    "kind": "sine",
+    "joint": "r_sho_pitch",
+    "hz": 4,
+    "start": 7250,
+    "end": 7550
+  },
+  {
+    "kind": "replay",
+    "joint": "",
+    "hz": 0,
+    "start": 7600,
+    "end": 7877
+  }
+]

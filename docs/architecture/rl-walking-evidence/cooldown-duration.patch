@@ -1,0 +1,57 @@
+diff --git a/rl_walking_policy/node.py b/rl_walking_policy/node.py
+index 2911301..833d6b0 100644
+--- a/rl_walking_policy/node.py
++++ b/rl_walking_policy/node.py
+@@ -29,6 +29,9 @@ class Op3PpoWalking(Node):
+         self.declare_parameter("stand_only", False)
+         self.declare_parameter("max_sensor_age", 0.12)
+         self.declare_parameter("max_tilt_rad", 0.55)
++        self.cooldown_seconds = self.declare_parameter("cooldown_seconds", 1.0).value
++        if not math.isfinite(self.cooldown_seconds) or self.cooldown_seconds <= 0.0:
++            raise ValueError("cooldown_seconds must be finite and positive")
+         self.policy = NumpyPolicy.load(Path(self.get_parameter("policy_path").value))
+         self.names = tuple(name.removesuffix("_act") for name in self.policy.spec.actuator_names)
+         if len(set(self.names)) != len(self.names):
+@@ -299,7 +302,7 @@ class Op3PpoWalking(Node):
+             self.get_logger().info("stop requested; starting cooldown")
+         if self.phase == "cooldown":
+             elapsed = now - self.cooldown_start
+-            alpha = float(np.clip(elapsed / 1.0, 0.0, 1.0))
++            alpha = float(np.clip(elapsed / self.cooldown_seconds, 0.0, 1.0))
+             targets = self.cooldown_from + alpha * (self.policy.spec.default_pose - self.cooldown_from)
+             self.publish_targets(targets)
+             if alpha >= 1.0:
+diff --git a/test/test_controller.py b/test/test_controller.py
+index 3fbe77b..9e4d2a0 100644
+--- a/test/test_controller.py
++++ b/test/test_controller.py
+@@ -50,3 +50,29 @@ def test_imu_heading_comes_from_same_sample_as_actor_up_vector():
+     Op3PpoWalking.on_imu(node, msg)
+     node.stop_with_error.assert_called_once()
+     node.tick.assert_called_once()
++
++
++def test_cooldown_duration_interpolates_to_stand_and_stops_policy():
++    clock = Mock()
++    clock.now.return_value.nanoseconds = 1_250_000_000
++    node = SimpleNamespace(
++        external=False, failed=False, imu=(np.zeros(3), np.array([0, 0, 1])),
++        joint_state=np.zeros(20), get_clock=lambda: clock, joint_stamp=1.25, imu_stamp=1.25,
++        transition_start=0.1, max_sensor_age=0.12, last_frame_stamp=1.23,
++        walk_start=0.5, phase="cooldown", cooldown_start=1.0, cooldown_seconds=0.5,
++        cooldown_from=np.full(20, 0.2), max_frame_gap=0.0, max_pair_skew=0.0,
++        last_targets=None, max_tilt_seen=0.0, max_tilt_rad=0.55,
++        publish_targets=Mock(), stop_with_error=Mock(), get_logger=Mock(),
++        policy=SimpleNamespace(spec=SimpleNamespace(default_pose=np.zeros(20))),
++    )
++
++    Op3PpoWalking.tick(node)
++    np.testing.assert_allclose(node.publish_targets.call_args.args[0], 0.1)
++    assert node.phase == "cooldown"
++
++    clock.now.return_value.nanoseconds = 1_500_000_000
++    node.joint_stamp = node.imu_stamp = 1.5
++    Op3PpoWalking.tick(node)
++    np.testing.assert_allclose(node.publish_targets.call_args.args[0], np.zeros(20))
++    assert node.phase == "standby"
++    node.stop_with_error.assert_not_called()

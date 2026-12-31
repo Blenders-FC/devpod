@@ -129,3 +129,15 @@ Validated all 20 local joint axes against the reference XML. Comparing 128 seede
 Expanded the operator runbook, sensor and action contracts, controller lifecycle, startup diagnostics and interpretation of all 18 comparison attempts. Archived a trajectory plot computed from the retained world poses. See [operations](../../docs/architecture/rl-walking-operations.md) and [experiment record](../../docs/architecture/rl-walking-evidence/README.md). This documentation pass used existing source and trial data. No additional walking trials were run.
 
 2026-12-24 — Added the [package source walkthrough](../../src/rl_walking_policy/README.md) covering entry points, timestamp pairing, inference, joint mapping, lifecycle, tests and pose analysis. Documentation only.
+
+### Straight-line tracking results
+
+In empty.sdf at command 0.20 m/s and gain 0.015, all six 12 s comparison trials completed cooldown. Peak perpendicular error was 7.2–20.1 cm with tracking disabled and 3.2–4.3 cm with tracking enabled. A separate 30 s guided walk advanced 1.623 m with 4.0 cm peak error, 1.4 cm RMS error and 0.4 cm endpoint error. One earlier 30 s launch timed out before inference while waiting for ROS simulation time. Ten package tests passed.
+
+## Current guidance using onboard IMU heading
+
+The packaged policy now holds its initial heading using the orientation in the existing IMU message. Joint positions and IMU data are its only robot state inputs. The Gazebo odometry publisher, bridge and ROS odometry subscription were removed. The existing track_line argument selects the new heading correction. It cannot observe pure sideways slip or compensate for drifting IMU yaw.
+
+Three forward trials completed 12.00–12.02 s and cooldown. Peak sideways deviation was 4.3–6.6 cm. A 30.02 s trial advanced 1.707 m, ended 3.5 cm from the starting line and had 9.1 cm peak deviation. Its net heading change was 0.36 degrees. These metrics come from an independent Gazebo pose recorder. All trials used empty.sdf, command 0.20 m/s, gain 0.015 and the baseline checkpoint. Thirteen tests passed and the installed Xacro expanded without an odometry publisher. Hardware operation remains unverified.
+
+Handoff to RL-TELEOP-001 on 2026-12-26. The latest IMU-guided evaluations above remain the autonomous reference.

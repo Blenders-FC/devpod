@@ -1,0 +1,20 @@
+RL-FIDELITY-011 drop01 2026-12-30 UTC
+DevPod /home/ws ROS jazzy Gazebo 8.16.0 gz-physics 7.9.0 MuJoCo 3.13.0
+Workspace HEAD f905074c281bbdf732c84c36f6ddc33a4cc04742 with local changes. Inputs identified by SHA256 below.
+Simulation repository HEAD 0ef69ba70af32409fbf821feb64425cc1287387a
+RL package HEAD c37981d406d0d0887c2b89eb6ab6a3bad0f889db
+Domain 176. Fresh process per simulator. No randomization or seed override. No policy loaded.
+MuJoCo A 750 samples 4ms from t=0. Gazebo C 315 of 3000 steps 1ms after integration.
+A completed first, C fixture tilt stop. B and all walking trials not started.
+c499eaf0583e44b52fed179b6df76cf84df04fc000bb8ced5e57b3f5f7b8d9f6  experiments/RL-FIDELITY-009/evidence/feet.xml
+2ce37aaea19b9faf649d16769404e0093742076d899c2d21caa93554e3fb4605  experiments/RL-FIDELITY-009/evidence/op3.urdf
+5788c589c0afaad2e737650872011dab3cf3cabbd7a3771549d7dcdd29d522b9  src/ROBOTIS-OP3-Simulations/op3_gazebo_ros2/worlds/empty.sdf
+66bef977998b91a129e8cf4dcb12f9736b10c3101a5d4008c9a6d68021b260df  src/op3_reference_actuator/cpp/system.cpp
+dc4fbf83c68cfd064b0b203806b144f9122e419f8a89524b64def47dc8937209  src/op3_reference_actuator/include/op3_reference_actuator/servo.hpp
+05e840604f6e90846af12af749f7d4018cde0c61a6ef93fa8d39e19d514da4bc  install/op3_reference_actuator/lib/libop3_reference.so
+06c4e7dee70faeb4da7db5d6779ffbcf9d360034547643935c5162930c94e044  /tmp/fidelity011/build/libresponse.so
+67f26c2918094af8cc2e98ed18f484a44423e5e08dc8814938638c14cf19782e  experiments/RL-FIDELITY-010/bench.py
+30c70a88512419b5dc49d5ff83c8c22425f77d8af2a1b0e8dd8174d9bfadddde  experiments/RL-FIDELITY-009/run.py
+a1070e7ba09c06923c39d0d46618553455c4594aab1027759ded6ec797b61440  src/rl_walking_policy/tools/foot_support.py
+25802a9fcd4c06fa58c2567197aca659bada9583f2a7577489033c7554ac66f6  experiments/RL-FIDELITY-011/response.cpp
+8d8e426dc2ff0839fbdfe9e226c76ce8aacb6ca41f3a76a9d0033644e75464be  experiments/RL-FIDELITY-011/drop.py

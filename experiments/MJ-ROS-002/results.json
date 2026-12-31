@@ -1,0 +1,527 @@
+{
+  "model": {
+    "mapping": {
+      "r_sho_pitch": {
+        "qpos": 12,
+        "qvel": 11,
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "offset_rad": 0.0
+      },
+      "r_sho_roll": {
+        "qpos": 13,
+        "qvel": 12,
+        "axis": [
+          -1.0,
+          0.0,
+          0.0
+        ],
+        "offset_rad": 0.0
+      },
+      "r_el": {
+        "qpos": 14,
+        "qvel": 13,
+        "axis": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "offset_rad": 0.0
+      },
+      "l_sho_pitch": {
+        "qpos": 9,
+        "qvel": 8,
+        "axis": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "offset_rad": 0.0
+      },
+      "l_sho_roll": {
+        "qpos": 10,
+        "qvel": 9,
+        "axis": [
+          -1.0,
+          0.0,
+          0.0
+        ],
+        "offset_rad": 0.0
+      },
+      "l_el": {
+        "qpos": 11,
+        "qvel": 10,
+        "axis": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "offset_rad": 0.0
+      },
+      "r_hip_yaw": {
+        "qpos": 21,
+        "qvel": 20,
+        "axis": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "offset_rad": 0.0
+      },
+      "r_hip_roll": {
+        "qpos": 22,
+        "qvel": 21,
+        "axis": [
+          -1.0,
+          0.0,
+          0.0
+        ],
+        "offset_rad": 0.0
+      },
+      "r_hip_pitch": {
+        "qpos": 23,
+        "qvel": 22,
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "offset_rad": 0.0
+      },
+      "r_knee": {
+        "qpos": 24,
+        "qvel": 23,
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "offset_rad": 0.0
+      },
+      "r_ank_pitch": {
+        "qpos": 25,
+        "qvel": 24,
+        "axis": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "offset_rad": 0.0
+      },
+      "r_ank_roll": {
+        "qpos": 26,
+        "qvel": 25,
+        "axis": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "offset_rad": 0.0
+      },
+      "l_hip_yaw": {
+        "qpos": 15,
+        "qvel": 14,
+        "axis": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "offset_rad": 0.0
+      },
+      "l_hip_roll": {
+        "qpos": 16,
+        "qvel": 15,
+        "axis": [
+          -1.0,
+          0.0,
+          0.0
+        ],
+        "offset_rad": 0.0
+      },
+      "l_hip_pitch": {
+        "qpos": 17,
+        "qvel": 16,
+        "axis": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "offset_rad": 0.0
+      },
+      "l_knee": {
+        "qpos": 18,
+        "qvel": 17,
+        "axis": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "offset_rad": 0.0
+      },
+      "l_ank_pitch": {
+        "qpos": 19,
+        "qvel": 18,
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "offset_rad": 0.0
+      },
+      "l_ank_roll": {
+        "qpos": 20,
+        "qvel": 19,
+        "axis": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "offset_rad": 0.0
+      },
+      "head_pan": {
+        "qpos": 7,
+        "qvel": 6,
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "offset_rad": 0.0
+      },
+      "head_tilt": {
+        "qpos": 8,
+        "qvel": 7,
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "offset_rad": 0.0
+      }
+    },
+    "max_error": {
+      "link_position_m": 5.763878168445254e-17,
+      "link_rotation_rad": 1.5239376673752756e-16,
+      "camera_position_m": 5.551115123125783e-17,
+      "camera_optical_rotation_rad": 4.6215777506525074e-07
+    },
+    "imu_fixtures": {
+      "measurements": [
+        {
+          "specific_force": [
+            0.0,
+            0.0,
+            9.81
+          ],
+          "gyro": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "orientation_xyzw": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "specific_force": [
+            0.0,
+            9.810000000000002,
+            0.0
+          ],
+          "gyro": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "orientation_xyzw": [
+            0.7071067811865476,
+            0.0,
+            0.0,
+            0.7071067811865476
+          ]
+        },
+        {
+          "specific_force": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "gyro": [
+            0.0,
+            0.0,
+            1.2500000000000004
+          ],
+          "orientation_xyzw": [
+            0.7071067811865476,
+            0.0,
+            0.0,
+            0.7071067811865476
+          ]
+        }
+      ],
+      "end_of_step_orientation_xyzw": [
+        0.0,
+        0.0,
+        0.002499997395834147,
+        0.9999968750016276
+      ]
+    },
+    "max_stale_gyro_difference_rad_s": 0.0745072302474553
+  },
+  "topics": {
+    "default": {
+      "rates": {
+        "clock": {
+          "messages": 156,
+          "simulated_hz": 50.0
+        },
+        "joint_states": {
+          "messages": 157,
+          "simulated_hz": 50.0
+        },
+        "imu": {
+          "messages": 157,
+          "simulated_hz": 50.0
+        }
+      },
+      "tf_edges": 23,
+      "tf_max_joint_angle_difference_rad": 4.440892098500626e-16,
+      "tf_joint_matches": 3140,
+      "rtf": 0.9998349218727344,
+      "watchdog": {
+        "mean_ms": 352.36062499461696,
+        "p95_ms": 352.36062499461696
+      },
+      "startup_clock_seen": false
+    },
+    "configured": {
+      "rates": {
+        "clock": {
+          "messages": 154,
+          "simulated_hz": 50.0
+        },
+        "joint_states": {
+          "messages": 93,
+          "simulated_hz": 29.87012987012987
+        },
+        "imu": {
+          "messages": 47,
+          "simulated_hz": 14.935064935064934
+        }
+      },
+      "tf_edges": 23,
+      "tf_max_joint_angle_difference_rad": 4.440892098500626e-16,
+      "tf_joint_matches": 1860,
+      "rtf": 0.9997590948583136,
+      "watchdog": {
+        "mean_ms": 358.809999001096,
+        "p95_ms": 358.809999001096
+      },
+      "startup_clock_seen": false
+    },
+    "clock_tf_disabled": true
+  },
+  "regression": {
+    "regression": {
+      "forward": {
+        "summary": {
+          "reason": "timeline_complete",
+          "mode": "scripted",
+          "policy_steps": 500,
+          "physics_steps": 2500,
+          "time_s": 9.999999999999343,
+          "physics_dt_s": 0.004,
+          "policy_dt_s": 0.02,
+          "wall_s": 0.16737333399942145,
+          "rtf": 59.74667386403326,
+          "control": {
+            "mean_ms": 0.14428298841812648,
+            "p95_ms": 0.16925555319176053
+          },
+          "receipt_to_consumption": null,
+          "watchdog": null,
+          "max_lag_ms": 0.0,
+          "rejected": 0,
+          "fell": false
+        },
+        "max_abs_discrepancy": {
+          "action": 0.0,
+          "joints": 0.0,
+          "base": 0.0,
+          "torso_quat": 0.0
+        },
+        "final_base_m": [
+          3.995780680553585,
+          -0.8278407565580004,
+          0.24622329050876496
+        ]
+      },
+      "turn": {
+        "summary": {
+          "reason": "timeline_complete",
+          "mode": "scripted",
+          "policy_steps": 500,
+          "physics_steps": 2500,
+          "time_s": 9.999999999999343,
+          "physics_dt_s": 0.004,
+          "policy_dt_s": 0.02,
+          "wall_s": 0.1737586640083464,
+          "rtf": 57.55108706129899,
+          "control": {
+            "mean_ms": 0.1509329839318525,
+            "p95_ms": 0.18372044651187025
+          },
+          "receipt_to_consumption": null,
+          "watchdog": null,
+          "max_lag_ms": 0.0,
+          "rejected": 0,
+          "fell": false
+        },
+        "max_abs_discrepancy": {
+          "action": 0.0,
+          "joints": 0.0,
+          "base": 0.0,
+          "torso_quat": 0.0
+        },
+        "final_base_m": [
+          0.5826669264231907,
+          1.6785926586984397,
+          0.24538044734130982
+        ]
+      },
+      "zero": {
+        "summary": {
+          "reason": "timeline_complete",
+          "mode": "scripted",
+          "policy_steps": 500,
+          "physics_steps": 2500,
+          "time_s": 9.999999999999343,
+          "physics_dt_s": 0.004,
+          "policy_dt_s": 0.02,
+          "wall_s": 0.17304556000453886,
+          "rtf": 57.788249520745,
+          "control": {
+            "mean_ms": 0.15552350631332956,
+            "p95_ms": 0.17123300858656876
+          },
+          "receipt_to_consumption": null,
+          "watchdog": null,
+          "max_lag_ms": 0.0,
+          "rejected": 0,
+          "fell": false
+        },
+        "max_abs_discrepancy": {
+          "action": 0.0,
+          "joints": 0.0,
+          "base": 0.0,
+          "torso_quat": 0.0
+        },
+        "final_base_m": [
+          -0.004954408251130297,
+          8.71547091366968e-05,
+          0.24190216687020083
+        ]
+      }
+    },
+    "interactive": {
+      "reason": "shutdown",
+      "mode": "interactive",
+      "policy_steps": 564,
+      "physics_steps": 2820,
+      "time_s": 11.279999999999202,
+      "physics_dt_s": 0.004,
+      "policy_dt_s": 0.02,
+      "wall_s": 11.281365882998216,
+      "rtf": 0.9998789257423986,
+      "control": {
+        "mean_ms": 0.526167638285097,
+        "p95_ms": 0.7363953540334478
+      },
+      "receipt_to_consumption": {
+        "mean_ms": 9.628895618897374,
+        "p95_ms": 18.540435004979372
+      },
+      "watchdog": {
+        "mean_ms": 361.9532570010051,
+        "p95_ms": 361.9532570010051
+      },
+      "max_lag_ms": 2.3121630074456334,
+      "rejected": 3,
+      "fell": false,
+      "watchdog_overrun_ms": 11.953257001005134,
+      "consumed_receipts": 21
+    },
+    "keyboard": {
+      "reason": "shutdown",
+      "mode": "interactive",
+      "policy_steps": 334,
+      "physics_steps": 1670,
+      "time_s": 6.6799999999997075,
+      "physics_dt_s": 0.004,
+      "policy_dt_s": 0.02,
+      "wall_s": 6.6811484589998145,
+      "rtf": 0.9998281045531087,
+      "control": {
+        "mean_ms": 0.4801947754981348,
+        "p95_ms": 0.7321590994251891
+      },
+      "receipt_to_consumption": {
+        "mean_ms": 10.808880342210614,
+        "p95_ms": 18.625115804752564
+      },
+      "watchdog": null,
+      "max_lag_ms": 2.211463011917658,
+      "rejected": 0,
+      "fell": false
+    },
+    "viewer": {
+      "reason": "shutdown",
+      "mode": "interactive",
+      "policy_steps": 30,
+      "physics_steps": 150,
+      "time_s": 0.6000000000000004,
+      "physics_dt_s": 0.004,
+      "policy_dt_s": 0.02,
+      "wall_s": 0.6027238750102697,
+      "rtf": 0.9954807248838071,
+      "control": {
+        "mean_ms": 0.7424478671358277,
+        "p95_ms": 1.0151279995625373
+      },
+      "receipt_to_consumption": {
+        "mean_ms": 7.603903444962473,
+        "p95_ms": 14.397299001575448
+      },
+      "watchdog": null,
+      "max_lag_ms": 12.01236600172706,
+      "rejected": 0,
+      "fell": false
+    }
+  },
+  "untraced_forward": {
+    "reason": "timeline_complete",
+    "mode": "scripted",
+    "policy_steps": 500,
+    "physics_steps": 2500,
+    "time_s": 9.999999999999343,
+    "physics_dt_s": 0.004,
+    "policy_dt_s": 0.02,
+    "wall_s": 0.134890389002976,
+    "rtf": 74.1342661542678,
+    "control": {
+      "mean_ms": 0.13906970981042832,
+      "p95_ms": 0.16412104596383867
+    },
+    "receipt_to_consumption": null,
+    "watchdog": null,
+    "max_lag_ms": 0.0,
+    "rejected": 0,
+    "fell": false
+  }
+}

@@ -1,0 +1,7 @@
+Python 3.12.3, NumPy 2.6.0 (/home/ws/src/ROBOTIS-OP3-Simulations/.native-runtime/venv/lib/python3.12/site-packages/numpy/__init__.py)
+MuJoCo 4.2.0, rclpy /opt/ros/jazzy/lib/python3.12/site-packages/rclpy/__init__.py
+Twist: 52 serialized bytes
+Imu: 316 serialized bytes
+JointState: 68 serialized bytes
+Clock: 12 serialized bytes
+Image: 66 serialized bytes

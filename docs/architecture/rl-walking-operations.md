@@ -28,7 +28,7 @@ Gazebo IMU and joint positions → ros_gz_bridge → timestamp pairing
 |---|---|---|---|
 | 0–2 | Gyroscope | IMU angular_velocity | IMU frame, rad/s, xyz. |
 | 3–5 | Up-vector | IMU orientation | Normalize quaternion and take column 3 of the IMU-to-world rotation. Upright is (0, 0, 1). |
-| 6–8 | Joystick command | Requested vx, vy, yaw rate | m/s, m/s, rad/s. The actor receives the request even when measured speed is lower. |
+| 6–8 | Joystick command | Requested vx, vy, yaw rate | m/s, m/s, rad/s. Forward speed comes from the request. With track_line enabled, yaw rate includes relative IMU heading feedback. Lateral speed follows the request. |
 | 9–28 | Joint deviation | JointState name and position | Gather by checkpoint actuator name, drop the actuator suffix, subtract the matching stand angle in radians. |
 | 29–48 | Action memory | Node's normalized actor outputs | Zero on reset. After actions A then B, the following frame reports A. |
 
@@ -41,7 +41,7 @@ The actor uses measurements from the current frame and two older frames to respo
 | Waiting | Checkpoint loads. Simulation time must advance and both sensors must supply valid samples. | A usable pair starts the standing transition. |
 | Standing | Ramp from measured joint angles toward the default over 1 simulated second. | Require max joint error ≤0.08 rad, angular speed ≤0.10 rad/s and tilt ≤0.08 rad for 0.5 s. The settle timeout is 8 s after the ramp. |
 | Walking | Reset observation memory, then publish one full target array for each accepted IMU frame. | Stop on invalid data or excessive tilt. A positive duration counts from policy activation. |
-| Cooldown and standby | Interpolate the last target back to the default over 1 s, then hold the stand pose. | Stop the simulation launch with Ctrl+C after recording the outcome. |
+| Stop and standby | For a normal stop, ramp the actor command toward zero over a nominal 0.50 simulated seconds, then interpolate the last joint target to the default over 1 s. Invalid or expired commands enter cooldown directly. | External-command mode returns to its stand/READY sequence. Record the outcome before stopping the launch. |
 
 The pair tolerance is 5 ms. A duplicate IMU timestamp cannot advance the history twice. The default maximum sensor age is 120 ms. Backward time or a sufficiently far future sensor stamp during operation disables policy output. Simulation pauses suspend the simulation-time loop. After a reset or fault, use a fresh launch and stand transition. Stopping the policy publisher alone can leave the controller holding the last target. There is no separate emergency-stop service or per-step walking-target slew limiter in this adapter.
 
@@ -49,7 +49,8 @@ The pair tolerance is 5 ms. A duplicate IMU timestamp cannot advance the history
 
 | Launch argument | Default | Interpretation |
 |---|---|---|
-| command_vx | 0.20 | Requested forward speed in m/s. The launch supplies zero lateral and yaw commands. |
+| track_line | true | Hold the initial IMU heading during forward walking. Sideways displacement is unobserved. Set false for a fixed joystick request. |
+| command_vx | 0.20 | Requested forward speed in m/s. Lateral and yaw defaults are zero. Heading hold can adjust yaw during pure-forward walking. |
 | duration | 10.0 | Active seconds. Use 12.0 for the recorded experiment. Zero enables continuous operation. |
 | position_gain | 0.015 | Trial-specific Gazebo position gain. Applied during model expansion at launch. |
 | world | Installed empty.sdf | World file passed to the existing robot simulation. |
@@ -93,6 +94,6 @@ colcon test --packages-select rl_walking_policy
 colcon test-result --test-result-base build/rl_walking_policy --verbose
 ```
 
-The last implementation run passed seven tests. Six covered checkpoint loading and dimensions, NumPy inference against the reference expression, bounded targets, joint mapping, history/action memory, and invalid values. The seventh exercised synchronized timing, duplicate suppression and stale data. A separate comparison against the original humanoid-companion code gave identical stacks and actions over 128 seeded frames. Runtime pose evidence supplies the separate locomotion check.
+The initial synchronized walking milestone reported seven tests passing. Later changes have separate [task-scoped results](../research/README.md#gazebo-walking-and-actuation). Six covered checkpoint loading and dimensions, NumPy inference against the reference expression, bounded targets, joint mapping, history/action memory, and invalid values. The seventh exercised synchronized timing, duplicate suppression and stale data. A separate comparison against the original humanoid-companion code gave identical stacks and actions over 128 seeded frames. Runtime pose evidence supplies the separate locomotion check.
 
 The next unresolved observation is intermittent ROS clock delivery at startup. Compare a failed and a successful launch from process start through the first sensor pair. For gait characterization, retain all starts and measure world displacement, yaw, maximum tilt, joint limits, sample gaps and cooldown outcome separately for each velocity or surface. Current measurements cover the baseline policy in the empty world over 12 seconds at the final operating point.

@@ -1,73 +1,44 @@
-# Environment setup
+# Set up the development environment
 
-This guide describes the repository's current DevContainer configuration. It does not establish that a clean checkout can import all source: the root `.gitignore` excludes `src/`, and most source packages are not tracked by the outer repository.
+Install Git, Docker and DevPod CLI on the Ubuntu host. The primary GPU configuration also expects working NVIDIA drivers and NVIDIA Container Toolkit. Use the selected DevPod for ROS build, package installation and simulation commands. [Docker installation](https://docs.docker.com/engine/install/ubuntu/) · [DevPod](https://devpod.sh/) · [NVIDIA Container Toolkit](https://docs.nvidia.com/datacenter/cloud-native/container-toolkit/latest/install-guide.html)
 
-## Prerequisites
+## Start DevPod
 
-**Verified in files:** Ubuntu-based Docker, DevPod CLI, and a Git checkout are assumed by `README.md`. The GPU path additionally expects NVIDIA host drivers and NVIDIA Container Toolkit. The DevContainer Dockerfile starts from `ros:jazzy` and installs ROS-Gazebo, ROS 2 control, Xacro, RViz, colcon, and rosdep packages.
-
-**Not verified:** current minimum Docker/DevPod versions, NVIDIA driver/toolkit compatibility, or a clean host setup.
-
-## Choose a DevContainer
-
-The README documents these commands:
+From the host terminal, select the Docker provider and clone the workspace if needed.
 
 ```bash
-devpod up . --id blenders \
-  --devcontainer-path .devcontainer/devcontainer.json
-
-devpod up . --id blenders-nogpu \
-  --devcontainer-path .devcontainer/devcontainer-nogpu.json
+devpod provider add docker
+git clone https://github.com/Blenders-FC/devpod.git
+cd devpod
 ```
 
-Use only the command matching the host. The GPU definition mounts `/dev/dri`, X11, and sets `--runtime=nvidia`; no-GPU omits NVIDIA runtime and `/dev/dri`, but still mounts X11 and adds `video`/`render` groups. Both use host networking/PID/IPC, `--privileged`, `ROS_DOMAIN_ID=42`, and localhost discovery. These are the checked-in definitions, not runtime validation.
+Run the command for the required target.
 
-## Provisioning sequence
+```bash
+devpod up . --id blenders --devcontainer-path .devcontainer/devcontainer.json
+# For the no-GPU target instead
+devpod up . --id blenders-nogpu --devcontainer-path .devcontainer/devcontainer-nogpu.json
+```
 
-`.devcontainer/post-create.sh` runs in the selected workspace directory and performs:
+Open the workspace with the editor or SSH connection reported by DevPod. In a Bash terminal there, use `/home/ws` for GPU or `/home/ws-no-gpu` for no-GPU. Check `printf '%s\n' "$ROS_DISTRO"`, `gz sim --version` and `command -v vcs colcon`. The [container definitions](../../.devcontainer/) own the actual launch parameters. The [GPU comparison](gpu-and-no-gpu.md) covers target-specific rendering prerequisites and tests.
 
-1. `vcs import --skip-existing src < repos.repos`
-2. `rosdep update`
-3. `sudo apt-get update`
-4. `rosdep install --from-paths src --ignore-src -r -y --rosdistro jazzy`
+## Source ownership and reproduction
 
-The script does not run `colcon build`. The Dockerfile does not explicitly install `python3-vcstool`, although `post-create.sh` requires the `vcs` command. Availability of `vcs` is therefore an unresolved provisioning dependency unless supplied by the base image or another package.
+The [provisioning script](../../.devcontainer/post-create.sh) imports [repos.repos](../../repos.repos) with `vcs import --skip-existing`, updates rosdep and installs Jazzy dependencies. Build is a separate step. The outer Git repository tracks the workspace infrastructure and docs. At the DOCS-001 baseline it tracked no source under `src/`. The current [.gitignore](../../.gitignore) exposes selected local packages, and imported checkouts have independent Git history. The manifest uses branch names. It cannot recover local patches, scripts, the checkout of `rl_walking_policy`, or native simulation artifacts by itself.
 
-Important reproducibility concern: `src/` is ignored by root `.gitignore`, and `vcs import` skips existing directories. A successful script run alone cannot prove the tree matches the manifest. Resolve source ownership and verify an import in a clean workspace before calling this reproducible.
+Before reproducing a run, compare actual nested Git revisions and working trees with the experiment records. Confirm ownership and revisions for workspace-only packages before moving or publishing them. Native MuJoCo additionally needs the [pinned runtime and migration procedure](../../experiments/MJ-ENV-001/MJ-ENV-001.md). Clean-clone reproducibility and no-GPU rendering remain open. [Known issues](known-issues.md)
 
 ## Build and source
 
-No canonical build command is run by provisioning. The project README documents sourcing ROS and the overlay:
+After verifying the required sources and dependencies, build in Bash from the workspace root. For a first build of the walking path use the package-scoped command below. Later experiment guides sometimes use `--packages-select` with an existing dependency overlay.
 
 ```bash
 source /opt/ros/jazzy/setup.bash
+colcon build --packages-up-to rl_walking_policy op3_gazebo_ros2
 source install/setup.bash
+ros2 pkg prefix op3_gazebo_ros2
 ```
 
-Then build in the DevPod container after dependencies and source are present:
+Source ROS and the install overlay again in new terminals. Inspect the build summary and run relevant tests for changed packages, typically `colcon test --packages-select PACKAGE` followed by `colcon test-result --verbose`. When an old CMake cache names a different absolute workspace path, use fresh colcon build and install bases to avoid reusing it. For memory pressure, colcon supports the sequential executor. These setup and build steps were reviewed against project configuration during DOCS-001. A clean build was outside its documentation-only validation.
 
-```bash
-cd /home/ws  # GPU container; no-GPU uses /home/ws-no-gpu
-colcon build
-```
-
-This is a general ROS workspace command, not a record that the current checkout builds successfully. Check full colcon output and run relevant package tests. Build directories already present in this checkout are stale/local artifacts and are not proof.
-
-## Verify environment
-
-Inside the selected DevPod session, record actual versions and paths before debugging:
-
-```bash
-printf 'ROS_DISTRO=%s\n' "$ROS_DISTRO"
-gz sim --version
-command -v vcs colcon
-git -C /home/ws status --short  # adjust workspace path if needed
-```
-
-After sourcing ROS and the overlay, verify package availability with `ros2 pkg prefix op3_gazebo_ros2`, then inspect active topics and TF only while the simulation is running. These runtime checks were not performed for this documentation update.
-
-## Environment variables and paths
-
-Both DevContainer definitions currently set `ROS_DOMAIN_ID=42`, `ROS_AUTOMATIC_DISCOVERY_RANGE=LOCALHOST`, and `DISPLAY` from the host. The GPU workspace target is `/home/ws`; the no-GPU target is `/home/ws-no-gpu`. Historical host paths in prior discussions are not authoritative and are not used here.
-
-For the exact Gazebo resource path, robot/ball launch, and manual visualization workflow, see [simulation architecture](../architecture/simulation-architecture.md) and [visualization](../architecture/visualization.md).
+Continue to the [first simulation](../getting-started/first-simulation.md), the [Gazebo runbook](../architecture/rl-walking-operations.md), or [native MuJoCo setup](../architecture/mujoco.md).

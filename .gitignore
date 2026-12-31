@@ -12,3 +12,12 @@ src/*
 !src/rl_walking_policy/**
 scripts/
 stuff/
+!src/op3_gazebo_utils/
+!src/op3_gazebo_utils/**
+!src/op3_gazebo_utils_interfaces/
+!src/op3_gazebo_utils_interfaces/**
+src/op3_gazebo_utils/**/__pycache__/
+
+!src/op3_reference_actuator/
+!src/op3_reference_actuator/**
+src/op3_reference_actuator/**/__pycache__/

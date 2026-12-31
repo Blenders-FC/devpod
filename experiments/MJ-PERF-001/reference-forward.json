@@ -1,0 +1,94 @@
+{
+  "jax": "0.12.2",
+  "mjx_impl": "jax",
+  "cycles": 500,
+  "steady_wall_s": 0.7910969840013422,
+  "rtf": 12.640675166552061,
+  "physics_steps_per_s": 3160.1687916380156,
+  "model_policy_init_s": 0.13548331600031815,
+  "reset_jit_s": 5.5626269149943255,
+  "first_cycle_jit_s": 5.41789589599648,
+  "next_cycle_jit_s": 6.003209257003618,
+  "velocity_jit_s": 0.01958827300404664,
+  "standalone_actor_jit_s": 0.06547204000526108,
+  "peak_rss_mib": 1233.70703125,
+  "control": {
+    "mean_ms": 1.3982729476119857,
+    "p95_ms": 1.7657666969171257
+  },
+  "standalone_jax_inference": {
+    "mean_ms": 0.02403895594761707,
+    "p95_ms": 0.028921563352923823
+  },
+  "motion": {
+    "terminated": false,
+    "final_xyz_m": [
+      4.00922155380249,
+      -0.9157096743583679,
+      0.24597524106502533
+    ],
+    "min_base_z_m": 0.24411985278129578,
+    "mean_body_velocity": [
+      0.4090661406517029,
+      -0.04853330925107002,
+      -0.01727081835269928
+    ],
+    "body_velocity_rmse": [
+      0.04136863835566513,
+      0.053305074667523926,
+      0.05639738664322219
+    ]
+  },
+  "actor_replay_max_abs_error": 3.8743019104003906e-07,
+  "first_control_target_max_abs_error_rad": 5.960464477539063e-08,
+  "first_cycle_qpos_max_abs_error": 8.342040103137549e-08,
+  "native_comparison": {
+    "mode": "policy",
+    "command": [
+      0.4000000059604645,
+      0.0,
+      0.0
+    ],
+    "cycles": 500,
+    "sim_s": 10.0,
+    "steady_wall_s": 0.06316659599542618,
+    "rtf": 158.31152276630655,
+    "physics_steps_per_s": 39577.88069157664,
+    "inference": {
+      "mean_ms": 0.0319042457267642,
+      "p95_ms": 0.0375715499103535
+    },
+    "physics_per_cycle": {
+      "mean_ms": 0.07144207408418879,
+      "p95_ms": 0.09455054751015267
+    },
+    "control": {
+      "mean_ms": 0.12300496004172601,
+      "p95_ms": 0.14969350158935413
+    },
+    "render_calls": 0,
+    "render_per_call": null,
+    "render_wall_fraction": 0.0,
+    "render_init_s": 5.110050551593304e-07,
+    "warmup_s": 0.00027451499772723764,
+    "motion": {
+      "terminated": false,
+      "final_xyz_m": [
+        3.995780680553585,
+        -0.8278407565580004,
+        0.24622329050876496
+      ],
+      "min_base_z_m": 0.2441198456509098,
+      "mean_body_velocity": [
+        0.40636145499941007,
+        -0.0465256106421842,
+        -0.015386538359430935
+      ],
+      "body_velocity_rmse": [
+        0.04037643949108197,
+        0.05052717895605449,
+        0.045063817619858254
+      ]
+    }
+  }
+}

@@ -1,0 +1,255 @@
+{
+  "yaw": {
+    "1.0": {
+      "turns": {
+        "ccw": {
+          "degrees": 10.096204309706625,
+          "active_sim_s": 0.7000000000000001,
+          "policy_yaw_rad_s": 0.4000000059604645
+        },
+        "cw": {
+          "degrees": -10.217476836996742,
+          "active_sim_s": 0.7000000000000001,
+          "policy_yaw_rad_s": -0.4000000059604645
+        }
+      },
+      "summary": {
+        "reason": "shutdown",
+        "mode": "interactive",
+        "policy_steps": 565,
+        "physics_steps": 2825,
+        "time_s": 11.2999999999992,
+        "physics_dt_s": 0.004,
+        "policy_dt_s": 0.02,
+        "wall_s": 11.300584277007147,
+        "rtf": 0.9999482967434581,
+        "control": {
+          "mean_ms": 0.4451224831266708,
+          "p95_ms": 0.6220337934792041
+        },
+        "receipt_to_consumption": {
+          "mean_ms": 10.00242861333899,
+          "p95_ms": 18.938051001168787
+        },
+        "watchdog": null,
+        "max_lag_ms": 1.4722159976372495,
+        "rejected": 0,
+        "fell": false
+      }
+    },
+    "1.5": {
+      "turns": {
+        "ccw": {
+          "degrees": 19.667308527853674,
+          "active_sim_s": 0.7000000000000001,
+          "policy_yaw_rad_s": 0.6000000238418579
+        },
+        "cw": {
+          "degrees": -21.25519338163545,
+          "active_sim_s": 0.7000000000000001,
+          "policy_yaw_rad_s": -0.6000000238418579
+        }
+      },
+      "summary": {
+        "reason": "shutdown",
+        "mode": "interactive",
+        "policy_steps": 534,
+        "physics_steps": 2670,
+        "time_s": 10.679999999999268,
+        "physics_dt_s": 0.004,
+        "policy_dt_s": 0.02,
+        "wall_s": 10.68097876200045,
+        "rtf": 0.99990836401579,
+        "control": {
+          "mean_ms": 0.44081482776525266,
+          "p95_ms": 0.6000009430863429
+        },
+        "receipt_to_consumption": {
+          "mean_ms": 10.37583069358204,
+          "p95_ms": 18.786006452864964
+        },
+        "watchdog": null,
+        "max_lag_ms": 1.4907340082572773,
+        "rejected": 0,
+        "fell": false
+      }
+    }
+  },
+  "revalidation": {
+    "regression": {
+      "forward": {
+        "summary": {
+          "reason": "timeline_complete",
+          "mode": "scripted",
+          "policy_steps": 500,
+          "physics_steps": 2500,
+          "time_s": 9.999999999999343,
+          "physics_dt_s": 0.004,
+          "policy_dt_s": 0.02,
+          "wall_s": 0.08854850300122052,
+          "rtf": 112.9324569141672,
+          "control": {
+            "mean_ms": 0.1354305817221757,
+            "p95_ms": 0.16188450099434704
+          },
+          "receipt_to_consumption": null,
+          "watchdog": null,
+          "max_lag_ms": 0.0,
+          "rejected": 0,
+          "fell": false
+        },
+        "max_abs_discrepancy": {
+          "action": 0.0,
+          "joints": 0.0,
+          "base": 0.0,
+          "torso_quat": 0.0
+        },
+        "final_base_m": [
+          3.995780680553585,
+          -0.8278407565580004,
+          0.24622329050876496
+        ]
+      },
+      "turn": {
+        "summary": {
+          "reason": "timeline_complete",
+          "mode": "scripted",
+          "policy_steps": 500,
+          "physics_steps": 2500,
+          "time_s": 9.999999999999343,
+          "physics_dt_s": 0.004,
+          "policy_dt_s": 0.02,
+          "wall_s": 0.08608584500325378,
+          "rtf": 116.16311601078404,
+          "control": {
+            "mean_ms": 0.13265620585298166,
+            "p95_ms": 0.16199600358959287
+          },
+          "receipt_to_consumption": null,
+          "watchdog": null,
+          "max_lag_ms": 0.0,
+          "rejected": 0,
+          "fell": false
+        },
+        "max_abs_discrepancy": {
+          "action": 0.0,
+          "joints": 0.0,
+          "base": 0.0,
+          "torso_quat": 0.0
+        },
+        "final_base_m": [
+          0.5826669264231907,
+          1.6785926586984397,
+          0.24538044734130982
+        ]
+      },
+      "zero": {
+        "summary": {
+          "reason": "timeline_complete",
+          "mode": "scripted",
+          "policy_steps": 500,
+          "physics_steps": 2500,
+          "time_s": 9.999999999999343,
+          "physics_dt_s": 0.004,
+          "policy_dt_s": 0.02,
+          "wall_s": 0.09272310600499623,
+          "rtf": 107.84798342993935,
+          "control": {
+            "mean_ms": 0.144400662422413,
+            "p95_ms": 0.17016650235746056
+          },
+          "receipt_to_consumption": null,
+          "watchdog": null,
+          "max_lag_ms": 0.0,
+          "rejected": 0,
+          "fell": false
+        },
+        "max_abs_discrepancy": {
+          "action": 0.0,
+          "joints": 0.0,
+          "base": 0.0,
+          "torso_quat": 0.0
+        },
+        "final_base_m": [
+          -0.004954408251130297,
+          8.71547091366968e-05,
+          0.24190216687020083
+        ]
+      }
+    },
+    "interactive": {
+      "reason": "shutdown",
+      "mode": "interactive",
+      "policy_steps": 589,
+      "physics_steps": 2945,
+      "time_s": 11.779999999999147,
+      "physics_dt_s": 0.004,
+      "policy_dt_s": 0.02,
+      "wall_s": 11.780643206002424,
+      "rtf": 0.9999454014528724,
+      "control": {
+        "mean_ms": 0.4883829252940646,
+        "p95_ms": 0.7494535995647311
+      },
+      "receipt_to_consumption": {
+        "mean_ms": 10.587817905443012,
+        "p95_ms": 17.19914200657513
+      },
+      "watchdog": {
+        "mean_ms": 357.5122879992705,
+        "p95_ms": 357.5122879992705
+      },
+      "max_lag_ms": 1.9770509970840067,
+      "rejected": 3,
+      "fell": false,
+      "watchdog_overrun_ms": 7.512287999270506,
+      "consumed_receipts": 21
+    },
+    "keyboard": {
+      "reason": "shutdown",
+      "mode": "interactive",
+      "policy_steps": 329,
+      "physics_steps": 1645,
+      "time_s": 6.5799999999997185,
+      "physics_dt_s": 0.004,
+      "policy_dt_s": 0.02,
+      "wall_s": 6.580586324998876,
+      "rtf": 0.9999109007966464,
+      "control": {
+        "mean_ms": 0.48152489342095506,
+        "p95_ms": 0.7465654023690149
+      },
+      "receipt_to_consumption": {
+        "mean_ms": 10.154641999542946,
+        "p95_ms": 18.637511959968833
+      },
+      "watchdog": null,
+      "max_lag_ms": 1.7496469954494387,
+      "rejected": 0,
+      "fell": false
+    },
+    "viewer": {
+      "reason": "shutdown",
+      "mode": "interactive",
+      "policy_steps": 30,
+      "physics_steps": 150,
+      "time_s": 0.6000000000000004,
+      "physics_dt_s": 0.004,
+      "policy_dt_s": 0.02,
+      "wall_s": 0.6015760479931487,
+      "rtf": 0.9973801350662049,
+      "control": {
+        "mean_ms": 0.7529682339130279,
+        "p95_ms": 0.9693377534858879
+      },
+      "receipt_to_consumption": {
+        "mean_ms": 9.475255556430461,
+        "p95_ms": 18.05142880184576
+      },
+      "watchdog": null,
+      "max_lag_ms": 3.994797996710986,
+      "rejected": 0,
+      "fell": false
+    }
+  }
+}

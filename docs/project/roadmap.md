@@ -1,38 +1,19 @@
-# Project roadmap and known state
+# Project status and roadmap
 
-This is a repository-evidence snapshot, not a claim that every goal has been delivered. **Implemented in files** means code/config is present in this checkout; operation is not implied. **Historical** records goals or reports not runtime-verified here.
+**Implemented** means present in the inspected workspace. **Reported verified** identifies the scope of earlier measured runs. **Experimental** marks an implementation with limited or adverse evidence. **Planned** describes work still to come. DOCS-001 checked documentation against files and reports.
 
-## Implemented in current workspace files
+| Capability | Status and scope |
+|---|---|
+| Gazebo OP3, field and ball | Implemented. Earlier field placement tests exercised the robot and ball in an isolated Gazebo 8.16.0 field run. This evidence covers the utility's measured placement/reset contract. [GZ-UTILS-001](../../.ai/tasks/GZ-UTILS-001.md) |
+| Gazebo pretrained walk, directional teleoperation and heading feedback | Implemented, reported verified for bounded empty-world trials in GPU DevPod. Tracking, startup delays and cooldown faults are recorded. [Walking evidence](../research/README.md#gazebo-walking-and-actuation) |
+| Gazebo reference actuator | Experimental and opt-in. Fixed-base tests met provisional criteria. Free-base touchdown stopped at a safety guard. Velocity remains default. [RL-FIDELITY-010](../../experiments/RL-FIDELITY-010/README.md) · [RL-FIDELITY-011](../../experiments/RL-FIDELITY-011/README.md) |
+| Native MuJoCo walk and ROS command/state adapter | Implemented and verified in the reference and single-robot soccer scenes. The soccer scene adds visual field geometry, a physical ball and boundary-owned reset services. Reports cover live and scripted commands, joint state, idealized IMU, simulation time and internal TF. [Native adapter](../architecture/mujoco.md) |
+| Gazebo/RViz field and pose markers, camera and IMU | Implemented in source. The complete visualization, frame and camera contract remains runtime-unverified. The walking reports validate the particular sensor streams used by their policy. [Visualization](../architecture/visualization.md) · [Bridge reference](../architecture/ros2-gazebo-integration.md) |
+| Behavior, perception, localization and hardware | Classic modules and local behavior source exist. One vision package is legacy ROS 1 and excluded from the Jazzy build. Integrated soccer autonomy, RL hardware transfer and multi-robot play remain unverified. [OP3 stack](../architecture/op3-stack.md) |
+| Development environment | GPU DevPod is the primary target with prior measured runs. Clean-source import and no-GPU Gazebo rendering need separate verification. [Environment issues](../development/known-issues.md) |
 
-- OP3 ROS 2 package source trees, including descriptions, manager and control modules, demo/tools, and Gazebo simulation package.
-- Gazebo simulation launch source with OP3 and ball spawn, ros_gz parameter bridge setup, and Robotis joint-command bridge.
-- OP3 Xacro description and Gazebo sensor/joint-state declarations.
-- RoboCup SPL field and ball SDF assets, plus ball rolling-resistance plugin source.
-- Custom Gazebo pose/ball marker node and custom field marker publisher.
-- Separate DevContainer definitions for GPU and no-GPU workflows.
+## Next engineering work
 
-All source is present in this local workspace but ignored by the outer Git repository. These entries are not confirmed reproducible from a clean clone.
-
-## Partially wired / runtime unverified
-
-- Gazebo/ROS joint, camera, and IMU bridges are configured, but active topics/types and controller behavior were not observed.
-- `gazebo_pose_tf` declares world pose to `map -> base` TF and ball marker publishing, but it is not in the main simulation launch and its hard-coded Gazebo topic/frame assumptions are unverified.
-- `soccer_field_viz` provides field markers but is not in the main launch; the README gives a manual sequence.
-- RViz can be launched separately and includes an OP3 display config, but the saved fixed frame and sensor topics differ from the custom marker/Gazebo bridge setup.
-- GPU and no-GPU container definitions exist, but no active DevPod workspace was available to verify either.
-- The provisioning script imports dependencies and runs rosdep, but does not build; `vcs` availability is not explicit in the Dockerfile.
-
-## Historical goals
-
-Project discussions describe onboarding without dedicated GPUs, robotics development, future walking/perception/decision algorithms, and future multi-robot play (potentially 3v3). These are goals, not verified completed milestones. The primary GPU development path and no-GPU compatibility role are historical intent reflected in the two current DevContainer definitions.
-
-## Priority questions before implementation
-
-1. Decide how ignored `src/`, `scripts/`, and `stuff/` content is owned, pinned, and reproduced by a clean checkout. Verify every manifest entry and whether local custom directories contain expected Git metadata.
-2. Launch the simulation in the intended DevPod and verify world input, Gazebo version, package versions, models, plugins, and the actual ROS/Gazebo topic graph.
-3. Verify the custom pose node's world topic, entity names, TF conventions, simulation clock, and ball link offset.
-4. Compare Gazebo/RViz field geometry and settle the RViz fixed frame and camera/IMU topic/frame configuration.
-5. Validate GPU and no-GPU rendering separately, including runtime device and X server authorization.
-6. Decide whether a combined visualization launch is a project goal; do not infer it from the current manually launched components.
-
-No 3v3 behavior, end-to-end visualization, successful current build, or current runtime feature is claimed as tested by this document.
+1. **MJ-ROS-003** completed the field, physical ball and reset baseline. Controlled contact experiments can use the reset and debug interfaces. Camera and downstream localization/perception are separate planned stages. [Next steps](../../.ai/NEXT_STEPS.md)
+2. Improve reproducibility by establishing ownership and revisions of workspace-only packages, local patches and artifacts, then validate clean provisioning on each DevContainer target. [Known issues](../development/known-issues.md)
+3. Keep Gazebo actuator fidelity research paused at the failed touchdown guard. Review constraint impulse and following bias when resumed, then repeat contact and lifecycle gates before gait tests. [Stopped experiment](../../experiments/RL-FIDELITY-011/README.md)

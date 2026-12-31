@@ -5,13 +5,12 @@
 This repository is part of the BlendersFC RoboCup OP3
 robot soccer simulation project.
 
-The project uses ROS 2, Gazebo Sim and the ROBOTIS OP3
-robot model.
+The project uses ROS 2, Gazebo Sim, native MuJoCo and the ROBOTIS OP3 robot model.
 
 The objective is to maintain and develop a reproducible
 robot soccer simulation environment.
 
-The workspace combines upstream ROBOTIS OP3 ROS 2 packages with BlendersFC components for Gazebo pose/ball visualization, field visualization, behavior/movement, and vision. Source files are present under `src/` in some checkouts, but the root `.gitignore` currently excludes `src/`, `scripts/`, and `stuff/`; inspect Git tracking and `repos.repos` before assuming a clean clone contains them. The GPU DevContainer is the primary development target. The no-GPU DevContainer is for compatibility and onboarding; both require separate verification.
+The workspace combines upstream ROBOTIS OP3 ROS 2 packages with BlendersFC components for Gazebo pose/ball visualization, field visualization, behavior/movement, and vision. Source files may belong to nested repositories or exist only in the active workspace. Check [source ownership and setup](docs/development/environment-setup.md#source-ownership-and-reproduction) before assuming a clean clone contains them. The GPU DevContainer is the primary development target. The no-GPU DevContainer is for compatibility and onboarding; both require separate verification.
 
 ## 2. Development Environment
 
@@ -100,7 +99,7 @@ and its result was inspected.
 
 ## 7. Documentation
 
-Read [the system overview](docs/architecture/system-overview.md) first. Before changing simulation, ROS-Gazebo integration, or visualization, read the matching guide in `docs/architecture/`. Before changing provisioning or GPU behavior, read the matching guide in `docs/development/`. Check `docs/development/known-issues.md` and [the roadmap](docs/project/roadmap.md) for unresolved questions and scope. Existing detailed guides are indexed from [architecture overview](docs/architecture/overview.md) and [environment guide](docs/development/environment.md). Architectural decisions remain in `.ai/DECISIONS.md`.
+Read [the system overview](docs/architecture/system-overview.md) first. Before changing simulation, ROS-Gazebo integration, or visualization, read the matching guide in `docs/architecture/`. Before changing provisioning or GPU behavior, read the matching guide in `docs/development/`. Check `docs/development/known-issues.md` and [the roadmap](docs/project/roadmap.md) for unresolved questions and scope. Existing detailed guides are indexed from [architecture overview](docs/architecture/overview.md) and [environment guide](docs/development/environment.md). Use the [documentation index](docs/README.md) for audience paths, [decision records](docs/decisions/README.md) for design rationale and [research index](docs/research/README.md) for verification.
 
 The shared handoff procedure is `.agents/skills/agent-handoff/SKILL.md`; it applies to Codex, OpenCode, and future agents. Keep significant discoveries, decisions, milestones, blockers, and test results in the task record and current-task summary. Update `.ai/PROGRESS.md` for project-level milestones. Label repository-backed claims as verified and distinguish historical, assumed, unresolved, and runtime-unverified facts. Cite source paths where practical. Do not turn suggestions in old README text into verified fixes without checking current files or running an appropriate test.
 
@@ -111,3 +110,66 @@ Avoid duplicating information unnecessarily.
 Codex and OpenCode can discover project skills under `.agents/skills/`. Read the applicable skill's `SKILL.md` for focused workflows; all skills inherit these rules, the task-state procedure, and the current project documentation. Start with `docs/architecture/system-overview.md`; consult relevant references in `docs/architecture/`, `docs/development/`, and `docs/project/` rather than treating skill text as a substitute for repository facts.
 
 Available skills: `ros2-development`, `gazebo-simulation`, `ros2-gazebo-integration`, `tf2-and-robot-models`, `op3-robotics`, `humanoid-locomotion`, `reinforcement-learning`, `rl-policy-deployment`, and `simulation-testing`. The public-source research and curation decisions are recorded in `docs/project/agent-skill-library.md`.
+## 9. Resource Efficiency
+
+- Perform the minimum repository exploration necessary to
+  complete the current task.
+
+- Start with the packages and files relevant to the requested
+  change. Expand exploration only when justified.
+
+- Load only skills directly applicable to the current task.
+
+- Do not read archived task histories unless needed.
+
+- Prefer minimal, maintainable changes over broad refactoring.
+
+- Build and test affected packages rather than the entire
+  workspace unless dependencies require otherwise.
+
+- Keep command output focused. Inspect relevant diagnostics
+  instead of repeatedly loading complete build or simulation logs.
+
+- Avoid repeated investigation of facts already established
+  in current task documentation.
+
+- Stop when the current acceptance criteria are satisfied.
+
+- If repeated attempts do not produce meaningful progress,
+  report the blocker and evidence before expanding the scope.
+
+- Preserve all correctness, verification and safety requirements.
+
+- Keep handoff updates concise and update them at meaningful
+  checkpoints.
+
+- Do not generate extensive tutorials or explanations unless
+  explicitly requested.
+
+## Documentation Definition of Done
+
+A development task is not complete solely because its implementation works.
+
+Whenever a task introduces, modifies or removes significant functionality, the responsible agent must:
+
+1. Update affected architectural and subsystem documentation.
+2. Update interface and configuration references when applicable.
+3. Explain new mathematical or engineering concepts when necessary.
+4. Record significant engineering decisions and their rationale.
+5. Preserve experimental results and verification evidence.
+6. Update known limitations and unresolved issues.
+7. Update the relevant project status and agent handoff.
+8. Verify affected documentation links.
+9. Remove or consolidate obsolete descriptions without losing unique historical information.
+
+Documentation changes must be proportional to the complexity and significance of the implementation.
+
+Reuse authoritative documentation instead of duplicating information.
+
+Separate verified results, observations, assumptions and hypotheses.
+
+Do not create a new permanent documentation file for every development task. Update existing authoritative documents whenever appropriate.
+
+Documentation must remain accessible through progressive levels of technical detail, from beginner-friendly explanations to implementation, mathematical foundations and experimental validation.
+
+A significant development task is complete only when both the implementation and its associated engineering knowledge are transferable to another developer.

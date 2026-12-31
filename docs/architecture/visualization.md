@@ -2,7 +2,7 @@
 
 ## Components and current launch coverage
 
-**Verified in source:** `robot_sim.launch.py` starts Gazebo, robot state publisher, OP3/ball spawners, and bridge nodes. It contains commented-out RViz startup code. It does not launch the field visualizer or `gazebo_pose_tf`. The README describes launching these manually:
+**Verified in source:** `robot_sim.launch.py` starts Gazebo, robot state publisher, OP3/ball spawners, and bridge nodes. It contains commented-out RViz startup code. It does not launch the field visualizer or `gazebo_pose_tf`. After building the packages in DevPod and sourcing the overlay, start these separately with the field simulation running:
 
 ```bash
 ros2 run soccer_field_viz field_visualizer
@@ -10,7 +10,7 @@ ros2 run gazebo_pose_tf gazebo_pose_tf_node
 rviz2
 ```
 
-The README also shows `-p use_sim_time:=true` for the pose node, but the current node source does not declare or use that parameter. The commands above are documented launch points, not runtime-verified instructions.
+In RViz choose a fixed frame that resolves the model and marker frames, for example `map` when the Gazebo pose broadcaster supplies that root. Add RobotModel, MarkerArray and Marker displays and select the topics below. Check live stamps and frame connectivity before relying on overlap. [Pose source](../../src/gazebo_pose_tf/src/gazebo_pose_tf.cpp) · [Field publisher](../../src/soccer_field_viz/)
 
 ## Data presented in RViz
 
@@ -18,7 +18,7 @@ The README also shows `-p use_sim_time:=true` for the pose node, but the current
 - **Robot world pose:** the separate `gazebo_pose_tf` node intends to publish `map -> base`; the Xacro connects `base -> body_link` and then articulated robot frames.
 - **Field:** `soccer_field_viz` publishes a `MarkerArray` on `/soccer_field/markers` in frame `map` every second.
 - **Ball:** `gazebo_pose_tf` publishes a sphere marker on `/soccer_ball/marker` in frame `map`, using a 0.22 m diameter and an offset from the Gazebo model pose.
-- **Gazebo:** the Gazebo client is part of the `gz_sim.launch.py` invocation. The current launch passes `-s`, so GUI visibility depends on the Gazebo launch argument semantics and environment; this was not runtime verified.
+- **Gazebo:** the Gazebo client is part of the `gz_sim.launch.py` invocation. The inspected launch supplies the world, verbosity and run arguments. GUI availability depends on the host display and container.
 
 ## Geometry and frame discrepancies
 
@@ -34,6 +34,6 @@ Field visualizer additionally draws 6 × 4 m boundary, penalty-area lines, and 0
 
 ## Reproducibility and verification
 
-There is no current single launch that assembles Gazebo, field markers, pose/ball markers, and RViz. The README provides a manual sequence and RViz display setup. The saved `op3.rviz` config has a camera image topic `/usb_cam_node/image_raw` and IMU topic `/robotis/open_cr/imu`, which differ from the topics declared in the Gazebo bridge YAML; treat this as stale or separate-device configuration until tested.
+There is no current single launch that assembles Gazebo, field markers, pose/ball markers, and RViz. The manual sequence above wires the components together. The saved `op3.rviz` config has a camera image topic `/usb_cam_node/image_raw` and IMU topic `/robotis/open_cr/imu`, which differ from the topics declared in the Gazebo bridge YAML; treat this as stale or separate-device configuration until tested.
 
 To verify a future complete setup, run the components inside the appropriate DevPod environment, inspect actual ROS topics/types, use `tf2_tools view_frames`, check RViz fixed frame and display status, and compare Gazebo/RViz field outlines and ball centers. No visual/runtime verification was performed here.

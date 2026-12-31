@@ -1,0 +1,13 @@
+supported mujoco 39635 max apply offset (s) 6.448885869758669e-11
+torque-limited samples by joint {'r_sho_pitch': 0, 'l_sho_pitch': 0, 'r_sho_roll': 0, 'l_sho_roll': 0, 'r_el': 0, 'l_el': 0, 'r_hip_yaw': 0, 'l_hip_yaw': 0, 'r_hip_roll': 0, 'l_hip_roll': 0, 'r_hip_pitch': 5, 'l_hip_pitch': 3, 'r_knee': 0, 'l_knee': 0, 'r_ank_pitch': 0, 'l_ank_pitch': 0, 'r_ank_roll': 0, 'l_ank_roll': 0, 'head_pan': 0, 'head_tilt': 0}
+replication maximum absolute differences {'t': 0.0, 'apply': 0.0, 'target': 0.0, 'q': 0.0, 'dq': 0.0, 'effort': 0.0, 'gravity_bias': 0.0}
+supported gazebo 158540 max apply offset (s) 2.842170943040401e-14
+velocity residual >1e-6 7 driven max 1.702153995530864e-08
+replication maximum absolute differences {'t': 0.0, 'apply': 0.0, 'target': 0.0, 'q': 0.0, 'dq': 0.0, 'velocity_cmd': 0.0, 'wrench': 0.0, 'base_error': 0.0}
+gravity mujoco 11635 max apply offset (s) 4.028777311759768e-12
+torque-limited samples by joint {'r_sho_pitch': 0, 'l_sho_pitch': 0, 'r_sho_roll': 0, 'l_sho_roll': 0, 'r_el': 0, 'l_el': 0, 'r_hip_yaw': 0, 'l_hip_yaw': 0, 'r_hip_roll': 0, 'l_hip_roll': 0, 'r_hip_pitch': 5, 'l_hip_pitch': 2, 'r_knee': 0, 'l_knee': 0, 'r_ank_pitch': 0, 'l_ank_pitch': 0, 'r_ank_roll': 0, 'l_ank_roll': 0, 'head_pan': 0, 'head_tilt': 0}
+replication maximum absolute differences {'t': 0.0, 'apply': 0.0, 'target': 0.0, 'q': 0.0, 'dq': 0.0, 'effort': 0.0, 'gravity_bias': 0.0}
+gravity gazebo 46540 max apply offset (s) 7.105427357601002e-15
+velocity residual >1e-6 20 driven max 1.7223279025202487e-08
+nominal gravity torque difference (Nm) 9.130527278689016e-09
+replication maximum absolute differences {'t': 0.0, 'apply': 0.0, 'target': 0.0, 'q': 0.0, 'dq': 0.0, 'velocity_cmd': 0.0, 'wrench': 0.0, 'base_error': 0.0}

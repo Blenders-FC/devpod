@@ -1,0 +1,29 @@
+{
+  "mode": "physics",
+  "command": [
+    0.4000000059604645,
+    0.0,
+    0.0
+  ],
+  "cycles": 500,
+  "sim_s": 10.0,
+  "steady_wall_s": 0.03766092700243462,
+  "rtf": 265.5271868202698,
+  "physics_steps_per_s": 66381.79670506745,
+  "inference": null,
+  "physics_per_cycle": {
+    "mean_ms": 0.07243238770752214,
+    "p95_ms": 0.0858585401147138
+  },
+  "control": {
+    "mean_ms": 0.07273830223130062,
+    "p95_ms": 0.08607954951003192
+  },
+  "render_calls": 0,
+  "render_per_call": null,
+  "render_wall_fraction": 0.0,
+  "render_init_s": 3.3000833354890347e-07,
+  "warmup_s": 0.0003014920075656846,
+  "peak_rss_mib": 95.2109375,
+  "model_policy_init_s": 0.07819032100087497
+}

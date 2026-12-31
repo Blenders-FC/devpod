@@ -1,0 +1,29 @@
+diff --git a/rl_walking_policy/node.py b/rl_walking_policy/node.py
+index 2911301..7241ce0 100644
+--- a/rl_walking_policy/node.py
++++ b/rl_walking_policy/node.py
+@@ -29,6 +29,9 @@ class Op3PpoWalking(Node):
+         self.declare_parameter("stand_only", False)
+         self.declare_parameter("max_sensor_age", 0.12)
+         self.declare_parameter("max_tilt_rad", 0.55)
++        self.startup_blend_seconds = float(self.declare_parameter("startup_blend_seconds", 0.0).value)
++        if not math.isfinite(self.startup_blend_seconds) or not 0.0 <= self.startup_blend_seconds <= 0.5:
++            raise ValueError("startup_blend_seconds must be between 0 and 0.5")
+         self.policy = NumpyPolicy.load(Path(self.get_parameter("policy_path").value))
+         self.names = tuple(name.removesuffix("_act") for name in self.policy.spec.actuator_names)
+         if len(set(self.names)) != len(self.names):
+@@ -389,6 +392,14 @@ class Op3PpoWalking(Node):
+                 f"joint_delta_max={float(np.max(np.abs(self.joint_state-self.policy.spec.default_pose))):.4f} "
+                 f"action={np.round(action, 4).tolist()}"
+             )
++        walk_elapsed = now - self.walk_start
++        if walk_elapsed < self.startup_blend_seconds:
++            # Transfer from the settled stand request to the bounded policy target.
++            # Continue to record the actor's unmodified action in its history.
++            fraction = walk_elapsed / self.startup_blend_seconds
++            blend = fraction * fraction * (3.0 - 2.0 * fraction)
++            stand = self.policy.spec.default_pose
++            targets = stand + blend * (targets - stand)
+         self.publish_targets(targets)
+         self.last_targets = targets.copy()
+         self.builder.record_action(action)

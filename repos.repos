@@ -69,3 +69,8 @@ repositories:
     type: git
     url: https://github.com/Blenders-FC/soccer_field_viz.git
     version: master
+
+  rl_walking_policy:
+    type: git
+    url: https://github.com/Blenders-FC/rl_walking_policy.git
+    version: main
